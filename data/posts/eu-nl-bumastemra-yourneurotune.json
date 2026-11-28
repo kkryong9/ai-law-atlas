@@ -1,0 +1,38 @@
+{
+  "id": "eu-nl-bumastemra-yourneurotune",
+  "region": "eu",
+  "type": "소송·판결",
+  "status": "진행 중",
+  "date": "2026-11-25",
+  "title": "BumaStemra v. YourNeuroTune (네덜란드, Suno로 만든 '저작권 프리' 매장 배경음악 서비스)",
+  "forum": "네덜란드 법원 (관할 법원·사건번호 확인하지 못함)",
+  "summary": "네덜란드 음악저작권 관리단체 BumaStemra가 Suno로 생성한 음악을 '저작권 프리' 배경음악으로 매장·체육관·식당에 판매하는 YourNeuroTune에 11월 25일 정오까지 판매 중단을 요구하는 최후통첩을 보냈고, 회사가 거부하자 법적 절차에 들어갔다고 보도됐다. 독일 GEMA v. Suno 판결 이후 AI 생성 음악의 '유통업자'를 겨냥한 소송이라는 점이 특징이다.",
+  "body": "네덜란드 음악저작권 관리단체 BumaStemra가 AI 음악 회사 YourNeuroTune을 상대로 법적 절차에 들어갔다고 보도됐음.\n\nBumaStemra는 네덜란드의 작곡가·작사가·음악출판사 권리를 관리하는 집중관리단체임.\n우리로 치면 한국음악저작권협회에 해당함.\nYourNeuroTune은 네덜란드 북브라반트 지역의 스타트업임.\n매장, 체육관, 식당 등에 구독형 배경음악을 팔면서 그 카탈로그를 '저작권 프리(rights-free)' 음악이라고 홍보해 왔음.\n\nBumaStemra는 이 음악이 Suno로 만들어졌다고 주장함.\nSuno는 문장만 넣으면 노래를 만들어주는 미국 AI 음악 서비스임.\nBumaStemra는 Suno가 허락 없이 기존 음악으로 학습했으므로, 그 결과물을 상업적으로 파는 것도 문제라고 보고 있음.\n또 학습에 쓰인 음악의 창작자들은 아무것도 받지 못한다고 지적했음.\n\n경과는 이렇게 보도됐음.\n11월 24일 BumaStemra는 네덜란드 시사프로그램 Nieuwsuur를 통해 YourNeuroTune에 최후통첩을 보냈음.\n11월 25일 수요일 정오까지 음악의 상업적 제공을 중단한다고 확인하지 않으면 법원에 가겠다는 내용이었음.\nYourNeuroTune은 최후통첩을 접수했지만 실제로 소송이 제기되면 그때 실질적으로 답하겠다고 했음.\n이후 BumaStemra 측 변호사가 YourNeuroTune이 중단하지 않을 것이라고 밝혀 소송 절차를 시작한다고 보도됐음.\n\n절차의 종류는 확인하지 못했음.\n네덜란드 공연장 협회(VNPF)는 약식 가처분 절차인 '코르트 헤딩(kort geding)'이라고 적었지만, 다른 보도는 단순히 소송이라고만 했음.\n관할 법원, 사건번호, 심리 기일도 확인하지 못했음.\n\nYourNeuroTune 측 논리도 있음.\n자기 카탈로그만 쓰는 고객은 별도의 BumaStemra 라이선스가 필요 없다는 입장으로 보도됐음.\n매장 음악 이용료를 내지 않아도 된다는 점이 이 서비스의 핵심 판매 포인트임.\n\n이 사건이 중요한 이유는 소송의 대상임.\n지금까지 유럽의 대표 사건은 GEMA v. Suno처럼 AI 모델 개발사를 상대로 한 것이었음.\n이번에는 AI 생성 음악을 받아 상업적으로 유통하는 사업자를 겨냥했음.\nBumaStemra는 2026년 7월 31일 독일 뮌헨 제1지방법원의 GEMA v. Suno 판결에 고무됐다고 보도됐음.\n다만 독일 판결의 결론이 네덜란드 분쟁에 그대로 적용되지는 않는다는 지적도 있음.\n\n남은 쟁점은 크게 두 가지임.\n첫째, AI 생성 음악이 기존 곡의 보호받는 표현을 실제로 담고 있는지, 아니면 저작권이 없는 새 결과물인지임.\n둘째, 학습 단계의 위법이 결과물을 파는 제3자의 책임으로까지 이어지는지임.\n\nAI 생성물이 '저작권 프리'라는 마케팅이 법정에서 시험대에 오르게 됐음.",
+  "sources": [
+    {
+      "label": "Digital Music News: BumaStemra Officially Takes Legal Action Against YourNeuroTune (2026-11-27)",
+      "url": "https://www.digitalmusicnews.com/2026/11/27/bumastemra-yourneurotune-lawsuit/"
+    },
+    {
+      "label": "VNPF: BumaStemra daagt AI-muziekbedrijf YourNeuroTune voor de rechter",
+      "url": "https://vnpf.nl/nieuws/bumastemra-daagt-ai-muziekbedrijf-yourneurotune-voor-de-rechter/"
+    },
+    {
+      "label": "NOS Nieuwsuur: BumaStemra gaat strijd aan met AI-muziek en dreigt met rechtszaak",
+      "url": "https://nos.nl/nieuwsuur/artikel/2640788-bumastemra-gaat-strijd-aan-met-ai-muziek-en-dreigt-met-rechtszaak"
+    },
+    {
+      "label": "NL Times: Musicians' org. threatens lawsuit against Dutch company selling AI-generated music (2026-11-24)",
+      "url": "https://nltimes.nl/2026/11/24/musicians-org-threatens-lawsuit-dutch-company-selling-ai-generated-music"
+    },
+    {
+      "label": "DutchNews: AI music platform facing legal action from recording artists",
+      "url": "https://www.dutchnews.nl/2026/11/ai-music-platform-facing-legal-action-from-recording-artists/"
+    },
+    {
+      "label": "Radio Revue: BumaStemra begint rechtszaak tegen AI-muziekbedrijf (2026-11-25)",
+      "url": "https://www.radiorevue.nl/2026/11/25/bumastemra-begint-rechtszaak-tegen-ai-muziekbedrijf-om-verspreiding-ai-muziek/"
+    }
+  ],
+  "updatedAt": "2026-11-28T23:45:00+00:00"
+}
