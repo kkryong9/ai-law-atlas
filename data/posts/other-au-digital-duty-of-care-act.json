@@ -1,0 +1,34 @@
+{
+  "id": "other-au-digital-duty-of-care-act",
+  "region": "other",
+  "type": "입법·규제",
+  "status": "제정·시행",
+  "date": "2026-11-25",
+  "title": "호주 의회, 「Online Safety Amendment (Digital Duty of Care) Bill 2026」 통과 (AI 챗봇 포함·사적 소송권 신설)",
+  "forum": "호주 연방의회 · 국왕 재가(Royal Assent) 여부 확인하지 못함",
+  "summary": "호주 연방의회가 2026년 11월 25일 소셜미디어·게임·앱·AI 챗봇 제공자에게 '디지털 주의의무(Digital Duty of Care)'를 지우는 온라인안전법 개정안을 통과시켰다. 의무 위반으로 손해를 입은 개인·단체가 제공자를 직접 제소할 수 있는 권리가 상원 수정으로 들어갔고, 과징금은 전 세계 매출 5% 또는 1억 920만 호주달러 중 큰 금액까지다. 의무와 소송권은 국왕 재가 후 12개월 뒤 시행된다.",
+  "body": "호주 연방의회가 디지털 주의의무 법안을 통과시켰음.\n정식 명칭은 「Online Safety Amendment (Digital Duty of Care) Bill 2026」임.\n2026년 11월 25일 하원이 상원 수정안을 받아들이면서 의회 절차가 끝났다고 보도됐음.\n국왕 재가(Royal Assent)는 11월 26일 기준 아직 이뤄지지 않았다는 보도가 있고, 이후 재가 여부는 확인하지 못했음.\n호주에서 법안은 의회 통과 후 총독의 재가를 받아야 법률이 됨.\n\n이 법은 기존 온라인안전법(Online Safety Act 2021)을 고치는 것임.\n대상은 소셜미디어, 게임, 앱, 그리고 AI 챗봇임.\n정부 설명에 따르면 이 서비스 제공자들은 이용자를 심각하게 유해한 콘텐츠로부터 보호할 최소 안전기준을 지켜야 함.\nAI 챗봇을 명시적으로 넣은 점이 눈에 띔.\n이용자가 올린 글이 아니라 AI가 만들어 낸 답변도 온라인안전 규제의 대상이 된다는 뜻임.\n\n가장 큰 변화는 사적 소송권임.\n디지털 주의의무 위반으로 손해를 입은 개인과 단체가 제공자를 법원에 직접 제소할 수 있음.\n이 권리는 정부 원안이 아니라 상원 수정 과정에서 들어갔다고 보도됐음.\n그동안은 eSafety Commissioner(온라인안전 감독기관)의 집행에 기대야 했는데, 피해자가 직접 구제를 구할 길이 생긴 것임.\n미국에서 챗봇 피해 소송이 대부분 제조물책임이나 과실 같은 일반 불법행위 법리에 기대는 것과 대비됨.\n\n제재도 커졌음.\n의무 위반 시 과징금은 전 세계 매출의 5% 또는 1억 920만 호주달러 중 큰 금액까지라고 보도됐음.\neSafety Commissioner의 권한도 넓어져 누디파이(nudify) 앱·사이트, 사이버불링, 온라인 학대 대응 수단이 강화됨.\n기존 업계 자율규약(industry codes)과 기본 온라인안전 기대(Basic Online Safety Expectations) 체계는 이 의무로 대체된다고 함.\n\n시행은 늦음.\n주의의무와 소송권은 국왕 재가 후 12개월 뒤 효력이 생김.\n구체적인 안전기준은 하위 규칙으로 정해질 예정임.\n온라인안전 옴부즈퍼슨을 둘 수 있다는 설명과 녹색당이 별도 옴부즈맨을 요구했다는 보도가 있으나 최종 법안의 내용은 확인하지 못했음.\n업계 반응이 모두 긍정적이지는 않았다는 보도도 있음.\n\n호주는 11월 10일 AI 안전 규제기관 신설과 중대 사고 의무 보고도 발표했음.\nAI 챗봇 제공자에게 법정 주의의무와 피해자 소송권을 함께 지운 입법이라는 점에서 다른 나라의 챗봇 규제 논의에 참고가 될 만함.",
+  "sources": [
+    {
+      "label": "호주 인프라·교통·지역개발·통신부: Digital Duty of Care",
+      "url": "https://www.infrastructure.gov.au/media-communications/internet/online-safety/digital-duty-care"
+    },
+    {
+      "label": "Australian Lawyers Weekly/The Lawyer Mag: Parliament passes Digital Duty of Care legislation",
+      "url": "https://www.thelawyermag.com/au/news/general/parliament-passes-digital-duty-of-care-legislation/598746"
+    },
+    {
+      "label": "Landers & Rogers: Australia's Digital Duty of Care Bill: key changes for online service providers",
+      "url": "https://landers.com.au/legal-insights-news/australias-digital-duty-of-care-bill-key-changes-for-online-service-providers"
+    },
+    {
+      "label": "Digital Watch: Australia's Digital Duty of Care passes Parliament",
+      "url": "https://dig.watch/updates/australia-digital-duty-of-care-passes-parliament"
+    },
+    {
+      "label": "CryptoSlate: Australia passes bill that would let people sue AI chatbot providers",
+      "url": "https://cryptoslate.com/australia-passes-bill-that-would-let-people-sue-ai-chatbot-providers/"
+    }
+  ],
+  "updatedAt": "2026-11-29T23:42:56+00:00"
+}
