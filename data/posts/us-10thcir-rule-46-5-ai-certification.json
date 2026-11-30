@@ -1,0 +1,38 @@
+{
+  "id": "us-10thcir-rule-46-5-ai-certification",
+  "region": "us",
+  "type": "정책·지침",
+  "status": "제정·시행",
+  "date": "2026-11-23",
+  "title": "제10연방항소법원, 소송서면 '사람의 인용 검증' 인증 의무화 (10th Cir. R. 46.5 개정)",
+  "forum": "미국 제10연방항소법원 · 법원 규칙(10th Cir. R. 46.5)",
+  "summary": "제10연방항소법원이 서면에 서명하는 사람이 인용 판례·인용문을 사람이 직접 검증했다고 인증하도록 법원 규칙 46.5를 개정했음. 생성형 AI 사용 여부와 상관없이 같은 효력을 가지며, 위반하면 쟁점 포기 간주·서면 각하·항소 기각·금전 제재 등이 가능함. 연방항소법원 중 AI를 겨냥한 규칙을 채택한 첫 사례로 보도됐고 2027년 1월 1일 시행 예정임.",
+  "body": "미국 연방항소법원 가운데 처음으로 AI를 겨냥한 소송서면 규칙이 채택됐음.\n제10연방항소법원이 법원 규칙(Local Rule) 46.5를 개정했음.\nLaw.com(National Law Journal)은 2026년 11월 23일 채택 소식을 보도했음.\n최종 개정안이 11월 20일 공개됐다는 보도도 있어 정확한 채택일은 확인하지 못했음.\n시행일은 2027년 1월 1일로 보도됐음.\n\n제10연방항소법원은 콜로라도, 캔자스, 뉴멕시코, 오클라호마, 유타, 와이오밍 6개 주의 연방 항소사건을 맡는 법원임.\n미국 연방항소법원은 전국 공통 규칙 외에 법원별로 자체 규칙을 둘 수 있음.\n이번 규칙도 이 법원 관할 사건에만 적용됨.\n\n핵심은 서명의 의미를 넓힌 것임.\n개정 규칙 46.5(B)(4)에 따라 서면에 서명하는 사람은 사람이 인용된 법원(法源), 인용문, 인용 표시를 직접 확인했다고 인증하게 됨.\n또 인용한 근거가 서면에서 주장하는 명제를 실제로 뒷받침한다는 점도 인증 대상이라고 보도됐음.\n보도에 따르면 이 인증은 서면이 생성형 AI의 도움을 받아 작성됐는지와 관계없이 같은 효력을 가짐.\n별도의 AI 사용 고지 양식을 내는 방식이 아니라, 서면을 제출하는 행위 자체가 인증이 되는 구조라고 함.\n\n위반에 대한 제재도 구체화됐음.\n개정 46.5(C)는 문제된 쟁점을 포기한 것으로 보는 것, 규칙을 어긴 서면을 각하(strike)하는 것을 제재 수단에 추가했다고 보도됐음.\n그 밖에 항소 기각, 금전 제재, 변호사 징계 회부도 가능하다고 함.\n본인소송 당사자(pro se)에게도 적용되는지는 9월 제안 단계 보도에는 나왔으나 최종 문언에서 확인하지 못했음.\n\n배경은 AI가 지어낸 가짜 판례 인용 사건이 미국 법원에서 계속 쌓이고 있다는 점임.\n제5연방항소법원은 2024년 비슷한 규칙을 추진했다가 변호사단체의 반대로 접었다고 보도됐음.\n제10연방항소법원 규칙은 2026년 9월 제안돼 의견수렴을 거친 뒤 채택됐음.\n초기 보도는 'AI를 쓴 서면만 사람 검토를 받으라'는 식으로 소개했으나, 채택본은 AI 사용 여부와 무관하게 모든 서면에 같은 인증을 요구하는 방향으로 정리된 것으로 보임.\n\n이 글은 언론·로펌 보도에 근거했고 법원이 공개한 규칙 원문은 직접 확인하지 못했음.\n규칙의 정확한 조문 문구도 확인하지 못했음.\n\n한국 법원행정처 설문에서도 법관 다수가 AI 허위 판례가 담긴 서면을 경험했다고 답한 만큼, 서명자의 검증 책임을 규칙으로 못 박는 방식은 참고할 만함.\n\nAI 사용을 금지하지 않고 '사람이 확인했다'는 서명 책임을 무겁게 만든 것이 이번 규칙의 요지임.",
+  "sources": [
+    {
+      "label": "Law.com / National Law Journal (2026-11-23) - 10th Circuit Adopts Certification Rule for AI-Assisted Filings",
+      "url": "https://www.law.com/nationallawjournal/2026/11/23/10th-circuit-adopts-certification-rule-for-ai-assisted-filings-becomes-first-us-appeals-court-to-do-so/"
+    },
+    {
+      "label": "Law360 - In A First, 10th Circuit Addresses AI With New Rules",
+      "url": "https://www.law360.com/articles/2558970"
+    },
+    {
+      "label": "Legal Tech Digest - 10th Circuit Sets AI Certification Rule for Legal Filings with Sanctions",
+      "url": "https://www.legaltechdigest.com/news/10th-circuit-sets-ai-certification-rule-for-legal-filings-with-sanctions"
+    },
+    {
+      "label": "Brownstein - Tenth Circuit Latest Court to Require AI Certification",
+      "url": "https://www.bhfs.com/insight/tenth-circuit-latest-court-to-require-ai-certification/"
+    },
+    {
+      "label": "Dataconomy (2026-11-25) - US Appeals Court Adopts First AI Filing Verification Rule",
+      "url": "https://dataconomy.com/2026/11/25/us-appeals-court-adopts-first-ai-filing-verification-rule/"
+    },
+    {
+      "label": "FindLaw - 10th Circuit Proposes Rule To Require Certification of Filings Using AI",
+      "url": "https://www.findlaw.com/legalblogs/technologist/10th-circuit-court-of-appeals-proposes-rule-to-require-certification-of-filings-using-artificial-intelligence/"
+    }
+  ],
+  "updatedAt": "2026-11-30T23:41:12Z"
+}
