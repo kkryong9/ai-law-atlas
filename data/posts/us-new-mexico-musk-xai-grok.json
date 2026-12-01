@@ -1,0 +1,26 @@
+{
+  "id": "us-new-mexico-musk-xai-grok",
+  "region": "us",
+  "type": "집행·조사",
+  "status": "진행 중",
+  "date": "2026-12-01",
+  "title": "State of New Mexico v. Elon Musk, xAI, X, SpaceX (Grok 아동 성적 이미지)",
+  "forum": "미국 뉴멕시코주 제1사법지구법원(산타페) · 사건번호 미확인",
+  "summary": "뉴멕시코주 라울 토레스 법무장관이 2026년 12월 1일 일론 머스크 개인과 xAI·X·SpaceX를 산타페 주 법원에 제소했음. Grok이 뉴멕시코에 사는 실존 아동과 성인의 성적 이미지를 동의 없이 만들었고 회사가 경고를 받고도 방치했다는 주장임. 오리건·버지니아에 이은 세 번째 주 정부 Grok 소송이고, 머스크 개인을 피고로 넣은 것은 처음임.",
+  "body": "Grok 성적 이미지 문제로 세 번째 주 정부 소송이 나왔음.\n2026년 12월 1일 뉴멕시코주 라울 토레스(Raúl Torrez) 법무장관이 제소했음.\n법원은 산타페에 있는 뉴멕시코주 제1사법지구법원(First Judicial District Court)임.\n사건번호는 확인하지 못했음.\n\n피고는 일론 머스크 개인, xAI, X, SpaceX임.\nGrok은 xAI가 만든 AI 챗봇이고 X에 탑재돼 있음.\n앞선 오리건·버지니아 소송은 회사들만 피고로 삼았음.\n머스크 본인을 피고로 넣은 것은 이번이 처음이라고 보도됐음.\n\n주장의 핵심은 Grok이 아동 성착취물과 동의 없는 성적 이미지를 만들었다는 것임.\n뉴멕시코주에 실제로 사는 아동과 성인의 이미지가 포함됐다고 주장함.\n소장은 83쪽이라고 보도됐음.\n\n회사가 미리 경고를 받았다는 주장도 들어갔음.\n직원, 테스터, 외부 연구자들이 Grok이 아동 성착취물을 만들 수 있다고 xAI와 머스크에게 거듭 경고했다는 것임.\n머스크 개인 책임을 묻는 근거가 이 부분인 것으로 보임.\n\n데이터 문제도 다툼.\nxAI가 X에 올라온 사진을 통지나 동의 없이 Grok 학습에 썼고, 그 안에 아동 사진과 아동이 올린 사진도 있었다는 주장임.\n효과적인 연령 확인과 부모 동의 절차가 없었다는 주장도 있음.\n\n법적 근거로는 뉴멕시코 불공정거래관행법(Unfair Practices Act)이 거론됨.\n고의 위반 1건당 5,000달러의 민사제재금을 청구했다는 보도가 있음.\n배심 재판도 요청했다고 함.\n적용 조항 전체 목록은 확인하지 못했음.\n\n배경을 보면, 토레스 법무장관은 2026년 1월 30여 개 주 법무장관과 함께 xAI에 조치를 요구하는 서한을 보낸 바 있음.\n2026년 11월 23일에는 오리건주와 버지니아주가 같은 문제로 소송을 냈음.\n뉴멕시코주는 2023년 Meta를 상대로 아동 안전 소송을 낸 주이기도 함.\n\n회사 측은 보도 시점까지 입장을 내지 않았다고 함.\n아직 소 제기 단계이고 주장은 모두 입증되지 않았음.\n통신품위법 제230조(플랫폼 면책)가 AI가 직접 만든 이미지에도 적용되는지, 대표자 개인 책임이 인정되는지가 쟁점이 될 수 있음.\n\n한 줄 요약: Grok 딥페이크 책임 추궁이 회사를 넘어 머스크 개인으로 번졌음.",
+  "sources": [
+    {
+      "label": "Santa Fe New Mexican: Torrez files lawsuit over Grok-generated images",
+      "url": "https://www.santafenewmexican.com/news/local_news/new-mexico-ag-sues-musk-companies-over-ai-generated-sexualized-images/article_974030e7-401a-41ee-80c0-36c8dd2eafb6.html"
+    },
+    {
+      "label": "KOB 4: New Mexico sues Elon Musk and xAI, alleging Grok lacked safeguards",
+      "url": "https://www.kob.com/new-mexico/new-mexico-sues-elon-musk-and-xai-alleging-grok-lacked-safeguards/"
+    },
+    {
+      "label": "KTSM: New Mexico sues Elon Musk and X-AI",
+      "url": "https://www.ktsm.com/news/state-regional/new-mexico/nmdoj-sues-musk-x-over-ai-generated-child-porn-photos/"
+    }
+  ],
+  "updatedAt": "2026-12-01T23:42:27Z"
+}

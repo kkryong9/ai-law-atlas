@@ -1,0 +1,30 @@
+{
+  "id": "us-sdil-rosenstengel-courtroom-ai-ban",
+  "region": "us",
+  "type": "정책·지침",
+  "status": "발표",
+  "date": "2026-11-30",
+  "title": "일리노이남부연방지방법원 Rosenstengel 판사, 법정 변론 중 AI 사용 금지 (Huffman v. United States Steel 사건 계기)",
+  "forum": "미국 일리노이남부연방지방법원 (Nancy Rosenstengel 판사) · 사건번호 미확인",
+  "summary": "미국 일리노이남부연방지방법원 낸시 로젠스텡글 판사가 2026년 11월 30일 명령을 내고 자기 법정에서 심리·재판 중 변론에 AI를 쓰는 것을 금지했음. 한 변호사가 심리 내내 휴대폰 AI 답을 보고 읽은 일이 계기였고, 해당 변호사에게 제재는 하지 않았음. 법정 밖 리서치·서면 작성에 AI를 쓰는 것까지 막은 것은 아님.",
+  "body": "미국 연방판사가 법정 안에서 AI로 답변하는 것을 금지했음.\n2026년 11월 30일 일리노이남부연방지방법원 낸시 로젠스텡글(Nancy Rosenstengel) 판사가 명령을 냈음.\n자기 법정의 심리(hearing)와 재판(trial)에서 변호사와 본인소송 당사자가 변론에 AI를 쓰는 것을 '어떤 경우에도' 허용하지 않는다는 내용임.\n\n계기는 11월 이스트세인트루이스에서 열린 고용 사건 심리였음.\n사건명은 Huffman v. United States Steel이라고 보도됐음.\n사건번호는 확인하지 못했음.\n원고 측 변호사 톰 애플화이트(Tom Applewhite)가 판사 질문을 거의 매번 휴대폰에 입력하고, 답이 나오길 기다렸다가 화면을 읽었다고 함.\n답변 사이에 20~30초씩 멈추기도 했다고 보도됐음.\n심리 날짜를 11월 12일로 적은 보도가 있으나 명령 원문으로 확인하지는 못했음.\n\n판사는 그가 법원에 답하는 데 AI에 '거의 전적으로 의존했다(almost entirely dependent on it)'고 적었음.\n판사가 주의를 주고 직접 변론하라고 지시한 뒤에도 계속 썼다고 함.\n판사는 AI 도구에는 변호사에게 요구되는 판단력이 없다고 봤음.\n또 'AI에 의존하는 것은 구두변론의 목적과 근본적으로 맞지 않는다'고 적었다고 보도됐음.\n\n미국 연방지방법원 판사는 법원 전체 규칙과 별도로 자기 법정에만 적용되는 개별 규칙(standing order 등)을 둘 수 있음.\n이번 조치도 법원 전체가 아니라 이 판사의 법정 규칙을 바꾼 것임.\n\n제재는 없었음.\n판사는 애플화이트를 유능한 변호사라고 평가하고 징계나 제재를 하지 않았음.\n견책(reprimand)에 그쳤다고 표현한 보도도 있음.\n애플화이트는 로이터에 자신의 시스템이 인터넷에 연결되지 않은 채 자기 사건 기록 10년치를 검색하는 AI였고, 책임 있게 썼다고 말했다고 함.\n\n본안 사건의 결과는 보도마다 표현이 다름.\n원고가 이기지 못했고 AI 사용과는 무관한 이유였다는 보도가 있으나 구체적인 판단 내용은 확인하지 못했음.\n\n금지 범위는 제한적임.\n법정 밖에서 AI로 리서치하거나 서면을 쓰는 것까지 막은 것은 아니라고 보도됐음.\n지금까지 미국 법원의 AI 규율은 주로 서면 속 가짜 판례 인용에 대한 제재와 인증 의무였음.\n이번에는 '실시간 법정 변론'이라는 새로운 장면에 선을 그었다는 점이 다름.\n\n한국 법정에서도 변론 중 태블릿·휴대폰 사용이 늘고 있어 재판장의 소송지휘권 차원에서 같은 문제가 생길 수 있음.\n\n한 줄 요약: 서면은 AI가 도와도 되지만 법정에서 판사 질문에 답하는 것은 변호사 몫이라는 선이 그어졌음.",
+  "sources": [
+    {
+      "label": "ABA Journal: Federal judge says no to lawyers using chatbots in courtroom",
+      "url": "https://www.abajournal.com/news/article/federal-judge-says-no-to-lawyers-using-chatbots-in-her-courtroom"
+    },
+    {
+      "label": "Raw Story: 'Almost entirely dependent': Judge slaps down lawyer who let AI do the talking in court",
+      "url": "https://www.rawstory.com/courtroom-ai/"
+    },
+    {
+      "label": "DG Lab Haus(로이터 전재): 米国 判事が口頭弁論でのＡＩ利用を禁止に",
+      "url": "https://media.dglab.com/2026/12/01-reuters-01-6/"
+    },
+    {
+      "label": "24NewsHD: US judge bars lawyers from using AI in her courtroom",
+      "url": "https://www.24newshd.tv/01-Dec-2026/us-judge-bars-lawyers-using-ai-courtroom"
+    }
+  ],
+  "updatedAt": "2026-12-01T23:42:27Z"
+}
