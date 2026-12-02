@@ -1,0 +1,30 @@
+{
+  "id": "eu-nl-icecat-openai",
+  "region": "eu",
+  "type": "소송·판결",
+  "status": "진행 중",
+  "date": "2026-12-02",
+  "title": "Icecat v. OpenAI (네덜란드, 제품 데이터베이스 무단 스크래핑·데이터베이스권 침해 소송)",
+  "forum": "네덜란드 암스테르담 지방법원(Rechtbank Amsterdam) · 사건번호 확인하지 못함",
+  "summary": "암스테르담의 제품 데이터 회사 Icecat이 OpenAI가 자사 제품 데이터베이스를 대량 스크래핑해 ChatGPT 학습에 썼다며 암스테르담 지방법원에 소송을 냈다고 보도됐음. 데이터베이스권·저작권 침해 확인, 침해 중지와 모델에서의 데이터 삭제, 약 1억 5,500만 유로의 손해배상을 구함. 네덜란드 기업이 OpenAI를 상대로 낸 첫 소송으로 보도됐음.",
+  "body": "네덜란드 기업이 OpenAI를 상대로 처음으로 소송을 냈다고 보도됐음.\n원고는 암스테르담의 제품 데이터 회사 Icecat임.\n소장(dagvaarding)은 암스테르담 지방법원에 제출됐음.\n제출일은 12월 2일이라는 보도와 12월 3일이라는 보도가 엇갈려 확정하지 못했음.\n사건번호와 담당 재판부도 확인하지 못했음.\n\nIcecat은 전자제품 등 수많은 상품의 사양·이미지·설명을 모아 온라인 쇼핑몰과 유통업체에 제공하는 회사임.\n제품 정보를 데이터베이스로 만들어 라이선스로 파는 것이 사업 모델임.\n\nIcecat의 주장은 OpenAI가 이 데이터베이스를 허락 없이 긁어 가 ChatGPT 학습에 썼다는 것임.\nIcecat은 자사 서버 기록상 OpenAI의 자동화 시스템이 어떤 날에는 최대 140만 개 웹페이지를 요청했다고 밝혔음.\n청구는 데이터베이스권과 저작권 침해 확인, 침해 행위 중지, OpenAI 모델에서 자사 데이터 삭제, 손해배상임.\n손해액은 4년간 잃은 라이선스 수익을 약 1억 5,500만 유로로 추산한 금액이라고 함.\n\n이 사건의 핵심 법리는 EU의 데이터베이스권(sui generis database right)임.\nEU 데이터베이스 지침은 데이터를 모으고 검증하는 데 상당한 투자를 한 제작자에게 저작권과 별개의 권리를 줌.\n개별 제품 사양처럼 창작성이 없는 사실 정보라도, 데이터베이스의 상당 부분을 추출하면 침해가 될 수 있음.\n한국 저작권법의 데이터베이스제작자 보호와 비슷한 구조임.\n그래서 '사실 정보는 저작물이 아니다'라는 방어만으로는 부족할 수 있다는 점에서 주목됨.\n\nIcecat에 따르면 OpenAI는 소송 전 청구를 거부했음.\nOpenAI는 EU 저작권 지침의 텍스트·데이터 마이닝(TDM) 예외 등을 근거로 들었다고 Icecat은 전했음.\n신화통신 보도는 OpenAI가 미국법도 근거로 들었다고 적어, 출처마다 방어 논리 설명이 조금 다름.\nTDM 예외는 권리자가 기계가 읽을 수 있는 방식으로 이용을 유보(opt-out)하지 않았다면 데이터 마이닝을 허용하는 제도임.\nIcecat이 유보를 했는지, 데이터베이스권에도 TDM 예외가 똑같이 적용되는지가 쟁점이 될 것으로 보임.\n\n이번 내용은 Icecat의 발표와 언론 보도에 근거한 것이고, 소장 원문이나 OpenAI의 공식 입장은 직접 확인하지 못했음.\n주장은 아직 법원에서 다퉈지지 않았음.\n\n독일 GEMA 사건에 이어, 저작권이 아닌 데이터베이스권으로 AI 학습을 문제 삼는 EU 소송이 시작됐음.",
+  "sources": [
+    {
+      "label": "Iceclog(Icecat 블로그): Icecat Takes OpenAI to Court Over Large-Scale Infringement of Database and Copyrights",
+      "url": "https://iceclog.com/icecat-takes-openai-to-court-over-large-scale-infringement-of-database-and-copyrights/"
+    },
+    {
+      "label": "Xinhua: Dutch technology company sues OpenAI over alleged database and copyright infringement",
+      "url": "https://english.news.cn/20261203/89ed5dccc317430bb804222317c78667/c.html"
+    },
+    {
+      "label": "Cloud Expo: Icecat daagt OpenAI aan om productdata",
+      "url": "https://cloudexpo.nl/nieuws/icecat-daagt-openai-voor-de-rechter-wegens-scrapen-van-productdata"
+    },
+    {
+      "label": "MLQ.ai: Dutch data firm Icecat sues OpenAI for €155 million over scraping",
+      "url": "https://mlq.ai/news/dutch-data-firm-icecat-sues-openai-for-155-million-over-scraping/"
+    }
+  ],
+  "updatedAt": "2026-12-02T23:45:00Z"
+}

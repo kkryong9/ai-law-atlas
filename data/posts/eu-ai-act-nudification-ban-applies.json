@@ -1,0 +1,34 @@
+{
+  "id": "eu-ai-act-nudification-ban-applies",
+  "region": "eu",
+  "type": "입법·규제",
+  "status": "제정·시행",
+  "date": "2026-12-02",
+  "title": "AI Act '누디피케이션' 금지 조항 적용 개시 및 금지 관행 가이드라인 초안 의견수렴",
+  "forum": "EU 집행위원회 · AI Office",
+  "summary": "AI 옴니버스로 AI Act 제5조에 추가된, 비동의 성적 이미지와 아동 성착취물(CSAM)을 만드는 AI 시스템 금지가 2026년 12월 2일부터 적용됐음. 집행위원회는 같은 날 이 금지의 해석 가이드라인 초안을 공개해 2027년 1월 8일까지 의견을 받고, Google Play·Apple App Store·Google 검색·Meta에 누디피케이션 앱 대응에 관한 정보를 요청했다고 보도됐음.",
+  "body": "EU AI Act의 새 금지 조항이 2026년 12월 2일부터 적용됐음.\n대상은 실존 인물의 비동의 성적·친밀 이미지나 아동 성착취물(CSAM)을 만드는 AI 시스템임.\n흔히 사진 속 사람의 옷을 벗긴 것처럼 만드는 '누디피케이션(nudification)' 앱이 대표적임.\n\n이 금지는 원래 AI Act에 없었음.\n2026년 7월 관보에 실린 AI 디지털 옴니버스(Regulation (EU) 2026/1744)가 제5조 금지 목록에 추가했음.\n옴니버스는 고위험 의무를 미루면서도 이 금지는 앞당겨 넣은 것임.\n그 경과는 이 사이트의 Digital Omnibus 글에 정리돼 있음.\n\n보도에 따르면 이런 AI 시스템은 EU 시장에 출시하거나, 서비스에 투입하거나, EU에서 사용할 수 없음.\n제공자뿐 아니라 배치자(deployer), 즉 그런 목적으로 시스템을 쓰는 사업자도 금지 대상임.\n누디피케이션 전용 도구만이 아님.\n예견 가능한 오용을 막을 적절한 안전장치가 없는 범용 생성형 AI 시스템도 금지 범위에 들 수 있다고 보도됐음.\n이 부분이 범용 이미지 생성 서비스를 운영하는 기업에 가장 중요한 대목임.\n\n위반은 AI Act의 가장 높은 과징금 구간에 해당함.\n최대 3,500만 유로 또는 전 세계 매출의 7% 중 큰 금액임.\n집행은 회원국 당국과 AI Office가 나눠 맡음.\nAI Office 소관 AI 시스템에 대해서는 전용 신고 창구가 마련됐다고 함.\n\n집행위원회는 같은 날 이 금지가 어떻게 적용되는지 설명하는 가이드라인 초안을 공개했음.\n기존 '금지된 AI 관행 가이드라인'을 보완하는 문서임.\n의견수렴은 2027년 1월 8일까지임.\n\n집행위원회는 Google Play, Apple App Store, Google 검색, Meta에 누디피케이션 앱을 어떻게 다루고 어떤 완화 조치를 했는지 정보를 요청했다고 보도됐음.\n이 요청이 AI Act에 근거한 것인지 디지털서비스법(DSA)에 근거한 것인지는 확인하지 못했음.\n\n배경에는 2026년 초 xAI의 Grok이 실존 인물의 성적 이미지를 대량 생성해 논란이 된 사건이 있음.\n미국에서도 미네소타주 누디피케이션 금지법, 뉴멕시코·오리건·버지니아의 Grok 관련 소송 등 같은 문제가 이어지고 있음.\n\n이번 내용은 집행위원회 발표를 전한 언론 보도에 근거했고, 집행위원회 보도자료와 가이드라인 초안 원문은 직접 확인하지 못했음.\n관보상 정확한 조문 번호도 확인하지 못했음.\n\nEU에서 이미지 생성 기능을 제공하는 기업은 이제 '오용 방지 장치가 충분한가'를 금지 조항 기준으로 점검해야 함.",
+  "sources": [
+    {
+      "label": "European Commission: European AI Office (뉴스 목록)",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-office"
+    },
+    {
+      "label": "Sofia Globe: EU ban on AI 'nudification' apps starts to apply (2026-12-02)",
+      "url": "https://sofiaglobe.com/2026/12/02/eu-ban-on-ai-nudification-apps-starts-to-apply/"
+    },
+    {
+      "label": "Data Phoenix: EU asks platforms about nudification apps as AI Act ban applies",
+      "url": "https://dataphoenix.info/news/eu-ai-nudification-ban-application-platform-requests"
+    },
+    {
+      "label": "MLQ.ai: EU ban on AI nudifier apps takes effect, with fines up to 7% of turnover",
+      "url": "https://mlq.ai/news/eu-ban-on-ai-nudifier-apps-takes-effect-with-fines-up-to-7-of-turnover/"
+    },
+    {
+      "label": "CASRAI: EU Bans AI Nudification Apps From 2 December",
+      "url": "https://casrai.org/news/eu-ai-act-nudification-ban-applies-2026"
+    }
+  ],
+  "updatedAt": "2026-12-02T23:45:00Z"
+}
