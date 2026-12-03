@@ -1,0 +1,38 @@
+{
+  "id": "us-willis-kalibrate-ai-gas-pricing",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "진행 중",
+  "date": "2026-11-25",
+  "title": "Willis 외 v. Kalibrate Pricing Inc. 외 (AI 유가 책정 소프트웨어 담합 집단소송, Wawa·Speedway 등)",
+  "forum": "미국 펜실베이니아동부연방지방법원 · No. 2:26-cv-08986 (요약 자료 기준, 법원 기록으로 확인하지 못했음)",
+  "summary": "소비자 2명이 2026년 11월 25일 유가 책정 AI 소프트웨어 업체 Kalibrate와 Wawa·Speedway·Kwik Trip 등 주유소 체인을 상대로, 경쟁사 데이터를 쓰는 공용 가격 소프트웨어가 담합의 '허브' 역할을 했다며 셔먼법 위반 집단소송을 냈다. Kalibrate는 경쟁사 간 가격을 조정하지 않는다며 부인했다.",
+  "body": "2026년 11월 25일 주유소들이 AI 가격 소프트웨어로 휘발유 값을 올렸다는 집단소송이 제기됐음.\n법원은 펜실베이니아동부연방지방법원임.\n사건번호는 2:26-cv-08986, 사건명은 Willis v. Kalibrate Pricing Inc.로 정리한 자료가 있으나 법원 기록으로 직접 확인하지 못했음.\n\n원고는 소비자 2명임.\n뉴저지주의 Nichole Willis는 Wawa에서, 오하이오주의 Daryl Simonich는 Speedway에서 주유했다고 함.\n피고는 유가 책정 소프트웨어 업체 Kalibrate Pricing Inc.와 주유소 체인들임.\nWawa, QuickChek, Speedway, Kwik Trip, EG America(EG Retail), Murphy Oil USA가 포함됐음.\nWawa는 펜실베이니아·뉴저지 일대에서 유명한 편의점 겸 주유소 체인임.\n\n원고들 주장의 핵심은 이른바 '허브 앤 스포크(hub-and-spoke)' 담합임.\n가운데 허브(소프트웨어 업체)를 통해 바퀴살(경쟁 주유소들)이 서로 직접 합의하지 않고도 가격을 맞췄다는 구조임.\n소장은 Kalibrate의 소프트웨어가 주유기와 가격 표지판에 직접 연결되고 경쟁사 데이터를 이용해 가격을 추천한다고 주장했음.\n그래서 이 소프트웨어를 '담합의 중추신경계'라고 표현했다고 보도됐음.\nKalibrate가 고객사에 가격 결정의 최대 90%를 시스템에 맡기라고 광고했다는 주장도 담겼음.\n주유소들이 원래 서로 값을 깎으며 경쟁했는데 소프트웨어가 그 경쟁을 조정으로 바꿨다는 것임.\n\n청구원인은 셔먼법 제1조 위반 2건임.\n셔먼법 제1조는 경쟁을 부당하게 제한하는 합의를 금지하는 미국 연방 경쟁법의 기본 조항임.\n하나는 가격 담합 공모이고, 다른 하나는 정보교환 자체의 위법성으로 예비적으로 주장했다고 함.\n오하이오주 Valentine Act와 뉴저지주 반독점법 위반도 함께 주장했음.\n집단은 2022년 11월 23일 이후 해당 소프트웨어를 쓴 피고 주유소에서 주유한 사람들로 정했고 캘리포니아는 제외했다고 함.\n\n손해 추정에는 독일 주유소에 관한 2024년 연구를 미국 가격에 적용했다고 보도됐음.\n피고들의 실제 판매 자료에서 나온 수치는 아님.\n\nKalibrate CEO Charles Wetzel은 Kalibrate가 경쟁사 간 가격을 조정한다는 주장을 거부한다고 밝혔음.\n업계에 대한 근본적 오해라는 취지임.\nWawa 등 주유소 체인의 공식 입장은 보도마다 엇갈려 확인하지 못했음.\n\n이 소송은 6월 캘리포니아에서 다른 소매업체들을 상대로 제기된 유사 소송에 이은 것이라고 함.\n미국에서는 임대료 책정 소프트웨어 RealPage 사건 이후 '알고리즘 담합' 소송이 이어지고 있음.\n쟁점은 직접적 합의 없이 같은 알고리즘을 쓴 것만으로 셔먼법상 '합의'를 인정할 수 있느냐임.\n이 문제에 대해 법원들의 판단은 아직 엇갈리고 있음.\n\n지금은 소 제기 단계이고 법원 판단은 없음.\n피고들이 각하신청을 내면 담합의 개연성을 소장이 충분히 주장했는지가 먼저 다퉈질 것임.\n\nAI 가격 책정 도구의 경쟁법 리스크가 주택 임대에서 연료 소매로 넓어지고 있음.",
+  "sources": [
+    {
+      "label": "Philadelphia Inquirer: Wawa among gas retailers accused in lawsuit of using AI in illegal price-fixing scheme",
+      "url": "https://www.inquirer.com/news/pennsylvania/wawa-gas-prices-kalibrate-class-action-lawsuit-20261201.html"
+    },
+    {
+      "label": "NBC Philadelphia: Wawa accused of using AI to set prices at the pump",
+      "url": "https://www.nbcphiladelphia.com/news/local/higher-gas-prices-wawa-station-using-ai-lawsuit/4505770/"
+    },
+    {
+      "label": "FOX43: Plaintiffs accuse Turkey Hill, Wawa of inflating gas prices using AI pricing software",
+      "url": "https://www.fox43.com/article/money/consumer/plaintiffs-accuse-turkey-hill-wawa-of-inflating-gas-using-ai-pricing-software/521-7c102a03-e250-4e4f-a14e-0f9043e8667a"
+    },
+    {
+      "label": "PPC Land: Wawa, Speedway and 4 other gas chains face suit over shared AI pricing tool",
+      "url": "https://ppc.land/wawa-speedway-and-4-other-gas-chains-face-suit-over-shared-ai-pricing-tool/"
+    },
+    {
+      "label": "Northeast Times: Wawa, Speedway Named in Federal Gas Pricing Software Suit",
+      "url": "https://northeasttimes.com/2026/12/03/wawa-gas-prices-ai-kalibrate-lawsuit/"
+    },
+    {
+      "label": "Open Class Actions: Kalibrate AI Gas Price-Fixing Lawsuit",
+      "url": "https://openclassactions.com/lawsuits/antitrust/kalibrate-wawa-speedway-ai-gas-price-fixing-class-action-lawsuit.php"
+    }
+  ],
+  "updatedAt": "2026-12-03T23:40:00.000Z"
+}

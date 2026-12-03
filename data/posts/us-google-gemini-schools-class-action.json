@@ -1,0 +1,42 @@
+{
+  "id": "us-google-gemini-schools-class-action",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "진행 중",
+  "date": "2026-12-01",
+  "title": "Sophia 외 v. Google LLC 외 (학부모들, K-12 교육용 제품에서 Gemini 제거 요구 집단소송)",
+  "forum": "미국 텍사스동부연방지방법원 마셜지원 · 사건번호 2:26-cv-01076으로 보도됐으나 법원 기록으로 확인하지 못했음",
+  "summary": "8개 주의 학부모들이 2026년 12월 1일 Google·DeepMind 등을 상대로, 학교용 크롬북과 교육 제품에서 Gemini 등 AI 기능을 끄거나 학교·학부모가 통제할 수 있게 해 달라는 집단소송을 텍사스동부연방지방법원에 냈다. 금전배상은 구하지 않고 금지명령만 구한다. 비슷한 시기 민주당 하원의원들은 Google이 검색 접근을 지렛대로 AI를 학교에 밀어붙인다며 법무부·FTC에 조사를 요청했다.",
+  "body": "2026년 12월 1일 미국 학부모들이 Google을 상대로 학교에서 쓰는 Gemini를 빼 달라는 소송을 냈음.\n법원은 텍사스동부연방지방법원 마셜지원임.\n사건명은 Sophia et al v. Google LLC et al로 보도됐음.\n피고는 Alphabet, Google LLC, DeepMind라고 함.\n사건번호는 2:26-cv-01076이라는 보도가 있으나 법원 기록으로 직접 확인하지 못했음.\n제소일을 12월 2일로 적은 보도도 있으나 다수 보도는 12월 1일로 전함.\n\n원고는 8개 주의 학부모들임.\n본인과 미성년 자녀 11명을 대리해 소송을 냈다고 보도됐음.\n학교가 지급한 크롬북을 쓰는 K-12(초·중·고) 학생 전체를 집단(class)으로 삼겠다고 함.\n미국의 집단소송(class action)은 대표 원고가 같은 처지의 사람들 전체를 위해 소송하는 제도임.\n법원이 집단을 인증(class certification)해야 그 효력이 전체 구성원에게 미침.\n\n특이한 점은 돈을 청구하지 않았다는 것임.\n원고들은 금지명령(injunction)만 구했음.\nGoogle이 K-12 교육용 제품에서 Gemini와 관련 AI 기능을 끄도록 명령해 달라는 것임.\n그게 아니면 학교와 학부모가 AI 사용 여부를 정할 수 있게 해 달라고 했음.\n검색의 AI Overviews와 AI Mode도 학교 관리자가 끌 수 있게 해 달라는 요구가 담겼다고 보도됐음.\n학부모 알림과 모니터링 도구도 요구했다고 함.\n\n주장의 핵심은 세 가지임.\n첫째, Google이 8월에 학부모나 학교 관계자에게 알리지 않고 학교 전반에 Gemini를 켰다는 것임.\n둘째, 학생들이 과제를 AI에 맡기게 돼 비판적·분석적 사고력이 떨어진다는 것임.\n셋째, Google이 학교가 AI 기능을 끄면 검색 접근도 잃게 된다고 해 사실상 AI를 끼워 판다는 것임.\n챗봇이 사람이 아니라는 고지가 분명하지 않고 자해·자살 관련 안전장치가 부족하다는 주장도 담겼다고 보도됐음.\n원고들이 정확히 어떤 법률상 청구원인을 내세웠는지는 소장 원문을 보지 못해 확인하지 못했음.\n\nGoogle은 학교와 교사가 교실 내 기술을 통제할 수 있게 하고 있다는 입장을 냈다고 함.\n\n비슷한 시기 정치권도 움직였음.\n12월 1일자 POLITICO 보도에 따르면 민주당 하원의원 약 39명이 법무부(DOJ)와 연방거래위원회(FTC)에 조사를 요청했음.\n법무부에는 Google이 검색 독점력을 이용해 교육 분야에 AI를 심는지 살펴 달라고 했음.\nFTC에는 불공정·기만적 관행과 학생 개인정보 문제를 검토해 달라고 했음.\n보도에 따르면 Google은 AI 기능을 완전히 끄는 학교는 내년 초부터 검색 접근을 잃을 수 있다고 공지했음.\n별도 Gemini 도구는 꺼도 검색은 유지할 수 있지만 검색 자체의 AI 답변은 끌 수 없다고 함.\n법무부와 FTC가 조사를 시작하겠다고 밝힌 사실은 확인되지 않음.\n\n이 사건은 사이트에 정리한 Emma Doe v. Google과는 별개임.\n그 사건은 학교 크롬북의 Gemini가 13세 학생의 자살 계획을 도왔다는 손해배상 소송임.\n\n아직 소 제기 단계라 모두 원고 측 주장임.\nGoogle이 각하신청(motion to dismiss)을 낼지, 법원이 집단을 인증할지가 다음 관문임.\n마셜지원은 특허 소송으로 유명한 곳이라 관할 선택도 관심을 끌 수 있음.\n\n학교라는 공간에서 AI 기본 탑재와 검색 독점의 결합이 소송과 경쟁법 쟁점으로 동시에 올라온 사례임.",
+  "sources": [
+    {
+      "label": "Al Jazeera: US parents sue Google demanding removal of Gemini AI from schools",
+      "url": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools"
+    },
+    {
+      "label": "Fast Company: Google faces class action lawsuit by parents over AI in schools",
+      "url": "https://www.fastcompany.com/91651533/google-sued-parents-8-states-over-ai-schools"
+    },
+    {
+      "label": "Fortune: Parents are suing Google, claiming it's forcing students to use AI",
+      "url": "https://fortune.com/2026/12/02/parents-suing-google-class-action-lawsuit-ai-tools-search-feature"
+    },
+    {
+      "label": "Claims Journal: Google Sued by Parents Trying to Keep AI Out of Schools",
+      "url": "https://www.claimsjournal.com/news/national/2026/12/02/341603.htm"
+    },
+    {
+      "label": "Fox Business: Parents sue Google to block Gemini AI tools from classroom products",
+      "url": "https://www.foxbusiness.com/technology/parents-file-lawsuit-seeking-block-googles-ai-tools-school-systems"
+    },
+    {
+      "label": "PPC Land: Eight parents sue Google to pull Gemini from school Chromebooks",
+      "url": "https://ppc.land/eight-parents-sue-google-to-pull-gemini-from-school-chromebooks/"
+    },
+    {
+      "label": "Common Dreams: Dems Call for DOJ Probe of Google Effort to 'Strong-Arm Schools'",
+      "url": "https://www.commondreams.org/news/google-ai-schools-democrats"
+    }
+  ],
+  "updatedAt": "2026-12-03T23:40:00.000Z"
+}
