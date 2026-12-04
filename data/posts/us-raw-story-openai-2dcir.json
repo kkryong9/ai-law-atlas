@@ -1,0 +1,34 @@
+{
+  "id": "us-raw-story-openai-2dcir",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "결정·판결",
+  "date": "2026-12-04",
+  "title": "Raw Story Media v. OpenAI 항소심 (제2연방항소법원, 저작권관리정보 제거 청구 원고적격 인정)",
+  "forum": "미국 제2연방항소법원 · No. 25-1756 (In re: OpenAI, Inc. Copyright Litigation)",
+  "summary": "제2연방항소법원이 2026년 12월 4일 2대1로, Raw Story와 AlterNet이 OpenAI를 상대로 낸 '저작권관리정보(CMI) 제거' 청구를 원고적격 부족으로 각하한 1심을 뒤집었음. 저작권 침해 자체가 DMCA §1202(b)(1) 청구의 원고적격을 뒷받침하는 구체적 피해가 될 수 있다고 봤고, 사건은 소장 보정을 위해 1심으로 돌아감.",
+  "body": "미국 연방항소법원이 OpenAI를 상대로 한 언론사 소송을 되살렸음.\n제2연방항소법원은 2026년 12월 4일 2대1로 1심의 각하 판결을 취소하고 사건을 돌려보냈음.\n항소심 사건번호는 No. 25-1756이고, 사건명은 In re: OpenAI, Inc. Copyright Litigation으로 올라가 있음.\n\n원고는 Raw Story Media와 AlterNet Media임.\n둘 다 미국의 진보 성향 온라인 뉴스 매체임.\n피고는 OpenAI임.\n\n이 사건은 일반적인 저작권 침해 소송과 구조가 다름.\n원고들은 저작권 침해가 아니라 DMCA 제1202조(b)(1) 위반만 주장했음.\n이 조항은 저작자명, 제목, 저작권 고지 같은 저작권관리정보(CMI)를 고의로 지우는 행위를 별도로 금지함.\n원고들은 OpenAI가 ChatGPT 학습용 데이터를 만들면서 기사에서 기자 이름(바이라인)과 저작권 고지를 떼어냈다고 주장했음.\n\n1심은 뉴욕남부연방지방법원 콜린 맥마흔(Colleen McMahon) 판사였음.\n맥마흔 판사는 2024년 11월 원고들에게 원고적격(standing)이 없다며 소송을 각하했음.\n원고적격은 미국 헌법 제3조상 연방법원에 소송을 낼 자격으로, 원고에게 실제적이고 구체적인 피해가 있어야 인정됨.\n맥마흔 판사는 CMI가 지워진 원고 기사가 ChatGPT를 통해 누군가에게 실제로 퍼졌다는 주장이 없다고 봤음.\n정보 몇 줄이 지워졌다는 것만으로는 구체적 피해가 아니라는 취지였음.\n2025년 4월 원고들의 소장 보정도 무의미하다며 받아주지 않았고, 원고들은 2025년 7월 항소했음.\n\n항소심 재판부는 데니스 제이콥스(Dennis Jacobs), 리처드 웨슬리(Richard Wesley), 유니스 리(Eunice Lee) 판사였음.\n보도에 따르면 다수의견은 웨슬리 판사가 썼고, 제이콥스 판사가 반대의견을 냈음.\n\n원고들은 원고적격 근거로 두 가지 이론을 내세웠음.\n하나는 CMI 제거 자체가 DMCA가 보호하려는 이익을 침해한다는 이론임.\n다른 하나는 학습 데이터를 만들려고 기사를 무단 복제한 것 자체가 저작권 침해라는 피해이고, 그 피해가 CMI 제거 청구의 원고적격을 뒷받침한다는 이론임.\n\n다수의견은 두 번째 이론을 받아들였음.\n저작권 침해는 §1202(b)(1)의 CMI 제거 청구를 낼 수 있게 하는 헌법상 피해가 될 수 있다고 판단했음.\n그래서 원고들이 원고적격을 그럴듯하게 주장했고, 1심이 보정을 무의미하다며 거부한 것은 잘못이라고 봤음.\n첫 번째 이론, 즉 CMI 제거 자체만으로 피해가 되는지는 판단하지 않았다고 보도됐음.\n\n반대의견의 구체적 논리는 확인하지 못했음.\n\n이 판결은 본안 판단이 아님.\nOpenAI가 실제로 CMI를 지웠는지, 그것이 고의였는지는 1심에서 다시 다퉈야 함.\nOpenAI가 전원합의체 재심리를 신청할지도 아직 알 수 없음.\n\n그래도 의미는 큼.\n같은 법원의 다른 판사는 The Intercept 사건에서 §1202(b)(1) 청구를 살려둔 반면, 맥마흔 판사는 Raw Story 사건을 각하해 판단이 갈려 있었음.\n이번 항소심으로 뉴욕 연방법원 관할에서는 AI 학습 과정의 CMI 제거 청구가 원고적격 단계에서 쉽게 막히지 않게 됐음.\n저작권 등록이 없거나 공정이용 다툼을 피하고 싶은 권리자에게 DMCA 청구가 현실적인 대안이 될 수 있음.\n\n한 줄 정리: AI 학습을 위한 무단 복제가 곧 '구체적 피해'라는 논리로, 바이라인을 지운 학습 데이터 문제에 대한 소송의 문이 다시 열렸음.",
+  "sources": [
+    {
+      "label": "Justia: In re: OpenAI, Inc. Copyright Lit., No. 25-1756 (2d Cir. 2026-12-04)",
+      "url": "https://law.justia.com/cases/federal/appellate-courts/ca2/25-1756/25-1756-2026-12-04.html"
+    },
+    {
+      "label": "Courthouse News: News outlets score win in OpenAI copyright fight",
+      "url": "https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight/"
+    },
+    {
+      "label": "ChatGPT Is Eating the World: 2d Circuit opinion in Raw Story Media v. OpenAI",
+      "url": "https://chatgptiseatingtheworld.com/2026/12/04/2d-circuit-opinion-in-raw-story-media-v-openai-court-finds-article-iii-standing-reversing-district-courts-dismissal/"
+    },
+    {
+      "label": "Law News: Second Circuit revives news publishers' DMCA claim against OpenAI",
+      "url": "https://www.lawnews.co.uk/international/second-circuit-revives-news-publishers-dmca-claim-against-openai-over-chatgpt/"
+    },
+    {
+      "label": "IPWatchdog: News Sites Strike Out in Case Against OpenAI (2024 1심 각하)",
+      "url": "https://ipwatchdog.com/2024/11/08/news-sites-strike-case-openai-new-york-court/"
+    }
+  ],
+  "updatedAt": "2026-12-04T23:41:43+00:00"
+}
