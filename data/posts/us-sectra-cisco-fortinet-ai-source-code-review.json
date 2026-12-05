@@ -1,0 +1,26 @@
+{
+  "id": "us-sectra-cisco-fortinet-ai-source-code-review",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "결정·판결",
+  "date": "2026-12-04",
+  "title": "Sectra Communications AB v. Cisco Systems · v. Fortinet (상대방 소스코드를 AI 도구로 검토하게 해 달라는 신청 기각)",
+  "forum": "미국 텍사스동부연방지방법원 (Robert W. Schroeder III 판사) · No. 2:26-cv-00174 · No. 2:26-cv-00175",
+  "summary": "특허소송에서 원고 Sectra가 증거개시로 받은 Cisco·Fortinet의 소스코드를 AI 도구로 분석하게 해 달라고 신청했으나, 텍사스동부연방지방법원 슈로더 판사가 2026년 12월 4일 기각했음. 판사는 Sectra의 근거가 주로 편의와 비용 절감이어서, 코드가 의도치 않게 유출될 수 있다는 피고들의 우려를 넘지 못한다고 봤음.",
+  "body": "미국 특허소송에서 상대방 소스코드를 AI로 검토하는 것이 막혔음.\n텍사스동부연방지방법원 로버트 슈로더 3세(Robert W. Schroeder III) 판사가 2026년 12월 4일 원고 Sectra의 신청을 기각했다고 보도됐음.\n\n원고 Sectra Communications AB는 스웨덴 보안통신 회사임.\nSectra는 2026년 3월 Cisco와 Fortinet이 자사 특허를 침해하는 네트워크 보안 제품을 판다며 소송을 냈음.\n이 특허는 Sectra가 2019년 Columbitech AB를 인수하면서 얻은 것이라고 보도됐음.\n사건번호는 Cisco 사건이 No. 2:26-cv-00174, Fortinet 사건이 No. 2:26-cv-00175임.\n\n미국 특허소송에서는 증거개시(discovery) 절차로 피고가 침해 의심 제품의 소스코드를 원고 측에 보여줘야 하는 경우가 많음.\n다만 소스코드는 회사의 핵심 영업비밀이라 법원의 보호명령(protective order)으로 열람 방식을 엄격히 제한함.\n이 사건 보호명령은 코드 검토에 쓰는 소프트웨어를 코드 제공자가 승인하도록 정하고 있었음.\n동시에 막연한 낙인만으로 승인을 거부할 수는 없다는 조항도 있었다고 보도됐음.\n\nSectra는 AI 검토 도구가 '최신 최고의 검토 도구'라고 주장했음.\n검토용 컴퓨터는 인터넷에 연결되지 않으므로 AI가 밖으로 빠져나가는 일은 불가능하다고 했음.\n피고들의 반대는 AI에 대한 막연한 두려움일 뿐이라고도 했음.\n\nCisco와 Fortinet은 소스코드를 회사의 '왕관의 보석(crown jewels)'이라고 불렀음.\nAI 도구가 '샌드박스를 탈출(escape the sandbox)'해 허가 없이 인터넷에 접속할 위험이 있다고 주장했음.\n알려진 위험과 알 수 없는 위험이 모두 있다는 논리였음.\n\n슈로더 판사는 피고들 손을 들어줬음.\nSectra의 AI 도구 사용 근거는 주로 편의와 비용이라고 봤음.\n그 정도로는 의도치 않은 유출을 걱정하는 피고들의 우려를 넘을 수 없다고 판단했다고 보도됐음.\n명령 원문은 직접 확인하지 못했고, 내용은 Law360 등 보도에 따른 것임.\n\n이번 판단은 이 사건 보호명령의 문언을 전제로 한 개별 결정임.\nAI 도구로 증거개시 자료를 검토하는 것 자체를 일반적으로 금지한 것은 아님.\n미국 법원들은 2026년 들어 보호명령에 AI 관련 조항을 넣을지를 두고 사건마다 다른 판단을 내놓고 있음.\n\n소송 자료를 AI에 넣기 전에 보호명령부터 확인해야 한다는 실무 교훈을 주는 사례임.",
+  "sources": [
+    {
+      "label": "Law360: No AI Review Of Code In Cisco, Fortinet IP Case, Judge Says",
+      "url": "https://www.law360.com/cybersecurity-privacy/articles/2563313"
+    },
+    {
+      "label": "Law360: Cisco, Fortinet Fear Security Risk Of AI Use In Patent Case",
+      "url": "https://www.law360.com/articles/2539724"
+    },
+    {
+      "label": "Wisevoter: Judge Denies Sectra Bid to Use AI on Rival Code",
+      "url": "https://wisevoter.com/world/us/tx/2026/12/05/judge-denies-sectra-ai-tools-source-code-review"
+    }
+  ],
+  "updatedAt": "2026-12-05T23:42:41Z"
+}

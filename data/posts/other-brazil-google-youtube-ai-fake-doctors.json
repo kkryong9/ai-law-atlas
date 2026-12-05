@@ -1,0 +1,30 @@
+{
+  "id": "other-brazil-google-youtube-ai-fake-doctors",
+  "region": "other",
+  "type": "소송·판결",
+  "status": "결정·판결",
+  "date": "2026-12",
+  "title": "IFC·IT&E v. Google (브라질 상파울루 법원, YouTube AI '가짜 의사' 채널에 집단적 정신적 손해 200만 헤알)",
+  "forum": "브라질 상파울루 중앙법원(Foro Central) 제10민사부 (Andrea de Abreu 판사) · 공익민사소송, 사건번호는 확인하지 못했음",
+  "summary": "브라질 상파울루 법원이 AI 아바타로 의사를 사칭해 과학적 근거 없는 치료법을 홍보한 YouTube 채널을 신고 후에도 방치했다며 Google에 집단적 정신적 손해배상 200만 헤알을 명령했음. 원고 단체들은 1억 헤알을 청구했으나 법원은 과도하다고 봤고, 소송에서 특정된 108개 주소의 영상·채널을 계속 차단하라고 명령했음. 항소 가능한 1심 판결임.",
+  "body": "브라질 법원이 YouTube의 AI '가짜 의사' 영상에 대해 Google 책임을 인정했음.\n상파울루 중앙법원 제10민사부 안드레아 지 아브레우(Andrea de Abreu) 판사가 Google에 200만 헤알 배상을 명령했음.\n판결 사실은 2026년 12월 2일 알려졌고, 판결 선고일은 11월 25일이라는 보도가 있으나 확인하지 못했음.\n\n원고는 Instituto de Fiscalização e Controle(IFC)와 Instituto Tecnologia e Equidade(IT&E)임.\n두 곳 모두 브라질의 시민단체임.\n소송 형태는 공익민사소송(ação civil pública)임.\n개인 피해자가 아니라 단체가 사회 전체의 이익을 위해 내는 브라질식 집단소송이라고 보면 됨.\n\n문제 된 것은 AI로 만든 아바타가 의사 행세를 하며 과학적 근거 없는 치료법을 홍보한 YouTube 채널들임.\n판결은 브라질 보건부의 'Saúde com Ciência' 프로그램이 1월 1일부터 7월 10일 사이 가짜 의사 프로필 97개를 찾아냈다고 언급했다고 보도됐음.\n영상 조회 수가 7천만 회를 넘었다는 보도도 있으나 확인하지 못했음.\n\n판사의 핵심 논리는 신고를 받은 뒤에도 플랫폼이 가만히 있을 수 없다는 것임.\n위법한 것으로 신고된 콘텐츠에 대해 통지를 받은 이상 조치할 의무가 있다고 봤음.\n그래서 소송에서 특정된 YouTube 주소 108개에 연결된 영상과 채널을 계속 차단 상태로 유지하라고 명령했음.\n108개 주소 중 14개는 'AI 생성 콘텐츠' 표시만 붙인 채 수익화 없이 남아 있었다는 보도가 있음.\n\n배상액은 크게 줄었음.\n원고들은 1억 헤알을 청구했음.\n판사는 신고 뒤 일부 콘텐츠가 삭제된 점 등을 고려해 이 청구가 과도하다고 보고 200만 헤알만 인정했음.\n배상금은 브라질의 확산적 권리 보호 기금(Fundo de Defesa de Direitos Difusos)으로 들어감.\n보도된 환율 기준으로 약 35만 달러 수준임.\n\nGoogle은 소송에서 채널 전체 삭제와 지속적 감시 의무가 사전 검열이 될 수 있다고 주장했다고 보도됐음.\n판결에 대한 Google의 공식 입장은 확인하지 못했음.\n1심 판결이라 항소할 수 있음.\n원고 단체들은 배상액을 1억 헤알로 올리기 위해 항소하겠다고 밝혔음.\n\nAI 생성 사칭 콘텐츠에 대해 통지 후 조치하지 않은 플랫폼에 손해배상을 지운 사례임.",
+  "sources": [
+    {
+      "label": "CNN Brasil: Google terá que pagar R$ 2 milhões por médicos feitos por IA no YouTube",
+      "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/google-tera-que-pagar-r-2-milhoes-por-medicos-feitos-por-ia-no-youtube/"
+    },
+    {
+      "label": "Metrópoles: Google é condenado a pagar R$ 2 milhões por médicos de IA no YouTube",
+      "url": "https://www.metropoles.com/sao-paulo/google-e-condenado-a-pagar-r-2-milhoes-por-medicos-de-ia-no-youtube"
+    },
+    {
+      "label": "Agência GBC: Justiça condena Google a pagar R$ 2 milhões por vídeos de falsos médicos criados por IA",
+      "url": "https://agenciagbc.com/2026/12/03/justica-condena-google-a-pagar-r-2-milhoes-por-videos-de-falsos-medicos-criados-por-ia/"
+    },
+    {
+      "label": "LatinAmerican Post: Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
+    }
+  ],
+  "updatedAt": "2026-12-05T23:42:41Z"
+}
