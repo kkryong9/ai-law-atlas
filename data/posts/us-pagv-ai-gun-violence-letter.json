@@ -1,0 +1,30 @@
+{
+  "id": "us-pagv-ai-gun-violence-letter",
+  "region": "us",
+  "type": "정책·지침",
+  "status": "발표",
+  "date": "2026-12-03",
+  "title": "Prosecutors Against Gun Violence, AI 기업 10곳에 '총기폭력 계획 방지' 안전장치 요구 공개서한",
+  "forum": "Prosecutors Against Gun Violence (공동의장: 맨해튼 지방검사 Alvin Bragg · 콜럼버스 시검사 Zach Klein)",
+  "summary": "미국 검사 연합체 Prosecutors Against Gun Violence가 2026년 12월 3일 OpenAI·Anthropic·Meta·Google(Gemini)·Character.AI 등 AI 기업 10곳에 공개서한을 보냈음. 총기 개조·추적 불가 총기 제작 안내 거부, 위기 프로토콜, 고위험 대화의 사람 검토와 수사기관 연계 등을 요구했음. 법적 구속력은 없는 요청임.",
+  "body": "미국 검사들이 AI 챗봇 회사들에 총기폭력 계획을 돕지 못하게 하라고 공개적으로 요구했음.\n2026년 12월 3일 검사 연합체 Prosecutors Against Gun Violence(PAGV)가 AI 기업 10곳에 공개서한을 보냈다고 보도됐음.\n맨해튼 지방검사실도 같은 취지의 보도자료를 냈음.\n\nPAGV는 총기폭력 대응을 위해 만든 미국 검사들의 초당적 모임임.\n공동의장은 맨해튼 지방검사 앨빈 브래그(Alvin Bragg)와 오하이오주 콜럼버스 시검사 잭 클라인(Zach Klein)임.\n보도에 따르면 전국 검사 21명이 서명했고, 뉴욕시 5개 자치구 지방검사 전원과 덴버·시애틀의 검사장이 포함됐음.\n미국의 지방검사(District Attorney)는 카운티 단위로 선출되는 형사 기소 책임자임.\n\n수신 기업에는 OpenAI, Anthropic, Meta, Google(Gemini), Character.AI 등이 포함됐음.\n일부 보도는 OpenAI·Google·Anthropic만 언급해 수신 기업 목록은 보도마다 다름.\n10곳 전체 명단은 직접 확인하지 못했음.\n\n서한은 AI를 이용한 총기폭력을 '긴급한 우려'이자 '커지는 위협'이라고 표현했다고 함.\n배경으로 캐나다의 총기난사 사건과 플로리다·텍사스의 자살 사건에서 AI 대화가 문제 된 사례를 들었다고 보도됐음.\n캐나다 사건은 이 사이트에서 다룬 텀블러리지 사건과 관련된 것으로 보이나, 서한 원문으로 확인하지는 못했음.\n\n요구 사항은 보도 기준으로 다섯 갈래임.\n첫째, 총기 개조 방법, 추적 불가능한 총기 제작법, 신원조회 회피 방법 안내를 거부할 것.\n둘째, 폭력적이거나 자살 위험이 있는 이용자에게 위기 대응 프로토콜을 의무적으로 적용할 것.\n셋째, 이용자가 대화를 '역할극'이라고 바꿔 말해도 위기 프로토콜이 풀리지 않게 할 것.\n넷째, 고위험 대화는 사람이 검토하게 할 것.\n다섯째, 심각한 위협은 수사기관에 알릴 것.\n\nOpenAI에 대해서는 정책이 총기를 구체적으로 언급하지 않고 '무기 개발·조달·사용'을 막연히 금지할 뿐이라고 지적했다고 함.\n그래서 총기 관련 정책을 한곳에 공개하고 모델 수명 전체에 걸쳐 안전장치를 감사하라고 요구했다고 보도됐음.\n서한은 업계 경영진과의 면담도 요청했음.\n\n이 서한은 법적 구속력이 없는 요청임.\n검사들이 기업에 직접 명령할 권한은 없고, 소송이나 수사가 시작된 것도 아님.\n다만 주 법무장관들의 소송이 이어지는 가운데 형사 기소 기관까지 챗봇 안전을 공개적으로 문제 삼았다는 점에서 압박의 폭이 넓어졌음.\n몇몇 기업은 CNN에 테스트 이후 안전 조치를 개선했다고 답했다고 보도됐으나, 각 사의 공식 답변은 확인하지 못했음.\n서한 원문은 직접 열람하지 못했고 보도자료 제목과 언론 보도로 확인함.\n\n한 줄 정리: 미국 검사들이 AI 챗봇의 '총기폭력 조력'을 막을 구체적 안전장치 목록을 업계에 내밀었음.",
+  "sources": [
+    {
+      "label": "Manhattan District Attorney's Office: Prosecutors Against Gun Violence Urges AI Companies To Implement Safeguards",
+      "url": "https://manhattanda.org/prosecutors-against-gun-violence-urges-aicompanies-to-implement-safeguards-to-prevent-users-from-planning-acts-of-violence-on-their-platforms/"
+    },
+    {
+      "label": "ABC News (AP): Prosecutors want safeguards to stop AI chatbots from encouraging gun violence",
+      "url": "https://abcnews.com/Technology/wireStory/prosecutors-safeguards-stop-ai-chatbots-encouraging-gun-violence-138634592"
+    },
+    {
+      "label": "The Colorado Sun (2026-12-04)",
+      "url": "https://coloradosun.com/2026/12/04/denver-da-ai-chatbot-gun-violence-prevention/"
+    },
+    {
+      "label": "Finger Lakes 1: New York prosecutors press AI companies to block help with gun violence",
+      "url": "https://www.fingerlakes1.com/2026/12/04/new-york-prosecutors-press-ai-companies-to-block-help-with-gun-violence/"
+    }
+  ],
+  "updatedAt": "2026-12-06T23:42:33+00:00"
+}

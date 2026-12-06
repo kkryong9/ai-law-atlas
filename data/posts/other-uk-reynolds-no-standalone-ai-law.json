@@ -1,0 +1,30 @@
+{
+  "id": "other-uk-reynolds-no-standalone-ai-law",
+  "region": "other",
+  "type": "정책·지침",
+  "status": "발표",
+  "date": "2026-12-06",
+  "title": "영국 기업통상부 장관 레이놀즈, 독자적 AI 법 제정 거부 ('프런티어 모델 접근 잃을 위험')",
+  "forum": "영국 기업통상부(Department for Business and Trade) · BBC 'Sunday with Laura Kuenssberg' 인터뷰",
+  "summary": "영국 기업통상부 장관 조너선 레이놀즈가 2026년 12월 6일 BBC 인터뷰에서 영국만의 AI 법을 만들면 해외에서 개발된 프런티어 AI 모델에 접근하지 못할 위험이 있다며 새 AI 법 제정 요구를 거부했음. 대신 대비 태세·동맹국 협력·자체 역량 확보를 강조했음. 의회 일부는 AI 안전법 도입을 계속 요구하고 있음.",
+  "body": "영국 정부가 별도의 AI 법을 만들지 않겠다는 입장을 다시 밝혔음.\n2026년 12월 6일 조너선 레이놀즈(Jonathan Reynolds) 기업통상부 장관이 BBC 'Sunday with Laura Kuenssberg'에 출연해 이렇게 말했다고 보도됐음.\n\n레이놀즈 장관의 논리는 '의존성'임.\n영국은 첨단 AI 모델을 많이 쓰지만 그 대부분은 미국에서 만들어짐.\n영국이 혼자 규칙을 만들면 해외 개발사가 프런티어 모델을 영국에 내놓지 않을 수 있다는 것임.\n보도에 따르면 영국 AI 보안연구소(AI Security Institute)가 출시 전 모델을 미리 시험하는 접근권도 새 국내 규제기관이 생기면 줄어들 수 있다는 우려가 함께 거론됐음.\n\n대안으로 그는 분야별 접근을 내세웠음.\n대비 태세를 갖추고, 동맹국과 협력하고, 영국 기업이 참여하는 자체(sovereign) AI 역량을 확보하는 것이 맞다는 취지로 말했다고 함.\n영국은 지금도 AI 전용 법 없이 Ofcom·정보위원회(ICO) 같은 기존 규제기관이 각자 영역에서 AI를 다루고 있음.\n\n반대 목소리도 있음.\n하원 기업위원회 위원장인 노동당 리엄 번(Liam Byrne) 의원은 영국이 '손쓸 수 없는 처지가 아니다'라며 AI 안전법 도입을 요구했다고 보도됐음.\n의회 인권합동위원회는 2026년 9월 법정 AI 감독기구 설치를 권고한 바 있다고 함.\n\n영국은 저작권과 AI에 대해서도 2026년 3월 보고서에서 옵트아웃형 TDM 예외 도입을 일단 접고 시장 중심 라이선스 쪽으로 방향을 틀었음.\n이번 발언은 AI 전반에서도 '입법보다 협력과 기존 규제' 노선을 유지하겠다는 신호로 읽힘.\nEU가 AI Act를 단계적으로 적용하고 있는 것과 대조적임.\n\n한계도 있음.\n이번 발언은 방송 인터뷰이고 정부의 공식 정책 문서나 법안 철회 발표가 아님.\n실제로 해외 개발사가 영국 접근을 제한하겠다고 밝힌 사례도 보도에 나오지 않았고, 장관이 말한 것은 위험 가능성임.\nBBC 방송 원문은 직접 확인하지 못했고 이를 인용한 여러 매체 보도로 확인함.\n\n한 줄 정리: 영국은 '독자 AI 법을 만들면 최신 AI를 못 쓸 수 있다'는 이유로 포괄적 AI 입법에 다시 선을 그었음.",
+  "sources": [
+    {
+      "label": "MLQ: UK business secretary rejects new AI law, warns Britain risks losing access to frontier models",
+      "url": "https://mlq.ai/news/uk-business-secretary-rejects-new-ai-law-warns-britain-risks-losing-access-to-frontier-models/"
+    },
+    {
+      "label": "Crypto Briefing: UK government prioritises AI growth, rejects calls for new AI laws",
+      "url": "https://cryptobriefing.com/uk-government-rejects-new-ai-regulation/"
+    },
+    {
+      "label": "US News America: UK business secretary Jonathan Reynolds says a new AI law would risk access to frontier models",
+      "url": "https://usnewsamerica.com/uk-business-secretary-jonathan-reynolds-says-a-new-ai-law-would-risk-access-to-frontier-models/"
+    },
+    {
+      "label": "Chip Dispatch: UK Rejects Standalone AI Law Over Frontier Model Access",
+      "url": "https://chipdispatch.com/articles/britain-rejects-standalone-ai-law-over-frontier-model-access"
+    }
+  ],
+  "updatedAt": "2026-12-06T23:42:33+00:00"
+}
