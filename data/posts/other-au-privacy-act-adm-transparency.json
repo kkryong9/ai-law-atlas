@@ -1,0 +1,30 @@
+{
+  "id": "other-au-privacy-act-adm-transparency",
+  "region": "other",
+  "type": "입법·규제",
+  "status": "제정·시행",
+  "date": "2026-12-10",
+  "title": "호주 개인정보보호법 '자동화된 의사결정(ADM) 투명성 의무' 2026년 12월 10일 시행 (APP 1.7~1.9)",
+  "forum": "호주 연방 · Privacy Act 1988 (Privacy and Other Legislation Amendment Act 2024로 개정) · 감독기관 OAIC",
+  "summary": "호주에서 2026년 12월 10일부터 개인정보를 이용하는 컴퓨터 프로그램이 개인의 권리·이익에 중대한 영향을 줄 수 있는 결정에 쓰이면 그 사실을 개인정보처리방침에 공개해야 함(APP 1.7~1.9). 감독기관 OAIC는 2026년 9월 생성형 AI까지 포함하는 넓은 해석 지침을 냈고, 위반은 위반통지·시정통지 대상인 민사벌 조항으로 편입됐음.",
+  "body": "호주에서 AI·자동화 의사결정 공개 의무가 곧 시행됨.\n시행일은 2026년 12월 10일임.\n근거는 2024년 개정된 호주 개인정보보호법(Privacy Act 1988)의 호주 개인정보원칙(APP) 1.7~1.9임.\n\n내용은 이럼.\n기업이 개인정보를 이용해 돌아가는 컴퓨터 프로그램을 쓰고, 그 프로그램이 개인의 권리나 이익에 중대한 영향을 줄 수 있는 결정에 쓰인다면, 그 사실을 개인정보처리방침에 적어야 함.\n어떤 종류의 개인정보가 쓰이는지, 어떤 종류의 결정에 쓰이는지 등이 공개 대상으로 알려져 있음.\n\n감독기관인 호주 정보위원회(OAIC)는 2026년 9월 30일 해석 지침을 냈다고 정리돼 있음.\nOAIC는 '컴퓨터 프로그램'을 넓게 봄.\n규칙 기반 자동화, 머신러닝, 일반 소프트웨어, 생성형 AI 도구가 모두 포함된다고 함.\n사람이 결과를 검토한다는 사정만으로 대상에서 빠지지 않는다고 봤음.\n프로그램이 결정의 일부에만 쓰여도 대상이 될 수 있다고 했음.\n\n책임 주체는 원칙적으로 결정을 내리는 기업임.\n외부 업체의 소프트웨어를 써도 공개 의무는 그 정보를 이용해 결정하는 기업에 남는다는 것이 OAIC의 입장으로 보도됐음.\n다만 영업비밀에 해당하는 시스템 세부, 예컨대 공급업체나 모델 정보까지 공개할 필요는 없다는 해설이 있음.\n\n제재 장치도 있음.\n개정법은 APP 1.7을 개인정보보호법 제13K조 목록에 넣었음.\n이는 OAIC가 위반통지(infringement notice)나 시정통지(compliance notice)를 낼 수 있는 민사벌 조항이라는 뜻임.\n\n한국과 비교하면 이해가 쉬움.\n한국 개인정보 보호법은 2024년 3월부터 '완전히 자동화된 결정'에 대한 거부·설명 요구권과 처리방침 공개를 두고 있음.\n호주는 사람이 관여해도 대상이 될 수 있게 해 범위가 더 넓다고 볼 여지가 있음.\nEU AI Act처럼 AI 시스템 자체를 규제하는 방식이 아니라, 개인정보 처리방침의 투명성 의무로 접근했다는 점이 특징임.\n\n한계도 있음.\n이 의무는 공개 의무일 뿐, 자동화 결정 자체를 금지하거나 사전 승인을 요구하지 않음.\n'중대한 영향'의 범위는 앞으로 OAIC 집행과 사례로 구체화될 전망임.\nOAIC 지침 원문은 직접 열람하지 못했고, OAIC 발표 페이지 정보와 로펌 해설을 바탕으로 정리했음.\n\n한 줄 정리: 호주 기업은 12월 10일부터 'AI가 당신에 대한 중요한 결정에 쓰인다'는 사실을 개인정보처리방침에 적어야 함.",
+  "sources": [
+    {
+      "label": "OAIC — New resources on transparency for use of AI and automated decision-making",
+      "url": "https://www.oaic.gov.au/news/media-centre/new-resources-on-transparency-for-use-of-ai-and-automated-decision-making"
+    },
+    {
+      "label": "Allens — Mandatory automated decision-making disclosure requirements are coming (2026-10)",
+      "url": "https://www.allens.com.au/insights-news/insights/2026/10/mandatory-automated-decision-making-disclosure-requirements-are-coming-key-takeaways-from-the-oaic-guidance/"
+    },
+    {
+      "label": "Pinsent Masons Out-Law — OAIC consultation on ADM transparency obligation",
+      "url": "https://www.pinsentmasons.com/out-law/analysis/oaic-consultation-adm-transparency-obligation"
+    },
+    {
+      "label": "Legal500 — Transparency In Automated Decision-Making: What The OAIC Guidance Means",
+      "url": "https://www.legal500.com/intelligence/australia/privacy/transparency-in-automated-decision-making-what-the-oaic-guidance-means-for-your-business"
+    }
+  ],
+  "updatedAt": "2026-12-07T23:42:53Z"
+}

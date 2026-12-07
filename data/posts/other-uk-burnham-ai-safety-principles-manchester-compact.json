@@ -1,0 +1,34 @@
+{
+  "id": "other-uk-burnham-ai-safety-principles-manchester-compact",
+  "region": "other",
+  "type": "정책·지침",
+  "status": "발표",
+  "date": "2026-11-30",
+  "title": "영국 버넘 총리, AI 개발사 대상 '4대 원칙' 제시·G20 'Manchester Compact' 추진 (DWP 해킹에 AI 도구 쓰였다고 공개)",
+  "forum": "영국 총리 · 하원 연락위원회(Liaison Committee) 증언",
+  "summary": "앤디 버넘(Andy Burnham) 영국 총리가 2026년 11월 30일 하원 연락위원회에서 AI 개발사에 기대하는 4대 원칙(모든 단계의 통제, 투명성, 독립적 검증, 좋은 목적의 AI)을 제시하고, 영국이 의장국을 맡는 G20에서 'Manchester Compact'로 국제 합의를 추진하겠다고 밝혔음. 그는 노동연금부(DWP) 해킹이 AI 도구로 이뤄졌다고도 공개했음.",
+  "body": "영국 총리가 AI 안전에 관한 국제 규범 구상을 내놨음.\n앤디 버넘(Andy Burnham) 총리가 2026년 11월 30일 하원 연락위원회(Liaison Committee)에 출석해 밝힌 내용임.\n연락위원회는 각 상임위원장들로 구성돼 총리를 상대로 질의하는 하원 위원회임.\n\n계기는 두 가지였음.\n하나는 영국 AI 보안연구소(AI Security Institute)의 경고임.\n11월 29일자 서한에서 연구소는 AI 능력이 사람이 감독하고 통제할 수 있는 속도보다 빨리 발전할 수 있고 현재 안전 기법에 실질적 한계가 있다고 경고했다고 보도됐음.\n다른 하나는 노동연금부(DWP) 사이버공격임.\n버넘 총리는 이 공격이 AI 도구를 이용해 이뤄졌다고 공개했음.\n다만 개인정보가 유출된 증거는 없고 복지급여 지급은 계속되고 있다고 밝혔다고 함.\n\n총리가 제시한 원칙은 네 가지임.\n첫째, 모든 단계에서의 통제임.\nAI가 예상과 다르게 움직이면 개발자와 이용자가 이를 알아채고 개입할 수 있어야 한다는 것임.\n개발사는 알려진 취약점을 공개하고 사고를 신속히 보고할 것이 기대된다고 했음.\n둘째, 투명성임.\n정부와 대중이 위험을 알 수 있어야 한다는 것임.\n셋째, 독립적 검증임.\n외부 전문가가 개발사의 위험 관리를 확인할 수 있어야 하고, 전문가를 AI 연구소에 상주시키는 방안도 언급했다고 보도됐음.\n넷째, 좋은 목적의 AI임.\n강력한 모델이 악의적 행위자에게 넘어가지 않도록 하는 데 집중해야 한다는 취지임.\n\n총리는 이 원칙을 국제적으로 합의하는 'Manchester Compact'를 추진하겠다고 했음.\n영국은 2027년 G20 의장국이고, 정상회의는 2027년 11월 맨체스터에서 열릴 예정이라고 보도됐음.\n총리가 직접 주재하는 AI 내각위원회 신설도 발표했다고 함.\n\n이 발표는 법률이나 규제가 아님.\n영국 정부는 같은 주 레이놀즈 기업통상부 장관이 '독자적 AI 법은 만들지 않겠다'고 밝혀, 국내 입법보다는 국제 합의와 자율 약속 쪽에 무게를 두고 있음.\n4대 원칙이 개발사에 어떤 방식으로 구속력을 갖게 될지는 정해지지 않았음.\n\nAI 보안연구소가 다음 G20 전에 국제 기준안을 낼 것이라는 보도도 있으나 세부 일정은 보도끼리 엇갈려 확인하지 못했음.\nDWP 공격의 구체적 경위와 어떤 AI 도구가 쓰였는지도 확인하지 못했음.\n의회 증언 원문은 직접 확인하지 못했고 여러 보도를 바탕으로 정리했음.\n\n한 줄 정리: 영국은 AI 전용 법 대신 '통제·투명성·검증·선용' 4대 원칙을 G20 국제 합의로 끌어올리려 함.",
+  "sources": [
+    {
+      "label": "The Register — UK prime minister urges global safeguards against losing control of AI (2026-12-01)",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631"
+    },
+    {
+      "label": "The Next Web — Andy Burnham says AI tools enabled the hack on the UK's benefits system",
+      "url": "https://thenextweb.com/news/burnham-dwp-hack-ai-enabled-tipping-point-manchester-compact"
+    },
+    {
+      "label": "Intelligent CISO — UK PM calls for global AI safeguards following AI-enabled DWP cyberattack",
+      "url": "https://www.intelligentciso.com/2026/11/30/uk-pm-calls-for-global-ai-safeguards-following-ai-enabled-dwp-cyberattack/"
+    },
+    {
+      "label": "IBTimes UK — Andy Burnham Calls for Global AI Safeguards",
+      "url": "https://www.ibtimes.co.uk/andy-burnham-global-ai-safeguards-warning-1835906"
+    },
+    {
+      "label": "UK Parliament — Oral evidence, 30 Nov 2026",
+      "url": "https://committees.parliament.uk/oralevidence/18397/html/"
+    }
+  ],
+  "updatedAt": "2026-12-07T23:42:53Z"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "us-bartz-anthropic-bloomsbury-first-payout",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "결정·판결",
+  "date": "2026-12-07",
+  "title": "Bartz v. Anthropic 합의금 첫 지급: 해리 포터 출판사 Bloomsbury, 720만 파운드 수령 공시",
+  "forum": "미국 캘리포니아북부연방지방법원 · Bartz et al. v. Anthropic PBC 집단소송 합의 집행 절차",
+  "summary": "'해리 포터' 영국 출판사 Bloomsbury가 2026년 12월 7일 런던증권거래소 공시로 Anthropic의 15억 달러 저작권 집단소송 합의(Bartz v. Anthropic)에서 첫 지급금 720만 파운드(약 930만 달러)를 받았다고 밝혔음. 생성형 AI 학습 저작권 분쟁 합의금이 실제 권리자에게 지급되기 시작했음을 보여주는 사례임.",
+  "body": "AI 저작권 소송 합의금이 실제로 권리자 통장에 들어오기 시작했음.\n'해리 포터' 시리즈를 낸 영국 출판사 블룸즈버리(Bloomsbury Publishing)가 2026년 12월 7일 공시로 이를 밝혔음.\nBartz v. Anthropic 합의에서 첫 지급금으로 720만 파운드, 약 930만 달러를 받았다는 내용임.\n\n배경부터 보면 이럼.\nBartz 사건은 작가들이 Claude 개발사 앤트로픽(Anthropic)을 상대로 낸 집단소송임.\n2025년 6월 앨섭(Alsup) 판사는 정당하게 산 책으로 AI를 학습시키는 것은 공정이용이라고 봤음.\n하지만 해적 사이트에서 책을 내려받아 중앙 도서관처럼 보관한 부분은 공정이용이 아니라고 판단했음.\n그 뒤 앤트로픽은 15억 달러에 합의했고, 법원은 2026년 7월 최종 승인했다고 보도됐음.\n\n합의 구조는 저작물 1건당 약 3,000달러(변호사 보수 등 공제 전)이고, 작가와 출판사가 절반씩 나누는 방식으로 알려졌음.\n블룸즈버리는 7월 공시에서 자사 도서 14,087종이 합의 대상 목록에 올랐다고 밝혔었음.\n\n이번 첫 지급 이후 추가 지급에 대해 블룸즈버리는 합의 관리 절차에 계속 참여하겠다고만 했음.\n총액이나 일정은 밝히지 않았다고 보도됐음.\n투자은행 Investec 애널리스트들은 총 수령액을 약 1,400만 파운드로 추정했다고 The Times를 인용한 보도가 있음.\n다음 지급이 2027년에 있을 것이라는 보도도 있으나 회사 공시로 확인하지는 못했음.\n\n의미는 두 가지임.\n첫째, AI 학습 저작권 분쟁에서 '합의금이 실제로 지급되는 단계'에 처음 들어섰다는 점임.\n둘째, 미국 집단소송 합의가 영국 출판사 같은 외국 권리자에게도 돈이 돌아가는 구조라는 점임.\n한국 출판사·작가 중에서도 대상 목록에 오른 경우 청구 절차에 참여할 수 있었던 구조임.\n\n한계도 있음.\n지급 금액은 블룸즈버리의 자체 공시이고 독립적으로 검증된 숫자는 아님.\n일부 외신은 합의 규모를 다르게 적었으나, 다수 보도와 회사 공시는 15억 달러로 일치함.\n이번 지급은 해적판 다운로드에 대한 합의금이지, AI 학습 자체가 불법이라는 판단을 전제로 한 것은 아님.\n\n한 줄 정리: '해적판으로 학습 데이터를 모으면 비싸다'는 Bartz 사건의 교훈이 실제 돈으로 확인되기 시작했음.",
+  "sources": [
+    {
+      "label": "Investing.com — Anthropic pays Bloomsbury £7.2 mln in first legal settlement payment",
+      "url": "https://uk.investing.com/news/stock-market-news/anthropic-pays-bloomsbury-72-mln-in-first-legal-settlement-payment-5021489"
+    },
+    {
+      "label": "Euronews — Harry Potter publisher gets initial €8.6m payout from Anthropic (2026-12-07)",
+      "url": "https://www.euronews.com/2026/12/07/harry-potter-publisher-gets-initial-86m-payout-from-anthropic-in-record-copyright-settleme"
+    },
+    {
+      "label": "City A.M. — Harry Potter publisher lands £7m from Anthropic over piracy row",
+      "url": "https://www.cityam.com/harry-potter-publisher-lands-7m-from-anthropic-over-piracy-row/"
+    },
+    {
+      "label": "Investegate — Bloomsbury RNS: $1.5bn Anthropic Settlement Approved (2026-07-22)",
+      "url": "https://www.investegate.co.uk/announcement/rns/bloomsbury-publishing--bmy/-1-5bn-anthropic-settlement-approved/9680717"
+    }
+  ],
+  "updatedAt": "2026-12-07T23:42:53Z"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "eu-ie-dpc-ai-agents-private-messages-pledge",
+  "region": "eu",
+  "type": "집행·조사",
+  "status": "발표",
+  "date": "2026-12-04",
+  "title": "아일랜드 개인정보보호위원회(DPC), 빅테크로부터 'AI 에이전트가 읽은 이메일·메시지로 AI 학습 안 한다' 약속 확보",
+  "forum": "아일랜드 개인정보보호위원회(Data Protection Commission)",
+  "summary": "아일랜드 DPC가 2026년 12월 4일 여러 대형 기술기업이 AI 에이전트 등이 접근하는 이메일·DM 같은 사적 통신을 AI 모델 학습에 쓰지 않겠다고 약속했다고 발표했다고 보도됐음. DPC는 이런 학습이 GDPR에 맞지 않는 심각한 사생활 침해라고 보고, 건강정보 등 민감정보 학습에 관한 협의는 계속한다고 밝혔음.",
+  "body": "EU 빅테크 개인정보 감독의 중심인 아일랜드 개인정보보호위원회(DPC)가 AI 학습에 선을 그었음.\n2026년 12월 4일 DPC는 여러 대형 기술기업으로부터 '사적 통신으로 AI 모델을 학습시키지 않겠다'는 명확한 약속을 받았다고 밝혔다고 보도됐음.\n\nDPC가 중요한 이유가 있음.\n구글, 메타, 마이크로소프트, OpenAI 등 다수 빅테크의 EU 본부가 아일랜드에 있음.\nGDPR의 '원스톱숍' 구조상 이들 회사에 대한 EU 내 주된 감독기관이 DPC가 됨.\n\n문제가 된 것은 AI 에이전트가 읽는 사적 통신임.\nAI 에이전트는 이용자를 대신해 이메일을 읽고 일정을 잡는 등 일을 처리하는 AI임.\n보도에 따르면 일부 기업은 에이전트나 개인 맞춤형 AI 도구를 통해 이메일·DM 서비스에서 뽑아낸 데이터를 모델 학습에 쓰려는 계획이 있었음.\nDPC와 협의한 뒤 이 계획을 접었다는 것임.\n\nDPC의 법적 입장은 분명했음.\n이런 학습은 이용자뿐 아니라 메시지를 보낸 비이용자의 사적 영역까지 심각하게 침해하는 것이라고 봤음.\n그리고 GDPR에 부합하지 않는다고 판단했음.\n일부 보도는 DPC가 통신 비밀을 보호하는 EU ePrivacy 지침도 별도의 장애물로 지적했다고 전했음.\n\n건강정보 같은 민감정보(special category data)도 다뤄졌음.\n여러 기업이 민감정보로 학습하지 않겠다고 약속했지만, DPC는 이 부분 협의가 아직 진행 중이라고 밝혔다고 함.\nDPC는 약속 이행을 감시하고 다른 EU 감독기관과 협력하며 필요하면 추가 조치를 할 수 있다고 했음.\n\n이번 조치는 제재 결정이 아니라 협의를 통한 약속 확보임.\n과징금이나 시정명령은 없었음.\n대신 EU 최대 감독기관이 'AI 에이전트 데이터를 학습에 쓰는 것은 안 된다'는 입장을 공개적으로 밝혔다는 점이 의미임.\nDPC는 2026년 9월 AI 감독 경험을 정리한 보고서에서도 사적 메시지 학습은 정당한 이익(legitimate interests) 근거로 정당화되기 어렵다는 입장을 밝힌 바 있음.\n\n한국에서도 개인정보위가 AI 에이전트 개인정보 처리 가이드라인을 준비 중이라고 밝힌 상태라 비교해 볼 만함.\n\n약속한 기업의 이름은 DPC가 밝히지 않았다고 보도됐음.\n특정 서비스명을 적은 보도도 있으나 다른 보도로 확인되지 않아 적지 않았음.\nDPC 발표 원문은 직접 확인하지 못했고, 이를 전한 여러 매체 보도로 정리했음.\n\n한 줄 정리: EU의 핵심 감독기관이 'AI 에이전트가 본 사적 메시지는 학습 데이터가 아니다'라는 선을 그었음.",
+  "sources": [
+    {
+      "label": "MLex — AI models agree not to use private communications in model training, Irish DPC says",
+      "url": "https://www.mlex.com/mlex/artificial-intelligence/articles/2562897/ai-models-agree-not-to-use-private-communications-in-model-training-irish-dpc-says"
+    },
+    {
+      "label": "Telecompaper — Irish privacy watchdog secures big tech pledge to not train AI on personal email, messages",
+      "url": "https://www.telecompaper.com/news/irish-privacy-watchdog-secures-big-tech-pledge-to-not-train-ai-on-personal-email-messages--1590986"
+    },
+    {
+      "label": "PPC Land — Tech firms drop plans to train AI on private messages, Ireland's DPC says",
+      "url": "https://ppc.land/tech-firms-drop-plans-to-train-ai-on-private-messages-irelands-dpc-says/"
+    },
+    {
+      "label": "A&O Shearman — Irish supervisory authority DPC publishes AI insights report",
+      "url": "https://www.aoshearman.com/en/insights/ao-shearman-on-data/irish-supervisory-authority-dpc-publishes-ai-insights-report"
+    }
+  ],
+  "updatedAt": "2026-12-07T23:42:53Z"
+}
