@@ -1,0 +1,30 @@
+{
+  "id": "us-ortholonestar-lyric-insurers-ai-antitrust",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "진행 중",
+  "date": "2026-12-07",
+  "title": "OrthoLoneStar v. Lyric 외 (AI 청구 심사 플랫폼을 매개로 한 건강보험사 '허브 앤 스포크' 담합 집단소송)",
+  "forum": "미국 펜실베이니아동부연방지방법원(필라델피아) · 사건번호는 확인하지 못했음",
+  "summary": "텍사스의 정형외과 그룹 OrthoLoneStar가 2026년 12월 7일 청구 심사(claims-editing) 업체 Lyric과 Aetna·Cigna·Wellpoint·HCSC 4개 건강보험사를 상대로 필라델피아 연방법원에 집단소송을 냈음. 보험사들이 Lyric의 AI 기반 플랫폼에 청구 데이터를 모아 주고 같은 지급 규칙을 써서 의료기관 지급액을 함께 깎았다는 '허브 앤 스포크' 담합 주장임.",
+  "body": "미국 건강보험사들이 AI 청구 심사 플랫폼을 통해 담합했다는 집단소송이 제기됐음.\n원고는 텍사스의 정형외과 의료기관 그룹 OrthoLoneStar임.\n2026년 12월 7일 밤 필라델피아 연방법원(펜실베이니아동부연방지방법원)에 소장이 접수됐다고 보도됐음.\n사건번호와 담당 판사는 확인하지 못했음.\n\n피고는 Lyric과 4개 보험사임.\nLyric은 보험사 대신 의료기관의 진료비 청구를 검토해 어떤 항목을 얼마나 지급할지 규칙을 적용하는 청구 심사(claims-editing) 업체임.\n보험사는 Aetna, Cigna, Wellpoint(옛 Elevance 계열 브랜드), Health Care Service Corporation(HCSC)으로 보도됐음.\n보도마다 피고 표기가 조금씩 달라(예: Elevance Health 또는 Wellpoint, Cigna 계열 법인) 정확한 피고 법인 목록은 확인하지 못했음.\n\n주장의 뼈대는 '허브 앤 스포크(hub-and-spoke)' 담합임.\n허브 앤 스포크는 경쟁자들이 서로 직접 합의하지 않고 가운데 있는 한 업체(허브)를 통해 행동을 맞추는 구조를 말함.\n미국 셔먼법 제1조는 경쟁자 사이의 가격 담합을 금지하고, 이런 간접 구조도 담합으로 볼 수 있다는 판례가 있음.\n원고는 Lyric이 허브, 보험사들이 바퀴살(스포크)이라고 주장함.\n보험사들이 각자의 청구 데이터를 공통 중개자인 Lyric에 넘겼고, Lyric은 이를 바탕으로 경쟁 보험사들에 적용할 지급 규칙을 만들었다는 것임.\n그 결과 보험사들이 의료기관에 주는 금액을 두고 경쟁하지 않게 됐다는 주장임.\n한 보도는 보험사들이 다른 소송에서는 경쟁사가 못 보도록 청구 데이터를 봉인해 달라고 법원에 요청해 왔다는 점을 원고가 지적했다고 전했음.\n\n규모 주장도 큼.\n보도에 따르면 Lyric은 연간 100억 건의 청구 항목을 처리하고 미국 전체 청구의 절반 이상을 검토한다고 함.\n소장은 Lyric이 고객사에 연 200억 달러의 절감 효과를 낸다고 스스로 홍보했다는 점을 인용했다고 보도됐음.\n피고 보험사들은 미국 상업보험 가입자의 40% 이상을 차지한다는 주장임.\n\n원고는 2022년 12월부터 지금까지 Lyric의 ClaimsXten을 거친 청구에 대해 네트워크 내·외 의료기관 두 개의 집단을 구성하겠다고 함.\n청구는 3배 손해배상(treble damages)이며, 미국 독점금지법은 담합 피해자에게 실손해의 3배를 배상하도록 함.\nRICO(조직범죄처벌법) 청구도 포함됐다는 보도가 있음.\n구체적 청구 금액은 소장에 적히지 않았다고 보도됐음.\n\n이 사건은 이미 진행 중인 MultiPlan 알고리즘 가격 책정 소송과 같은 흐름에 있음.\n일리노이 연방법원은 2025년 6월 MultiPlan과 보험사들에 대한 독점금지 청구에 대해 기각 신청을 받아들이지 않았음.\n공통 알고리즘·플랫폼을 통한 '알고리즘 담합'이 의료비 지급 분야로 넓어지는 모습임.\n\n한계도 분명함.\n모든 내용은 소장 주장이고 법원 판단은 아직 없음.\nLyric과 보험사들은 보도 시점에 입장을 내지 않았거나 혐의를 다툴 것으로 보임.\n소장 원문은 직접 확인하지 못했고 언론 보도로 확인했음.\n\n한 줄 정리: 경쟁사들이 같은 AI 플랫폼에 데이터를 모아 같은 규칙을 쓰면 담합이 되느냐는 질문이 이번엔 건강보험 지급액에서 제기됐음.",
+  "sources": [
+    {
+      "label": "Courthouse News – AI-based antitrust suit filed against nation's largest health insurers",
+      "url": "https://www.courthousenews.com/ai-based-antitrust-suit-filed-against-nations-largest-health-insurers/"
+    },
+    {
+      "label": "Insurance Business – Lyric, four top insurers hit with antitrust and RICO class action",
+      "url": "https://www.insurancebusinessmag.com/us/news/risk-compliance-legal/lyric-four-top-insurers-hit-with-antitrust-and-rico-class-action-over-claimsediting-cartel-600351.aspx"
+    },
+    {
+      "label": "Law360 – Health Insurers Accused Of Using AI Tool To Fix Payments",
+      "url": "https://www.law360.com/articles/2564482/health-insurers-accused-of-using-ai-tool-to-fix-payments"
+    },
+    {
+      "label": "King & Spalding – MultiPlan algorithmic pricing antitrust claims survive motion to dismiss",
+      "url": "https://www.kslaw.com/insights/articles/multiplan-algorithmic-pricing-antitrust-claims-survive-motion-to-dismiss"
+    }
+  ],
+  "updatedAt": "2026-12-09T23:42:30.000Z"
+}

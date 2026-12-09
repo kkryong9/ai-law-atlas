@@ -1,0 +1,26 @@
+{
+  "id": "eu-coe-cepej-ai-evidence-deepfake-guidelines",
+  "region": "eu",
+  "type": "정책·지침",
+  "status": "발표",
+  "date": "2026-12",
+  "title": "유럽평의회 CEPEJ, '딥페이크 등 AI 영향 증거에 관한 재판 지침' 채택",
+  "forum": "유럽평의회(Council of Europe) 유럽사법효율위원회(CEPEJ)",
+  "summary": "유럽평의회 산하 유럽사법효율위원회(CEPEJ)가 AI로 만들어지거나 가공된 증거, 특히 딥페이크를 재판에서 어떻게 다룰지에 관한 지침을 채택했다고 2026년 12월 초 발표했음. AI가 쓰였다는 이유만으로 증거를 배제하지 말고, 조작 증거와 함께 진짜 증거까지 불신하는 '거짓말쟁이의 배당(liar's dividend)'도 관리해야 한다는 내용임.",
+  "body": "유럽의 사법 협력 기구가 딥페이크 시대의 증거 판단 지침을 내놓았음.\n유럽평의회 산하 유럽사법효율위원회(CEPEJ)가 'AI 영향을 받은 증거(딥페이크 포함)에 관한 지침'을 채택했음.\n유럽평의회 포털에 발표가 실렸고, 이를 다룬 보도는 2026년 12월 8일자임.\n정확한 채택일과 문서번호는 확인하지 못했음.\n\n유럽평의회는 EU와 다른 기구임.\n46개 회원국이 참여하는 인권·법치 기구로 유럽인권재판소를 두고 있음.\nCEPEJ는 회원국 법원의 효율과 품질을 높이기 위한 기준을 만드는 위원회임.\nCEPEJ 지침은 법적 구속력이 없는 권고이지만 각국 법원 실무와 입법의 참고 기준이 됨.\n\n지침의 첫째 원칙은 'AI가 쓰였다는 이유만으로 배제하지 말라'는 것임.\n증거를 만들거나 처리하는 데 AI가 쓰였다는 사정만으로 증거능력을 부정해서는 안 된다고 했음.\n스마트폰 사진 보정처럼 AI 처리가 일상화된 현실을 반영한 것으로 보임.\n\n둘째는 두 방향의 위험을 함께 관리하라는 것임.\n하나는 조작된 증거가 법정에 들어오는 위험임.\n다른 하나는 '거짓말쟁이의 배당(liar's dividend)'임.\n이는 딥페이크가 흔해지면서 진짜 증거도 '딥페이크'라고 우기며 불신을 유도하는 현상을 말함.\n지침은 법원이 근거 없는 불신으로 진정한 증거를 배척하지 않도록 해야 한다고 봤음.\n\n셋째는 공정한 재판 보장임.\n증거의 진정성을 다투는 절차도 공정한 재판을 받을 권리를 지켜야 한다고 했음.\n사실 인정과 법 적용, 판결에 대한 책임은 끝까지 법원에 있다고 못 박았음.\n\n배경을 보면 CEPEJ는 2025년 12월 '법원의 생성형 AI 사용 지침'도 채택한 바 있음.\n그 지침에서도 판사가 딥페이크와 합성 콘텐츠 같은 새로운 AI 증거를 알아볼 역량을 갖춰야 한다고 했음.\n이번 지침은 그 문제를 증거법 쪽에서 구체화한 것임.\n미국에서도 연방증거규칙 자문위원회가 AI 생성 증거에 관한 규칙 개정을 논의하고 있음.\n\n한계도 있음.\n지침 원문 전체는 직접 확인하지 못했고 유럽평의회 발표와 보도로 확인했음.\n진정성 입증 책임을 누가 지는지, 감정 기준을 어떻게 둘지 같은 세부 내용은 확인하지 못했음.\n\n한국 법원도 딥페이크 증거 다툼이 늘고 있어 참고할 만한 기준임.\n\n한 줄 정리: AI가 쓰였다고 증거를 버리지도, 딥페이크라는 주장만으로 진짜 증거를 버리지도 말라는 것이 유럽 사법 기준의 방향임.",
+  "sources": [
+    {
+      "label": "Council of Europe – Guidelines on AI-influenced evidence including \"deepfakes\" in judicial proceedings",
+      "url": "https://www.coe.int/en/web/portal/-/guidelines-on-ai-influenced-evidence-including-deepfakes-in-judicial-proceedings"
+    },
+    {
+      "label": "Wisevoter – European Body Adopts Guidelines on AI Evidence in Courts (2026-12-08)",
+      "url": "https://wisevoter.com/world/2026/12/08/european-guidelines-ai-deepfake-court-evidence"
+    },
+    {
+      "label": "CEPEJ(2025)18Final – Guidelines on the use of generative AI for courts",
+      "url": "https://rm.coe.int/cepej-2025-18final-en-draft-guidelines-on-the-use-of-generative-ai-for/48802a4ad1"
+    }
+  ],
+  "updatedAt": "2026-12-09T23:42:30.000Z"
+}
