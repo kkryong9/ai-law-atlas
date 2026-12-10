@@ -1,0 +1,38 @@
+{
+  "id": "us-doj-super-intelligence-corporate-compliance-memo",
+  "region": "us",
+  "type": "정책·지침",
+  "status": "발표",
+  "date": "2026-12-03",
+  "title": "미국 법무부, 'AI 관여 기업범죄' 기소 판단·준법프로그램 평가 지침 발표 (블랜치 법무장관 메모)",
+  "forum": "미국 법무부(DOJ) · Super Intelligence Task Force",
+  "summary": "토드 블랜치 미국 법무장관이 2026년 12월 3일 AI가 관여한 기업 비위 사건에서 검사가 무엇을 따져야 하는지 정리한 메모를 내려보냈음. 새 법적 의무를 만들지는 않지만, 회사 기록으로 AI가 무엇을 했고 사람이 무엇을 지시했는지 재구성할 수 있는지, '데이터 무보존(zero data retention)' 설정이 합리적이었는지를 따지라고 했음. AI에 일을 맡겼다는 사실이 회사나 임직원의 책임을 면해 주지는 않는다는 입장임.",
+  "body": "미국 법무부가 AI가 끼어든 기업범죄를 어떻게 볼지에 관한 내부 지침을 냈음.\n토드 블랜치(Todd Blanche) 법무장관이 2026년 12월 3일 법무부 각 부서장과 연방검사장에게 보낸 메모임.\n제목은 'Prosecutorial Considerations and Evaluation of Corporate Compliance Programs Involving Super Intelligence'로 보도됐음.\n법무부 'Super Intelligence Task Force'와 함께 만든 문서라고 함.\n\n이 태스크포스는 2026년 10월 13일 법무장관 메모로 설치되고 11월 5일 공개됐다고 보도됐음.\n기존 법무부 AI 태스크포스는 여기에 흡수됐다고 함.\n\n배경부터 보면, 미국 검사는 기업을 기소할지 정할 때 그 회사의 준법프로그램(compliance program)이 실제로 작동했는지를 봄.\n법무부에는 이를 평가하는 기존 지침(Evaluation of Corporate Compliance Programs)이 있음.\n이번 메모는 그 지침을 AI 사용 상황에 맞게 보충하는 성격임.\n\n법무부는 일반적인 AI 규제기관 역할을 하지 않겠다고 밝혔음.\n별도의 AI 법체계를 만드는 것도 아니고 새 법적 의무를 부과하지도 않는다고 했음.\n기존 법을 AI가 관여한 사건에 그대로 적용한다는 것임.\n\n핵심은 기록임.\n검사는 회사 기록으로 AI가 무엇을 했는지, 사람이 AI에 무엇을 지시했는지 재구성할 수 있는지를 확인하라는 것임.\n대화·작업 기록을 남기지 않는 '데이터 무보존' 설정도 따로 언급됐음.\n메모가 이를 금지하지는 않지만, 그 사용의 위험에 비춰 합리적인 선택이었는지, 회사가 다른 증거를 남겼는지를 따지라고 했다고 보도됐음.\n\n책임 원칙도 제시됐음.\nAI가 예상하지 못한 행동을 했다는 사실만으로 형사책임이 성립하지는 않음.\n반대로 AI에 업무를 맡겼다고 해서 회사나 임직원이 책임을 피할 수도 없음.\n기술적 불확실성이 있다고 해서 자진신고(voluntary self-disclosure) 검토를 미뤄서는 안 된다는 내용도 들어 있다고 함.\n\n한계도 있음.\n메모는 GDPR 같은 해외 개인정보법 때문에 기록을 지운 경우를 어떻게 볼지는 다루지 않았다는 지적이 있음.\n구속력 있는 규정이 아니라 검사의 재량 판단 기준이라는 점도 감안해야 함.\n메모 원문은 직접 열람하지 못했고, 법무부 자료와 로펌·전문매체 해설을 통해 확인한 내용임.\n\nAI 에이전트를 업무에 쓰는 기업이라면 '무엇을 시켰고 무엇을 했는지' 남기는 로그 관리가 이제 형사 리스크 관리 항목이 됐음.",
+  "sources": [
+    {
+      "label": "Fried Frank: DOJ Issues New Guidance on Corporate Compliance Programs Involving Artificial Intelligence",
+      "url": "https://www.friedfrank.com/news-and-insights/doj-issues-new-guidance-on-corporate-compliance-programs-involving-artificial-intelligence-13293"
+    },
+    {
+      "label": "JD Supra: Justice Department Issues Guidance On Evaluating Corporate Compliance Programs For Artificial Intelligence",
+      "url": "https://www.jdsupra.com/legalnews/justice-department-issues-guidance-on-4446455/"
+    },
+    {
+      "label": "ExecutiveGov: DOJ Details How Prosecutors Will Judge Corporate AI Use",
+      "url": "https://www.executivegov.com/articles/doj-super-intelligence-task-force-corporate-compliance-guidance"
+    },
+    {
+      "label": "ComplexDiscovery: DOJ tells prosecutors to ask whether companies can reconstruct what their AI did",
+      "url": "https://complexdiscovery.com/doj-ai-compliance-guidance-reconstruct-ai-actions/"
+    },
+    {
+      "label": "Akin: Department of Justice Launches Super Intelligence Task Force",
+      "url": "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/department-of-justice-launches-super-intelligence-task-force"
+    },
+    {
+      "label": "법률신문: 美 법무부 “AI 통제 여부 기소 때 감안한다”",
+      "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230769"
+    }
+  ],
+  "updatedAt": "2026-12-10T23:41:39.000Z"
+}

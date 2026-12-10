@@ -1,0 +1,30 @@
+{
+  "id": "us-airbnb-tillman-ai-protective-order",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "결정·판결",
+  "date": "2026-12-02",
+  "title": "Airbnb, Inc. v. Tillman (AI 에이전트에 기밀 폴더 접근을 허용한 것도 보호명령상 'AI 제출'에 해당)",
+  "forum": "미국 캔자스연방지방법원 · No. 2:25-cv-02702 (Jennifer B. Wieland 치안판사)",
+  "summary": "캔자스연방지방법원 Wieland 치안판사는 2026년 12월 2일, 상표 분쟁에서 본인소송 중인 피고가 ChatGPT 계정과 연결된 Codex 데스크톱 작업공간에 Airbnb의 기밀 자료 폴더 접근을 허용한 것이 보호명령의 AI 조항 위반이라고 판단했음. 파일을 외부에 업로드하지 않았어도 AI 프로그램이 로컬 기밀문서를 읽게 했다면 'AI 도구에 제출'한 것이라는 판단임. 다만 AI 사용 전면 금지나 AI로 작성한 서면 배제 요청은 받아들이지 않았음.",
+  "body": "AI 에이전트가 내 컴퓨터 폴더를 읽게 한 것도 '자료를 AI에 넘긴 것'이라는 결정이 나왔음.\n미국 캔자스연방지방법원 Jennifer B. Wieland 치안판사가 2026년 12월 2일 내린 결정임.\n사건은 Airbnb, Inc. v. Tillman, No. 2:25-cv-02702임.\n\n원고는 숙박 공유 플랫폼 에어비앤비임.\n피고 Alan Tillman은 변호사 없이 직접 소송하는 본인소송(pro se) 당사자이고, 상표 분쟁의 상대방임.\n치안판사(magistrate judge)는 증거개시 같은 절차 문제를 주로 맡는 연방법원 판사임.\n\n미국 소송에서는 증거개시(discovery)로 상대방 기밀자료를 넘겨받게 됨.\n이때 법원은 보호명령(protective order)으로 그 자료를 어떻게 다룰지 정함.\n이 사건 보호명령에는 AI 조항이 있었음.\n기밀자료를 AI 도구에 넣으려면 일정한 보호장치를 갖췄다는 서면 인증을 먼저 해야 한다는 내용임.\n\nTillman은 ChatGPT 계정과 연결된 Codex 데스크톱 작업공간이 Airbnb 기밀 파일이 든 폴더에 접근하도록 했음.\n이에 앞서 필요한 인증은 하지 않았다고 판단됐음.\nTillman 쪽 논리는 파일을 외부 플랫폼에 올린 적이 없다는 것으로 보임.\n\n법원은 업로드 여부와 상관없다고 봤음.\nAI 기능이 있는 프로그램이 로컬에 저장된 기밀문서에 접근하게 한 것 자체가 보호명령상 'AI 도구에 정보를 제출'한 것이라고 판단했음.\n\n제재 수위는 절제했음.\n보호명령에는 인증 위반에 대한 명시적 구제수단이 없었다고 함.\n법원은 10월에 내렸던 임시 명령을 연장해 이 사건에서 Tillman에 대해 영구적인 것으로 했다고 보도됐음.\nAirbnb가 요청한 AI 사용 전면 금지는 지나치게 넓다며 받아들이지 않았음.\n본인소송 당사자도 'AI의 이점'에서 배제돼서는 안 된다는 취지로 설명했다고 함.\nAI를 써서 작성한 서면을 기록에서 빼 달라는 요청도 기각했음.\n보호명령은 서면 작성에 AI를 쓰는 것 자체를 금지하지 않고, 기밀문서에 AI가 닿기 전 인증만 요구한다고 봤음.\n\n한계도 분명함.\n치안판사의 결정이라 당사자는 담당 지방법원 판사에게 재검토를 구할 수 있음.\n다른 법원을 구속하는 선례도 아님.\n연장된 임시 명령의 구체적 내용은 확인하지 못했고, 결정문 원문도 직접 열람하지 못했음.\n앞서 콜로라도연방지방법원 Morgan v. V2X(2026년 3월)는 AI 제공자가 일정한 계약상 보호장치를 갖춘 경우에만 기밀자료를 AI에 넣을 수 있도록 보호명령을 고친 바 있음.\n\nAI 에이전트 시대에는 '올렸느냐'가 아니라 '읽게 했느냐'가 기밀 유출의 기준이 될 수 있음.",
+  "sources": [
+    {
+      "label": "ComplexDiscovery: Kansas court says an AI agent's folder access was submission under a protective order",
+      "url": "https://complexdiscovery.com/kansas-court-says-an-ai-agents-folder-access-was-submission-under-a-protective-order/"
+    },
+    {
+      "label": "VitalLaw: Trademark registrant sanctioned for using ChatGPT to analyze Airbnb's confidential documents",
+      "url": "https://www.vitallaw.com/news/trademark-d-kan-trademark-registrant-sanctioned-for-using-chatgpt-to-analyze-airbnb-s-confidential-documents/ipm01aa38b18c00fb4b5abce4a818fbec0b91"
+    },
+    {
+      "label": "EDRM: Violation of AI Protective Order",
+      "url": "https://edrm.net/2026/12/violation-of-ai-protective-order/"
+    },
+    {
+      "label": "CourtListener: D. Kan. 사건 기록",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.ksd.158740/gov.uscourts.ksd.158740.153.0.pdf"
+    }
+  ],
+  "updatedAt": "2026-12-10T23:41:39.000Z"
+}
