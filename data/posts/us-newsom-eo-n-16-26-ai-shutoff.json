@@ -1,0 +1,38 @@
+{
+  "id": "us-newsom-eo-n-16-26-ai-shutoff",
+  "region": "us",
+  "type": "정책·지침",
+  "status": "발표",
+  "date": "2026-12-11",
+  "title": "캘리포니아 뉴섬 주지사, 행정명령 N-16-26 서명 (AI 비상 차단 지침·재귀적 자기개선 공시 지표·암호화 교체)",
+  "forum": "미국 캘리포니아 주지사실 · Executive Order N-16-26",
+  "summary": "뉴섬 주지사가 2026년 12월 11일 첨단 AI 모델의 비상 차단 절차 지침 마련, AI의 재귀적 자기개선(RSI)에 관한 공시 지표 제안, AI·양자 공격에 견디는 암호화로의 교체를 지시하는 행정명령에 서명했음. 행정명령 자체가 모델을 중단시킬 권한을 만들지는 않으며, 실제 권한은 계류 중인 주 법안에 달려 있다고 보도됐음.",
+  "body": "캘리포니아 개빈 뉴섬 주지사가 2026년 12월 11일 첨단 AI 관련 행정명령에 서명했음.\n보도에 따르면 번호는 Executive Order N-16-26임.\n뉴섬은 곧 임기를 마치는데, 이번 명령은 그의 마지막 AI 정책 조치 중 하나로 보도됐음.\n\n행정명령은 주지사가 주 정부 기관에 일을 지시하는 문서임.\n의회가 만든 법률이 아니어서 민간 기업에 새로운 의무를 직접 지우기는 어려움.\n이번 명령도 주로 주 기관에 준비 작업을 시키는 내용임.\n\n첫째, 비상 차단 절차임.\n캘리포니아 비상관리청(Office of Emergency Services)이 비상시 첨단 AI 모델을 중단시키기 위한 지침을 만들도록 했다고 보도됐음.\n흔히 'AI 킬 스위치'라고 부르는 개념임.\n다만 실제로 모델을 멈추게 할 권한은 이 명령으로 생기지 않음.\n주 의회가 그런 권한을 줄지 아직 논의 중이며, 일부 보도는 비상관리청이 특정 모델의 사용·출시·학습 중단 명령을 내릴 수 있게 하는 계류 법안을 소개했음.\n그 법안의 이름과 번호는 확인하지 못했음.\n\n둘째, 재귀적 자기개선(recursive self-improvement, RSI)임.\nRSI는 AI가 AI 연구를 자동화해 스스로 더 강한 AI를 만들어 내는 현상을 말함.\n명령은 주 정부운영청(Government Operations Agency)이 자동화된 AI 연구개발에 관해 개발사가 공시하도록 요구할 수 있는 지표와 보고 요건을 제안하도록 했다고 보도됐음.\n명령 제목에 'RSI 상한(caps on RSI)'이라는 표현이 들어 있으나, 구체적 상한의 내용은 확인하지 못했음.\n\n셋째, 암호화 교체임.\n주 기술부(Department of Technology)는 72시간 안에 주 기관들에 낡은 암호화를 AI·양자컴퓨터 공격에 견디는 방식으로 바꾸라고 지시해야 한다고 보도됐음.\n72시간 기한이 암호화에 붙은 것인지 차단 절차에 붙은 것인지 보도가 엇갈렸으나, 다수 보도는 암호화 쪽으로 적었음.\n\n넷째, AI 위험을 평가할 기술 인력을 뽑기 위해 직급 분류와 보수 체계를 고치라고 했다고 보도됐음.\n\n캘리포니아는 이미 2025년 프런티어 AI 투명성법(SB 53)을 시행 중임.\n뉴섬은 2026년 9월에도 독립적 감독과 킬 스위치 마련을 앞당기는 행정명령을 낸 바 있음.\n이번 명령은 그 후속으로, 2027년 주 의회 입법을 위한 밑그림 성격이 강함.\n\n명령 원문은 직접 열람하지 못했고, 위 내용은 주지사실 발표 제목과 언론 보도에 따른 것임.\n각 기관의 세부 기한도 확인하지 못했음.\n\n미국 연방이 주 AI법 선점을 추진하는 가운데, 캘리포니아는 '비상시 모델 중단'이라는 더 강한 수단을 준비하기 시작했음.",
+  "sources": [
+    {
+      "label": "캘리포니아 주지사실: Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
+      "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+    },
+    {
+      "label": "StateScoop: Newsom executive order prepares California for tougher AI safety rules",
+      "url": "https://statescoop.com/newsom-executive-order-prepares-california-for-tougher-ai-safety-rules/"
+    },
+    {
+      "label": "KCRA: Gov. Newsom issues executive order to strengthen AI regulation, including emergency shutoff",
+      "url": "https://www.kcra.com/article/california-gavin-newsom-ai-executive-order/74678226"
+    },
+    {
+      "label": "CBS Sacramento: Newsom puts California agencies to work on AI safeguards, including emergency shutdown plans",
+      "url": "https://www.cbsnews.com/sacramento/news/california-ai-emergency-shutdown-safeguards-newsom-order/"
+    },
+    {
+      "label": "NBC News: California Gov. Gavin Newsom inks AI oversight executive order",
+      "url": "https://www.nbcnews.com/politics/elections/california-gavin-newsom-ai-order-safety-regulations-kill-switch-rcna598570"
+    },
+    {
+      "label": "캘리포니아 주지사실(2026-09-18): AI kill switch 행정명령",
+      "url": "https://www.gov.ca.gov/2026/09/18/governor-newsom-issues-executive-order-to-accelerate-independent-oversight-and-advance-the-creation-of-an-ai-kill-switch/"
+    }
+  ],
+  "updatedAt": "2026-12-11T23:41:55+00:00"
+}

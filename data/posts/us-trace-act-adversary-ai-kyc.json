@@ -1,0 +1,30 @@
+{
+  "id": "us-trace-act-adversary-ai-kyc",
+  "region": "us",
+  "type": "입법·규제",
+  "status": "계류",
+  "date": "2026-12-09",
+  "title": "미 하원 TRACE Act 발의 (적대국 AI 모델 업·다운로드 이용자 신원 등록 의무) 및 중국 외교부 반발",
+  "forum": "미국 연방 하원 · 고트하이머(D)·물레나(R) 의원 발의 (법안 번호 확인 못 함)",
+  "summary": "조시 고트하이머·존 물레나 하원의원이 2026년 12월 9일, GitHub·Hugging Face 같은 플랫폼이 적대국이 개발한 강력한 AI 모델과 해킹 도구를 올리거나 내려받는 이용자의 신원을 등록하도록 하는 초당적 TRACE Act를 발의했음. 중국 외교부는 12월 10일 '국가안보 개념의 과도한 확장'이라며 반발했음.",
+  "body": "미국 하원에서 AI 모델 이용자에 대한 '고객 확인(KYC)' 법안이 나왔음.\n이름은 TRACE Act이며, 2026년 12월 9일 발의됐다고 보도됐음.\n민주당 조시 고트하이머 의원과 공화당 존 물레나 의원이 함께 낸 초당적 법안임.\n물레나 의원은 하원 중국특별위원회 위원장임.\n\n법안의 핵심은 플랫폼의 이용자 등록 의무임.\nGitHub, Hugging Face 같은 오픈소스 플랫폼이 적대국이 개발한 강력한 AI 모델이나 해킹 도구를 올리거나 내려받는 사람을 등록하도록 하는 내용이라고 보도됐음.\n적대국은 미국 법에서 보통 중국·러시아·이란·북한 등을 말하지만, 이 법안의 정의는 확인하지 못했음.\n일정 성능 기준을 넘는 모델, AI 에이전트, 사이버공격 도구까지 대상에 넣는다는 보도도 있어 범위는 보도마다 다름.\n\n물레나 의원은 중국 해커들이 미국 플랫폼에서 배포되는 AI 도구로 미국 기반시설을 공격하고 있다고 주장했다고 보도됐음.\n\n중국은 바로 반발했음.\n중국 외교부 마오닝 대변인은 12월 10일 정례 브리핑에서 국가안보 개념을 과도하게 확장하지 말고 AI 거버넌스에서 국제 협력을 강화해야 한다는 취지로 말했다고 보도됐음.\n국가안보를 정치화해 다른 나라를 억압해서는 안 된다고도 했다고 함.\n중국 AI 업계에서도 오픈 모델에 대한 KYC 제안에 반발이 나왔다고 SCMP가 보도했음.\n\n이 법안은 발의 단계일 뿐임.\n위원회 심사나 표결 일정, 법안 번호, 정식 명칭(약어 TRACE의 원래 이름)은 확인하지 못했음.\n법안 원문도 직접 확인하지 못했음.\n\n통과되면 오픈소스 AI 유통에 처음으로 이용자 신원 확인 의무를 지우는 셈이어서, 한국 개발자와 기업의 해외 모델 이용에도 영향이 있을 수 있음.\n\n미중 AI 경쟁이 모델 수출통제를 넘어 '누가 모델을 내려받는가'를 추적하는 단계로 번지고 있음.",
+  "sources": [
+    {
+      "label": "Free Malaysia Today (AFP): China says US bill on tracing AI use aims to 'suppress other countries'",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/10/china-says-us-bill-on-tracing-ai-use-aims-to-suppress-other-countries"
+    },
+    {
+      "label": "The Sun (Malaysia): China hits back at US bill to register Chinese AI users",
+      "url": "https://thesun.my/news/china-hits-back-us-bill-register-chinese-ai-users/"
+    },
+    {
+      "label": "SCMP: China's AI sector pushes back on US 'know your customer' bill for open models",
+      "url": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector"
+    },
+    {
+      "label": "AFPBB News: 中国、AI利用者把握の米法案を非難",
+      "url": "https://www.afpbb.com/articles/-/3666816"
+    }
+  ],
+  "updatedAt": "2026-12-11T23:41:55+00:00"
+}
