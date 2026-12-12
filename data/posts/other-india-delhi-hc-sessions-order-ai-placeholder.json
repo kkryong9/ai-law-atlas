@@ -1,0 +1,30 @@
+{
+  "id": "other-india-delhi-hc-sessions-order-ai-placeholder",
+  "region": "other",
+  "type": "소송·판결",
+  "status": "진행 중",
+  "date": "2026-12-10",
+  "title": "인도 델리고등법원, 'AI 작성 의심' 세션법원 명령에 판사 해명 요구·재판 정지 (Kathpalia 판사)",
+  "forum": "인도 델리고등법원 · 형사 재심리 청원 (사건번호 미확인)",
+  "summary": "델리고등법원 카트팔리아 판사가 2026년 12월 10일, 채워지지 않은 작성용 자리표시 문구가 남은 세션법원 명령을 두고 AI 또는 속기사가 작성했을 가능성을 지적하며 해당 판사에게 1주일 안에 봉인 의견을 내라고 명했음. 하급심 재판은 정지됐고 다음 기일은 2027년 1월 20일임. AI 사용을 확인하거나 명령을 취소한 것은 아님.",
+  "body": "인도 델리고등법원이 2026년 12월 10일 하급심 판사에게 해명을 요구하는 명령을 냈음.\n문제가 된 것은 형사 사건에서 세션법원이 낸 명령문임.\n그 명령문에 채워지지 않은 작성용 자리표시(placeholder) 문구가 그대로 남아 있었음.\nAI로 명령문을 쓴 것 아니냐는 의혹이 제기됐음.\n\n명령을 낸 사람은 델리고등법원 기리시 카트팔리아(Girish Kathpalia) 판사임.\n사건은 형사 재심리 청원(criminal revision petition)임.\n인도에서 이는 하급심 형사 결정이 법에 맞는지 상급 법원이 다시 살펴 달라고 하는 절차임.\n청원인은 세션법원이 2026년 11월 17일 낸 명령을 다퉜음.\n그 명령은 청원인이 인도 새 형사소송법(BNSS) 제250조에 따라 낸 신청을 기각한 것이었음.\nBNSS 제250조는 피고인이 공소사실에서 풀어 달라고(discharge) 신청하는 조항으로 알려져 있음.\n당사자 이름과 사건번호는 확인하지 못했음.\n\n세션법원은 인도 지방 단위의 중요 형사 사건 1심 법원임.\n문제의 명령은 추가 세션판사(Additional Sessions Judge)가 냈음.\n해당 판사의 이름은 보도에서 확인하지 못했음.\n\n청원인 측 변호인은 세션법원 명령 제8항을 지적했음.\n그 문단에는 고소인 측 변호인의 주장을 넣으라는 취지의 괄호 문구가 채워지지 않은 채 남아 있었다고 보도됐음.\n변호인은 이 흔적이 AI 생성의 징후이고, 판사가 실제로 숙고하는 사법 기능을 하지 않았음을 보여 준다고 주장했음.\n검찰 측 변호인도 이런 이상한 점 때문에 세션법원 명령을 옹호하지 못했다고 기록됐음.\n\n카트팔리아 판사는 가능성을 두 가지로 봤음.\n하나는 AI 같은 소프트웨어가 명령문을 받아쓰게 했을 가능성임.\n다른 하나는 판사가 속기사에게 허용 범위를 넘어 작성을 맡겼을 가능성임.\n명령문에는 \"어떤 소프트웨어가 명령을 받아썼거나 속기사가 명령을 쓴 것\"이며 \"해당 판사의 의견을 받아야 분명해진다\"는 취지의 문장이 담겼다고 보도됐음.\n\n고등법원은 세 가지를 지시했음.\n첫째, 명령 사본을 남동부 델리 수석 지방·세션판사를 거쳐 해당 판사에게 보내도록 했음.\n둘째, 해당 판사는 1주일 안에 봉인된 봉투(sealed cover)로 의견을 내야 함.\n셋째, 하급심 재판 절차를 추가 명령이 있을 때까지 정지했음.\n다음 기일은 2027년 1월 20일로 잡혔음.\n\n고등법원은 AI 사용을 확인한 것이 아님.\n세션법원 명령을 취소한 것도 아님.\n해명을 들은 뒤 판단하겠다는 단계임.\n\n이번 사건이 눈에 띄는 이유는 주체가 판사라는 점임.\n지금까지 AI 문제는 주로 변호사나 당사자가 낸 서면의 가짜 판례였음.\n이번에는 판결·명령을 쓰는 판사가 스스로 사건을 검토했는지가 쟁점이 됐음.\n미국에서도 AI 환각이 담긴 명령을 낸 판사 사건이 문제가 된 바 있음.\n인도 대법원도 2026년 AI 환각 판례를 인용한 관세 당국 결정을 질책한 적이 있음.\n\n남은 쟁점은 해당 판사의 해명 내용과 그에 따른 고등법원의 판단임.\nAI를 썼다면 어떤 도구를 어디까지 썼는지, 그것이 명령의 효력에 영향을 주는지가 다뤄질 것으로 보임.\n\n판사의 AI 사용도 이제 상급심 심사 대상이 되기 시작했음.",
+  "sources": [
+    {
+      "label": "Bar & Bench: Delhi High Court seeks explanation from sessions judge over AI prompt in order",
+      "url": "https://www.barandbench.com/news/delhi-high-court-seeks-explanation-from-sessions-judge-over-ai-prompt-in-order"
+    },
+    {
+      "label": "LiveLaw: Delhi High Court Suspects Sessions Court Order Was Generated Using AI",
+      "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-suspects-sessions-court-order-was-generated-using-ai-seeks-judges-explanation-562017"
+    },
+    {
+      "label": "델리고등법원 2026-12-10 명령 PDF (LiveLaw 게재)",
+      "url": "https://www.livelaw.in/pdf_upload/2026/12/10/2026-716862.pdf"
+    },
+    {
+      "label": "MediaNama: Delhi HC questions possible use of AI in judicial order",
+      "url": "https://www.medianama.com/2026/12/223-delhi-high-court-ai-in-judicial-order-explanation/"
+    }
+  ],
+  "updatedAt": "2026-12-12T23:45:00Z"
+}
