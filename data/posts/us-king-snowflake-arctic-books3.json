@@ -1,0 +1,34 @@
+{
+  "id": "us-king-snowflake-arctic-books3",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "진행 중",
+  "date": "2026-12-10",
+  "title": "King v. Snowflake Inc. (Arctic 모델 학습에 Books3 해적판 도서 사용 주장 저작권 집단소송)",
+  "forum": "미국 캘리포니아북부연방지방법원(샌프란시스코) · No. 3:26-cv-15679 (보도 기준)",
+  "summary": "작가 로스 킹(Ross King)이 2026년 12월 10일 Snowflake를 상대로 캘리포니아북부연방지방법원에 저작권 침해 집단소송을 냈다. Snowflake가 자사 Arctic 언어모델을 해적판 도서 모음 Books3가 들어간 데이터로 학습시켰다는 주장이다. 몬태나연방지방법원에 계류 중인 James v. Snowflake에 이은 두 번째 Books3 소송이다.",
+  "body": "클라우드 데이터 기업 Snowflake가 AI 학습 데이터 문제로 또 저작권 소송을 당했음.\n작가 로스 킹(Ross King)이 2026년 12월 10일 캘리포니아북부연방지방법원 샌프란시스코 지원에 집단소송(class action)을 제기했다고 보도됐음.\n사건명은 King v. Snowflake Inc.이고, 사건번호는 3:26-cv-15679로 보도됐음.\n보도에 따르면 사건은 Lisa J. Cisneros 치안판사(magistrate judge)에게 배당됐음.\n사건번호와 배당 판사는 법원 기록으로 직접 확인하지 못했음.\n\nSnowflake는 기업용 데이터 클라우드 회사임.\n2024년 기업용 오픈 언어모델 'Arctic'을 내놓았음.\n원고 측 대리인은 Bottini & Bottini 법률사무소라고 보도됐음.\n\n원고 주장의 핵심은 학습 데이터임.\nSnowflake가 Arctic을 학습시키면서 Books3에서 나온 자료를 썼다는 것임.\nBooks3는 해적판 전자책 약 19만 권을 모은 데이터셋으로, 여러 AI 저작권 소송에 등장해 왔음.\n보도마다 권수를 '196,640권' 또는 '약 20만 권'으로 적고 있음.\n일부 보도는 Books3가 공개 데이터셋 RedPajama에 포함돼 있었고, 2023년 10월 RedPajama에서 Books3가 빠진 뒤에도 Snowflake가 해적판이 든 데이터를 보유·사용했다는 주장이 소장에 있다고 전함.\n데이터 경로에 관한 보도는 일부 엇갈리며, 소장 원문은 직접 확인하지 못했음.\n모두 원고 측 주장이고 법원이 사실로 인정한 것은 아님.\n\n이번 소송은 Snowflake를 상대로 한 두 번째 Books3 소송임.\n첫 소송은 작가 Darius H. James가 2025년 11월 21일 몬태나연방지방법원(사건번호 2:25-cv-00108)에 낸 James v. Snowflake임.\n그 소장도 Snowflake가 Books3가 들어 있던 RedPajama 데이터셋을 내려받아 Arctic 학습에 썼다고 주장했음.\n보도에 따르면 Snowflake는 첫 사건에서 기각 신청 대신 답변서를 냈고, Books3를 이용한 학습은 공정이용(fair use)이라는 입장임.\n공정이용은 비평·연구·변형적 이용 등 일정한 경우 저작권자 허락 없이도 저작물 이용을 허용하는 미국 저작권법상 항변임.\n\n이 사건이 눈여겨볼 만한 이유는 피고가 이른바 프런티어 AI 기업이 아니라는 점임.\nBartz v. Anthropic에서 알섭 판사는 합법적으로 산 책으로 학습한 것은 공정이용이지만, 해적판을 내려받아 보관한 것은 별개 문제라고 봤음.\n그 뒤 15억 달러 합의가 나오면서 '해적판 입수' 자체가 소송의 핵심 쟁점이 됐음.\n이번 소송도 학습 자체보다 해적판 데이터를 확보·보유한 행위를 문제 삼는 흐름 위에 있음.\n자체 모델을 만든 데이터·클라우드 기업과 일반 기업도 학습 데이터 출처에 대한 책임을 질 수 있다는 점을 보여 줌.\n\n남은 쟁점은 많음.\n집단 인증(class certification) 여부는 정해지지 않았음.\n몬태나 사건과 병합·이송될지도 확인하지 못했음.\nSnowflake의 공식 대응도 확인하지 못했음.\n\n해적판 데이터 소송이 프런티어 AI 기업을 넘어 자체 모델을 만든 일반 기업으로 번지고 있음.",
+  "sources": [
+    {
+      "label": "Open Class Actions: Snowflake Sued Over Pirated Books in Arctic AI Training",
+      "url": "https://openclassactions.com/lawsuits/snowflake-arctic-ai-copyright-class-action-lawsuit.php"
+    },
+    {
+      "label": "ChatGPT Is Eating the World: Snowflake sued again for alleged copyright infringement in using Books3 dataset (2026-12-10)",
+      "url": "https://chatgptiseatingtheworld.com/2026/12/10/snowflake-sued-again-for-alleged-copyright-infringement-in-using-books-3-dataset/"
+    },
+    {
+      "label": "PPC Land: Author sues Snowflake, says Arctic AI trained on 196,640 pirated books",
+      "url": "https://ppc.land/author-sues-snowflake-says-arctic-ai-trained-on-196-640-pirated-books/"
+    },
+    {
+      "label": "The Intelligent: Author Ross King files class-action suit against Snowflake",
+      "url": "https://theintelligent.us/books/2026/author-ross-king-files-class-action-suit-against-snowflake-over-ai-training-pirated"
+    },
+    {
+      "label": "James v. Snowflake 소장 (D. Mont. 2:25-cv-00108)",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.mtd.82979/gov.uscourts.mtd.82979.1.0.pdf"
+    }
+  ],
+  "updatedAt": "2026-12-13T23:41:42Z"
+}
