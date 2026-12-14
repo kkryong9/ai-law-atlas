@@ -1,0 +1,30 @@
+{
+  "id": "eu-dk-deepfake-likeness-copyright-act",
+  "region": "eu",
+  "type": "입법·규제",
+  "status": "제정·시행",
+  "date": "2026-12-03",
+  "title": "덴마크 의회, 얼굴·목소리 딥페이크 규제 저작권법 개정안(L 49) 통과 (2027년 1월 1일 시행)",
+  "forum": "덴마크 의회(Folketing) · 법안 L 49 (저작권법 개정)",
+  "summary": "덴마크 의회가 2026년 12월 3일 실제와 같은 디지털 모방물(딥페이크)로 사람의 얼굴·목소리·신체 특징을 동의 없이 공개하는 것을 금지하는 저작권법 개정안 L 49를 찬성 97표, 반대 13표로 통과시켰다고 보도됐다. 유명인뿐 아니라 모든 자연인을 보호하며 2027년 1월 1일 시행된다. 저작권법 안에 들어갔지만 실질은 인격권에 가깝다는 평가가 나온다.",
+  "body": "덴마크가 딥페이크로부터 개인의 얼굴과 목소리를 보호하는 법을 통과시켰음.\n덴마크 의회(Folketing)는 2026년 12월 3일 법안 L 49를 찬성 97표, 반대 13표로 가결했다고 보도됐음.\n시행일은 2027년 1월 1일로 보도됐음.\n의회 기록과 문화부 발표 원문은 직접 확인하지 못했고, 위 내용은 로펌 해설과 전문 매체 보도에 따른 것임.\n\n이 법은 저작권법을 고치는 방식으로 만들어졌음.\n핵심은 사람의 개인적·신체적 특징을 실제처럼 디지털로 모방한 것을 본인 동의 없이 대중에 공개하는 행위를 위법으로 하는 것임.\n얼굴, 목소리, 신체 같은 특징이 대상임.\n보호 대상은 유명인에 한정되지 않고 모든 자연인임.\n\n한국 독자에게 익숙한 틀로 보면 '퍼블리시티권'을 저작권법 안에 넣은 셈임.\n다만 한 해설은 형식은 저작권이지만 실질은 인격권이라고 평가했음.\n학계에서도 목소리와 이미지를 '저작권화'하는 접근이 유럽의 전통적인 인격권 체계와 어떻게 맞물릴지 논의가 나오고 있음.\n\n집행은 플랫폼을 통해 이뤄지는 구조로 보도됐음.\n보도에 인용된 덴마크 문화부 발표에 따르면 불법 모방물을 삭제할 책임은 소셜미디어 플랫폼에 있다고 함.\n한 로펌 해설은 이 법이 개인이 EU 디지털서비스법(DSA)에 따른 삭제 요청을 할 수 있는 새 근거가 된다고 분석했음.\n\n풍자·패러디·비평은 예외로 하되 위험한 허위정보는 예외가 아니라는 내용이 법안 단계 요약에 있었다고 함.\n최종 통과본에 이 예외가 그대로 남았는지는 확인하지 못했음.\n위반 시 제재 내용과 손해배상 구조도 이 정리에서 확인하지 못했음.\n\n이 법은 법안 발표 단계부터 유럽에서 주목받았음.\nEU 차원에서도 유럽의회가 2026년 11월 'AI와 민주주의' 결의에서 인격 동일성·초상 보호를 촉구한 바 있음.\n한국에서도 부정경쟁방지법 전부개정안에 딥페이크 '디지털 표현물' 규정과 사후 퍼블리시티권이 들어가 있어 비교해 볼 만함.\n\n일반인의 얼굴·목소리에 대한 딥페이크 통제권을 저작권법이라는 그릇에 담은 유럽 첫 입법 사례로 평가됨.",
+  "sources": [
+    {
+      "label": "Managing IP – Denmark's unique deepfake law: a new copyright-based tool for DSA takedowns by individuals",
+      "url": "https://www.managingip.com/article/2h96j5tqrc3b8m7mfrfuo/sponsored-content/denmarks-unique-deepfake-law-a-new-copyright-based-tool-for-dsa-takedowns-by-individuals"
+    },
+    {
+      "label": "Verfassungsblog – Copyrighting Voice and Image: How Denmark's New Deepfake Law Challenges Traditional Personality Rights in Europe",
+      "url": "https://verfassungsblog.de/copyrighting-voice-and-image/"
+    },
+    {
+      "label": "Global Law Experts – Denmark Deepfake Law 2026",
+      "url": "https://globallawexperts.com/denmark-deepfake-law-2026/"
+    },
+    {
+      "label": "afterlife.ai – Deepfake Laws by Country: The 2026 AI Likeness Tracker",
+      "url": "https://www.afterlife.ai/deepfake-laws-by-country"
+    }
+  ],
+  "updatedAt": "2026-12-14T23:41:00Z"
+}

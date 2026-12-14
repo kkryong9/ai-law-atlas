@@ -1,0 +1,30 @@
+{
+  "id": "us-holmes-newrez-ai-prompts-work-product",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "결정·판결",
+  "date": "2026-12-08",
+  "title": "Holmes v. NewRez, LLC (메릴랜드연방지방법원, 나홀로 소송 원고의 AI 프롬프트·출력물에 work product 보호 인정)",
+  "forum": "미국 메릴랜드연방지방법원 · No. 1:25-cv-03238-BAH (보도 기준) · J. Mark Coulson 치안판사",
+  "summary": "미국 메릴랜드연방지방법원 J. Mark Coulson 치안판사가 2026년 12월 8일 변호사 없이 소송하는 원고가 생성형 AI에 입력한 프롬프트와 AI 출력물에도 work product(소송준비자료) 보호를 주장할 수 있다고 판단했다. 피고 NewRez는 변호사가 없는 당사자는 보호 대상이 아니고 AI 자료는 보호되지 않는다고 다퉜다. AI 대화 기록의 증거개시를 둘러싸고 법원 판단이 엇갈리는 가운데 나온 결정이다.",
+  "body": "미국 연방법원이 소송 당사자의 AI 대화 기록을 상대방에게 내주지 않아도 된다고 판단했음.\n메릴랜드연방지방법원의 J. Mark Coulson 치안판사(magistrate judge)가 2026년 12월 8일 서신 형식의 명령(letter order)을 냈다고 보도됐음.\n치안판사는 증거개시 같은 절차 문제를 주로 맡는 연방 하급 판사임.\n사건명은 Holmes v. NewRez, LLC이고, 사건번호는 1:25-cv-03238-BAH로 확인됨.\n명령 원문 전체는 직접 열람하지 못했음.\n\n원고 LaToya Holmes는 변호사 없이 혼자 소송하는 당사자(pro se)임.\n피고는 NewRez, LLC임.\n원고는 NewRez가 파산절차의 '자동정지(automatic stay)'를 위반했다고 주장하며 소송을 냈다고 함.\n자동정지는 파산 신청과 동시에 채권자의 추심 행위를 자동으로 멈추게 하는 미국 파산법 제도임.\n\n쟁점은 원고가 소송 준비에 쓴 생성형 AI 프롬프트와 출력물을 피고에게 내줘야 하느냐였음.\n미국 소송에는 '증거개시(discovery)' 절차가 있어 상대방이 관련 자료 제출을 요구할 수 있음.\n다만 소송을 예상하고 준비한 자료는 'work product'로 보호돼 원칙적으로 내주지 않아도 됨.\n한국에는 이에 정확히 대응하는 제도가 없어, 소송 준비 메모·분석을 상대방 열람에서 보호하는 장치 정도로 이해하면 됨.\n\nNewRez는 세 가지를 주장했다고 보도됐음.\n원고가 보호를 포기(waiver)했다는 것, work product는 변호사 없는 당사자에게는 적용되지 않는다는 것, AI 자료는 보호 대상이 아니라는 것임.\n법원은 원고가 AI 프롬프트와 출력물에 대해 work product 보호를 주장할 수 있다고 판단했음.\n보도는 이 결정이 'work product 보호가 변호사만을 위한 것이 아니다'라는 취지라고 전했음.\n판단 근거는 work product이고, 변호사-의뢰인 특권(attorney-client privilege)은 아니라고 보도됐음.\n보호가 조건부여서 원고가 제출을 거부하는 자료의 목록을 설명해야 한다는 취지의 보도가 있으나, 명령 원문으로 확인하지는 못했음.\nAI 도구 사용 자체로 보호가 포기됐는지에 대한 법원의 구체적 판단도 확인하지 못했음.\n\nAI 대화 기록의 증거개시에 대해서는 미국 법원 판단이 엇갈려 왔음.\n미시간동부연방지방법원은 2026년 2월 Warner v. Gilbarco에서 나홀로 소송 원고의 ChatGPT 활용 자료 제출 요구를 기각했다고 보도됐음.\n반면 뉴욕남부연방지방법원의 Heppner 사건에서는 이용자의 프롬프트와 출력물이 work product로 보호되지 않는다는 판단이 나왔다고 보도됐음.\n전문가 증인의 AI 프롬프트는 방법론이라 공개 대상이라고 본 Conservation Law Foundation v. Shell 사건도 있음.\n\n이 결정은 치안판사의 증거개시 명령이어서 다른 법원을 구속하지 않음.\n그래도 AI로 소송을 준비하는 개인이 늘면서, 'AI와 나눈 대화가 상대방에게 넘어가느냐'는 문제에 하나의 기준을 보탠 것임.\n\n변호사 없이 AI로 소송을 준비한 당사자의 AI 대화에도 소송준비자료 보호가 미칠 수 있다고 본 연방법원 결정임.",
+  "sources": [
+    {
+      "label": "Leagle – HOLMES v. NewREZ, LLC",
+      "url": "https://www.leagle.com/decision/infdco20261210d67"
+    },
+    {
+      "label": "EDRM – Maryland magistrate judge lets pro se plaintiff claim work product over AI prompts",
+      "url": "https://edrm.net/2026/12/maryland-magistrate-judge-lets-pro-se-plaintiff-claim-work-product-over-ai-prompts/"
+    },
+    {
+      "label": "CCBJ – Judges Resist Discovery of the Strategy in AI Prompts",
+      "url": "https://ccbjournal.com/blog/judges-resist-discovery-of-the-strategy-in-ai-prompts"
+    },
+    {
+      "label": "Wilson Elser – Divergent: Two Federal Courts Chart Seemingly Opposite Paths on Work Product Protection for AI-Generated Materials",
+      "url": "https://www.wilsonelser.com/publications/divergent-two-federal-courts-chart-seemingly-opposite-paths-on-work-product-protection-for-ai-generated-materials"
+    }
+  ],
+  "updatedAt": "2026-12-14T23:41:00Z"
+}
