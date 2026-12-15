@@ -1,0 +1,34 @@
+{
+  "id": "other-canada-abca-clearview",
+  "region": "other",
+  "type": "소송·판결",
+  "status": "결정·판결",
+  "date": "2026-12-04",
+  "title": "Clearview AI Inc v Alberta (Information and Privacy Commissioner) (앨버타주 항소법원, 공개 사진 스크래핑 얼굴인식 DB 위법 확정)",
+  "forum": "캐나다 앨버타주 항소법원 · 2026 ABCA 400 (보도 기준)",
+  "summary": "캐나다 앨버타주 항소법원이 2026년 12월 4일 Clearview AI의 항소를 기각하고, 앨버타 정보·개인정보위원장의 2021년 명령을 유지했다. 인터넷에 공개된 사진이라도 동의 없이 수집해 생체정보 데이터베이스를 만드는 것은 주 개인정보보호법(PIPA) 위반이고, 미국 회사여도 앨버타 주민 정보를 계속 보유하는 이상 관할이 미친다고 봤다.",
+  "body": "캐나다 앨버타주 항소법원이 얼굴인식 기업 Clearview AI의 항소를 기각했음.\n판결일은 2026년 12월 4일이고, 앨버타 정보·개인정보위원회(OIPC)가 결과를 공지했음.\n판결 인용번호는 2026 ABCA 400으로 보도됐으나 판결문 원문은 직접 확인하지 못했음.\n\nClearview AI는 인터넷에 공개된 사진 수십억 장을 긁어모아(scraping) 얼굴인식 데이터베이스를 만들고 주로 수사기관에 검색 서비스를 판 미국 회사임.\n캐나다 연방·주 개인정보 감독기구들은 2021년 공동조사 끝에 이 영업이 위법하다고 판단했음.\n앨버타 정보·개인정보위원장은 같은 해 Clearview에 앨버타 주민 이미지의 수집·이용·공개 중단과 보유 데이터 삭제를 명령했음.\nClearview는 이에 불복해 법원 심사를 구했으나 1심 법원이 위원장 판단을 유지했고, 이번에 항소심도 같은 결론을 냈음.\n\n첫 번째 쟁점은 관할이었음.\nClearview는 자신이 미국 회사이고 캐나다에서 영업을 중단했으므로 앨버타법이 적용되지 않는다고 주장했음.\n법원은 Clearview가 앨버타 주민의 민감한 생체정보를 계속 수집·보유하고 있다는 사실만으로 충분한 연관성이 있다고 봤다고 보도됐음.\n\n두 번째 쟁점은 '공개된 정보' 예외였음.\n앨버타 민간부문 개인정보보호법(PIPA)은 원칙적으로 동의를 요구하지만, 일정한 공개 정보에는 예외를 둠.\nClearview는 인터넷에 공개된 사진이니 동의가 필요 없다고 주장했음.\n법원은 Clearview의 수집이 그 예외에 해당하지 않는다는 위원장 판단을 유지했음.\n사진을 온라인에 올렸다고 해서 얼굴인식 DB 구축에 동의한 것은 아니라는 취지로 정리됨.\n\n법원은 브리티시컬럼비아주 항소법원의 2026년 Clearview 판결(2026 BCCA 67)에 크게 의존했다고 보도됐음.\nClearview는 그 BC 판결에 대해 캐나다 대법원에 상고허가를 신청한 상태라고 함.\n따라서 앨버타 판결도 대법원 판단에 따라 영향을 받을 여지가 있음.\n이번 판결로 명령이 유지됐다는 것이지, Clearview가 실제로 데이터를 삭제했는지는 확인되지 않았음.\n\n이 판결은 얼굴인식에 국한되지 않음.\n공개 웹 데이터를 대량 수집해 AI 학습에 쓰는 관행 전반에 '공개됐으니 자유롭게 써도 된다'는 논리가 캐나다에서는 통하지 않는다는 신호로 읽힘.\n한국 개인정보보호법상 공개된 개인정보 처리 문제와도 비교해 볼 만함.\n\n캐나다 법원이 공개 사진 스크래핑에 대해 다시 한번 '동의 없는 생체정보 수집은 위법'이라고 확인했음.",
+  "sources": [
+    {
+      "label": "Alberta OIPC: Alberta Court of Appeal Upholds Information and Privacy Commissioner's Order Regarding Clearview AI",
+      "url": "https://oipc.ab.ca/alberta-court-of-appeal-upholds-information-and-privacy-commissioners-order-regarding-clearview-ai/"
+    },
+    {
+      "label": "Canadian Legal News: Alberta appeal court upholds privacy order against Clearview AI",
+      "url": "https://canadianlegalnews.ca/2026/12/04/alberta-appeal-court-upholds-privacy-order-against-clearview-ai"
+    },
+    {
+      "label": "ID Tech: Alberta Court of Appeal Rules Clearview AI Breached Privacy Law",
+      "url": "https://idtechwire.com/alberta-court-of-appeal-rules-clearview-ai-breached-privacy-law-by-collecting-biometric-data-without-consent/"
+    },
+    {
+      "label": "PPC Land: Clearview AI loses Alberta appeal",
+      "url": "https://ppc.land/clearview-ai-loses-alberta-appeal-a-photo-online-is-not-consent-to-scrape/"
+    },
+    {
+      "label": "Inforrm: Law and Media Round Up – 14 December 2026",
+      "url": "https://inforrm.org/2026/12/14/law-and-media-round-up-14-december-2026/"
+    }
+  ],
+  "updatedAt": "2026-12-15T23:45:00+00:00"
+}
