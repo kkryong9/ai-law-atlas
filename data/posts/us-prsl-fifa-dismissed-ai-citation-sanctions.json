@@ -1,0 +1,34 @@
+{
+  "id": "us-prsl-fifa-dismissed-ai-citation-sanctions",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "결정·판결",
+  "date": "2026-12-11",
+  "title": "Puerto Rico Soccer League v. FIFA 외 (AI 허위 인용 제재금 미납 등으로 반독점 소송 '재소 불가' 각하)",
+  "forum": "미국 푸에르토리코연방지방법원 · Raúl M. Arias-Marxuach 판사 (사건번호 확인 못함)",
+  "summary": "푸에르토리코연방지방법원 Arias-Marxuach 판사가 2026년 12월 11일 푸에르토리코 축구리그(PRSL)가 FIFA와 푸에르토리코축구연맹을 상대로 낸 반독점 소송을 재소할 수 없는 방식(with prejudice)으로 각하했다고 보도됐다. 원고 측 서면에서 허위·결함 인용 55건이 나와 2025년 부과된 약 2만 4,500달러 제재금을 원고 변호인들이 내지 않은 것이 계기가 됐다.",
+  "body": "AI 허위 인용 제재금을 내지 않은 대가로 소송 자체가 끝났음.\n푸에르토리코연방지방법원 Raúl M. Arias-Marxuach 판사가 2026년 12월 11일 사건을 각하했다고 보도됐음.\nLaw360 등은 12월 14일 이를 보도했음.\n\n원고는 푸에르토리코 축구리그(Puerto Rico Soccer League, PRSL) 측이고, 피고는 국제축구연맹(FIFA)과 푸에르토리코축구연맹임.\nPRSL은 리그 운영을 둘러싸고 FIFA 등이 경쟁을 제한했다며 반독점 소송을 냈던 것으로 보도됐음.\n\n문제는 2025년 3월 원고 측이 낸 서면 4건이었음.\n법원은 이 서면들에 존재하지 않거나 결함 있는 인용이 55건 있다고 판단했음.\n보도들은 이를 AI가 지어낸 인용으로 보지만, 원고 변호인들은 AI 사용을 부인했다고 함.\n법원은 2025년 9월 원고 변호인들에게 약 2만 4,500달러(2만 4,492.10달러로 적은 보도도 있음)의 제재금을 부과했음.\n\nFIFA는 2026년 10월 무렵 로펌이 제재금을 '단 1달러도' 내지 않았다며 소송 각하를 신청했다고 보도됐음.\n판사는 인내심이 바닥났다는 취지로 각하가 필요하고 정당하다고 결론 내렸다고 함.\n원고 측이 증거개시(discovery) 규칙을 반복해 지키지 않은 점도 각하 이유로 들었다는 보도가 있음.\n원고 변호인들은 변호사의 잘못으로 의뢰인을 벌하는 것은 부당하다고 맞섰으나 받아들여지지 않았음.\n\n'재소 불가 각하(dismissal with prejudice)'는 같은 청구로 다시 소송을 낼 수 없게 하는 것이어서, 실질적으로 원고 패소와 같은 효과임.\n미국 법원은 제재 불이행이나 절차 위반에 대해 이런 극단적 제재를 낼 수 있으나 드물게 씀.\n\n사건번호와 결정문 원문은 직접 확인하지 못했음.\n항소 여부는 확인하지 못했음.\n\nAI 허위 인용이 변호사 개인 제재를 넘어 의뢰인의 청구 자체를 잃게 만들 수 있음을 보여준 사례임.",
+  "sources": [
+    {
+      "label": "Law360: FIFA Beats Antitrust Case After Attys Fail To Pay AI Sanction",
+      "url": "https://www.law360.com/competition/articles/2566290/fifa-beats-antitrust-case-after-attys-fail-to-pay-ai-sanction"
+    },
+    {
+      "label": "Law360: FIFA Seeks Dismissal Over Unpaid AI Citation Sanctions",
+      "url": "https://www.law360.com/legalethics/articles/2535097"
+    },
+    {
+      "label": "GCR USA: FIFA case dismissed over \"flagrant\" AI misconduct",
+      "url": "https://globalcompetitionreview.com/gcr-usa/article/fifa-case-dismissed-over-flagrant-ai-misconduct"
+    },
+    {
+      "label": "PYMNTS: FIFA Antitrust Case Dismissed After Lawyers Fail to Pay AI-Related Sanctions",
+      "url": "https://www.pymnts.com/cpi-posts/fifa-antitrust-case-dismissed-after-lawyers-fail-to-pay-ai-related-sanctions/"
+    },
+    {
+      "label": "The News: FIFA defeats antitrust lawsuit dismissed over 55 fake citations",
+      "url": "https://www.thenews.com.pk/latest/1427701-fifa-defeats-antitrust-lawsuit-dismissed-over-55-fake-citations"
+    }
+  ],
+  "updatedAt": "2026-12-16T23:41:43+00:00"
+}

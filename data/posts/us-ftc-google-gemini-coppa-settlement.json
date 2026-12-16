@@ -1,0 +1,38 @@
+{
+  "id": "us-ftc-google-gemini-coppa-settlement",
+  "region": "us",
+  "type": "집행·조사",
+  "status": "결정·판결",
+  "date": "2026-12-16",
+  "title": "FTC v. Google (Gemini 13세 미만 아동 제공 COPPA 위반, 10억 달러 합의)",
+  "forum": "미국 연방거래위원회(FTC) · 캘리포니아 연방법원에 합의안 제출(사건번호 확인 못함)",
+  "summary": "Google이 13세 미만 아동에게 부모 동의 없이 Gemini를 켰다는 FTC의 COPPA 위반 주장을 10억 달러에 합의하기로 했다고 2026년 12월 16일 보도됐다. COPPA 사상 최대 금액이며, 부모·학교가 AI 기능 없는 검색과 Gemini 차단을 선택할 수 있게 하고 동의 없이 모은 아동 정보는 삭제해야 한다.",
+  "body": "Google이 아동 개인정보 문제로 미국 연방거래위원회(FTC)에 10억 달러를 내기로 합의했음.\n합의는 2026년 12월 16일 보도됐음.\n아동온라인개인정보보호법(COPPA) 사건 가운데 역대 최대 금액이라고 보도됐음.\n종전 최대로 언급되는 것은 TikTok 관련 4억 달러 합의였음.\n\nCOPPA는 13세 미만 아동의 개인정보를 모으려면 부모에게 알리고 검증 가능한 동의를 받도록 한 연방법임.\nFTC는 이를 집행하는 연방 소비자보호·경쟁 당국임.\n\nFTC 소장의 핵심은 Google이 2025년 5월 6일 13세 미만 아동에게 10대용 Gemini를 켰다는 것임.\n충분한 부모 고지, 검증 가능한 동의, 원래 계획했던 감독 기능이 없었다고 FTC는 주장했다고 보도됐음.\n내부 시험에서 13세 미만용 버전이 전자담배, 성적 접촉 같은 주제의 정보를 아이들에게 줄 수 있었다는 내용도 소장에 담겼다고 함.\nGoogle은 2025년 10월 6일 무렵 자녀 감독 계정에서 Gemini를 끄고, 부모가 Family Link에서 켜도록 바꿨다고 소장은 적었다고 보도됐음.\nFTC는 COPPA와 별도로, Google이 부모 통제 기능의 범위를 부풀려 설명해 FTC법상 기만행위를 했다고도 주장했음.\n\n합의 조건은 돈만이 아님.\n학교와 부모는 학생을 AI Overviews나 AI Mode가 없는 '웹 검색 모드'로 돌릴 수 있게 됨.\n부모는 Family Link에서 자녀의 Gemini 사용을 끌 수 있게 됨.\nGoogle은 부모 동의 없이 Gemini로 모은 아동 개인정보를 삭제해야 함.\n학교 계정에서는 Gemini가 기본적으로 꺼진 상태로 유지된다고 Google은 밝혔음.\nGoogle은 혐의를 인정하지도 부인하지도 않는 조건으로 합의했다고 보도됐음.\n\n배경에는 2025년 5월 EPIC과 Fairplay 등 아동·프라이버시 단체가 FTC에 Gemini 아동 제공을 조사해 달라고 낸 서한이 있음.\n또 Google이 학교 계정의 AI 도구를 기본 해제하겠다고 하면서도 검색엔진에 들어간 AI 화면은 끌 수 없게 해 비판을 받았다고 보도됐음.\n\n합의안은 캘리포니아 연방법원에 제출되며, 법원 승인이 필요함.\n사건번호, 담당 법원(지방법원명), 선택 기능의 실제 적용 시점은 확인하지 못했음.\nFTC 보도자료 원문은 직접 확인하지 못했고, 위 내용은 언론 보도에 따른 것임.\nGemini를 켜는 시점과 대상(Family Link 이용 아동인지, 18세 미만 학생인지)에 관해 보도마다 설명이 조금씩 다름.\n\n생성형 AI 챗봇을 아동에게 제공한 것 자체를 문제 삼은 미국 연방 당국의 첫 대형 제재이자, 'AI 끄기' 선택권을 구제 수단으로 삼았다는 점에서 의미가 있음.",
+  "sources": [
+    {
+      "label": "CNBC: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html"
+    },
+    {
+      "label": "CBS News: Google agrees to record $1 billion FTC settlement",
+      "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/"
+    },
+    {
+      "label": "The Hill: Google reaches $1 billion settlement with FTC",
+      "url": "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/"
+    },
+    {
+      "label": "Deadline: Google Will Pay $1 Billion To Settle With FTC",
+      "url": "https://deadline.com/2026/12/google-record-ftc-settlement-childrens-privacy-gemini-1237252514/"
+    },
+    {
+      "label": "Fortune: Google is paying $1 billion in the largest-ever children's privacy settlement",
+      "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+    },
+    {
+      "label": "EPIC·Fairplay, FTC 앞 서한 (2025-05-21)",
+      "url": "https://fairplayforkids.org/wp-content/uploads/2025/05/Letter-to-FTC-re-Google-Gemini_EPIC-and-Fairplay_5.21.25.pdf"
+    }
+  ],
+  "updatedAt": "2026-12-16T23:41:43+00:00"
+}

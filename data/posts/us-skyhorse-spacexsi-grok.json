@@ -1,0 +1,30 @@
+{
+  "id": "us-skyhorse-spacexsi-grok",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "진행 중",
+  "date": "2026-12-11",
+  "title": "Skyhorse Publishing v. SpaceX Super Intelligence 외 (Grok 학습에 해적판·스캔 도서 사용 주장)",
+  "forum": "미국 캘리포니아북부연방지방법원 · 사건번호는 보도마다 달라 확인 못함",
+  "summary": "미국 출판사 Skyhorse Publishing이 2026년 12월 11일 xAI의 후신인 SpaceX Super Intelligence 법인들을 캘리포니아북부연방지방법원에 제소했다. Books3·LibGen·Z-Library·Anna's Archive 등 해적판 도서와 무단 스캔본으로 Grok을 학습시켰다는 주장이며, 저작권관리정보(CMI) 제거 청구도 포함됐다.",
+  "body": "미국 출판사 Skyhorse Publishing이 Grok 학습을 문제 삼아 저작권 소송을 냈음.\n소장은 2026년 12월 11일 캘리포니아북부연방지방법원에 접수됐다고 보도됐음.\n\n피고는 SpaceX Super Intelligence Corp., SpaceX Super Intelligence LLC, SpaceX Super Intelligence Holdings LLC 등 네바다주 법인 3곳임.\n이들은 Grok을 개발한 xAI가 SpaceX 산하로 재편되면서 이름이 바뀐 법인들임.\nSkyhorse는 정치·시사·대안 건강 분야 등을 폭넓게 내는 미국 독립 출판사임.\n\n주장은 두 갈래임.\n첫째, 피고가 Books3, LibGen, Z-Library, Anna's Archive 같은 '그림자 도서관(해적판 사이트)'에서 Skyhorse 책을 가져와 Grok을 학습시켰다는 것임.\n둘째, 종이책을 직접 스캔해 무단으로 학습에 썼다는 별도 청구임.\n직접 침해와 기여 침해, DMCA상 저작권관리정보(CMI) 제거 청구를 담았다고 보도됐음.\nCMI는 저작자명·권리 표시처럼 저작물에 붙은 권리 정보를 말하고, 이를 고의로 지우면 별도 책임이 생김.\n\n한 보도는 대상 도서가 1만 2,000권이 넘는다고 전했으나 단일 출처여서 확인된 숫자로 보기 어려움.\n손해배상액은 특정하지 않았다고 보도됐음.\nPublishers Weekly는 피고가 일부 출판사와는 라이선스 계약을 맺었지만 Skyhorse와는 계약이 없었다고 전했음.\n\n이 소송은 Bartz v. Anthropic 판단 구조를 겨냥한 것으로 보임.\n그 사건에서 법원은 정당하게 산 책으로 학습한 것은 공정이용이지만 해적판을 내려받아 보관한 것은 공정이용이 아니라는 취지로 판단했고, 이후 15억 달러 합의로 이어졌음.\n그래서 출판사들은 '학습이 공정이용이냐'보다 '어디서 책을 얻었느냐'를 앞세우는 경향이 있음.\n\n같은 주 New York Times도 Grok 학습을 문제 삼아 같은 피고를 제소했음.\n사건번호는 3:26-cv-15839와 5:26-cv-15533으로 보도가 엇갈려 확인하지 못했음.\n피고의 답변이나 법원 판단은 아직 없음.\n\nGrok을 상대로 한 저작권 소송이 언론사에 이어 출판사로 번지고 있음.",
+  "sources": [
+    {
+      "label": "Publishers Weekly: Skyhorse Charges Musk's AI Company with Copyright Infringement",
+      "url": "https://www.publishersweekly.com/pw/by-topic/digital/copyright/article/102043-skyhorse-charges-musk-s-ai-company-with-copyright-infringement.html"
+    },
+    {
+      "label": "MLQ.ai: Skyhorse Publishing sues SpaceXSI, saying Grok trained on pirated books",
+      "url": "https://mlq.ai/news/skyhorse-publishing-sues-spacexsi-saying-grok-trained-on-pirated-books/"
+    },
+    {
+      "label": "OpenClassActions: Skyhorse Publishing Sues xAI Over Grok Book Training",
+      "url": "https://openclassactions.com/news/ai/skyhorse-publishing-xai-grok-copyright-lawsuit.php"
+    },
+    {
+      "label": "Venture Atlas: Skyhorse sues SpaceX's AI unit over Grok book training",
+      "url": "https://www.ventureatlas.org/news/2026-12-11-skyhorse-spacex-grok-copyright"
+    }
+  ],
+  "updatedAt": "2026-12-16T23:41:43+00:00"
+}

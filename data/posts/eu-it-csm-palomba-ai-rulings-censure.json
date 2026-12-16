@@ -1,0 +1,38 @@
+{
+  "id": "eu-it-csm-palomba-ai-rulings-censure",
+  "region": "eu",
+  "type": "소송·판결",
+  "status": "결정·판결",
+  "date": "2026-12-14",
+  "title": "이탈리아 최고사법위원회(CSM), ChatGPT·Copilot으로 판결 27건을 쓴 토리노 항소법원 판사 Annalisa Palomba에 '견책' 징계",
+  "forum": "이탈리아 최고사법위원회(Consiglio Superiore della Magistratura) 징계부",
+  "summary": "이탈리아 최고사법위원회 징계부가 2026년 12월 14일 ChatGPT·Copilot을 써서 판결을 작성하면서 존재하지 않는 판례 인용을 걸러내지 못한 토리노 항소법원 판사 Annalisa Palomba에게 견책(censura) 징계를 내렸다. AI 출력물을 실효적으로 검토하지 않은 것이 판결 이유 작성 책임 위반이라는 취지이며, 이탈리아에서 법관의 AI 사용을 이유로 한 첫 징계로 보도됐다.",
+  "body": "이탈리아에서 AI로 판결문을 쓴 판사가 징계를 받았음.\n최고사법위원회(CSM) 징계부가 2026년 12월 14일 저녁 결정했다고 보도됐음.\nCSM은 법관의 임용·전보·징계를 맡는 헌법기관으로, 한국으로 치면 법관 징계위원회와 인사 기능을 합친 기구임.\n\n대상은 토리노 항소법원 판사였던 Annalisa Palomba임.\n징계 사유는 2024년 6월부터 12월 사이 작성한 판결 27건에 ChatGPT와 Copilot을 썼다는 것임.\n그 판결 일부에는 AI가 넣은 잘못된 판례 인용이나 존재하지 않는 판례 인용이 있었고, 판사가 이를 확인하지 않았다고 보도됐음.\n\n징계부는 AI를 실효적이고 충분한 비판적 검토 없이 사용한 것이 헌법 제111조와 형사소송법 규정에 반한다고 봤다고 함.\n헌법 제111조는 모든 재판에 이유를 붙이도록 정하고 있고, 판결 이유를 쓰는 책임은 판사에게만 있다는 것이 그 취지임.\n징계 수위는 견책(censura)으로 보도됐음.\n\n다만 다른 혐의들에서는 무죄로 판단됐다고 보도됐음.\n생성형 프로그램에 판결 이유 작성 기능 자체를 넘겼다는 혐의, 판사 자신의 판단 작업으로 볼 수 없는 문서를 냈다는 혐의는 인정되지 않았다고 함.\n즉 판결을 AI에 통째로 맡긴 '이유 없는 판결'로 본 것이 아니라, AI 출력을 검증하지 않은 점만 책임을 물은 것임.\nPalomba 판사는 AI를 편집 용도로만 썼다며 혐의를 부인했다고 보도됐음.\n\n한 영어 보도는 징계를 '견책'이 아닌 '주의(reprimand)'로 옮기고 당사자 대우 문제와 연결했으나, 이탈리아 보도 다수는 AI 사용을 이유로 한 견책으로 전했음.\n서면 결정 전문은 3개월 안에 공개될 예정이라고 보도됐음.\n불복 여부는 확인하지 못했음.\n결정문 원문은 직접 확인하지 못했고, 위 내용은 언론 보도에 따른 것임.\n\n변호사의 AI 허위 인용 제재는 여러 나라에서 이어졌지만, 판사 본인이 AI 사용으로 징계받은 사례는 드묾.\n미국 제5연방항소법원이 AI 환각이 담긴 명령을 낸 판사에게서 사건을 재배당한 일, 인도 대법원이 AI 환각 판례에 기댄 관세 처분을 취소한 일과 함께 볼 만함.\n\n요컨대 '판사가 AI를 썼다'는 것 자체가 아니라 '검증하지 않았다'는 것이 징계 사유가 됐음.",
+  "sources": [
+    {
+      "label": "Il Fatto Quotidiano: \"Ha scritto 27 sentenze in sei mesi con ChatGpt\"",
+      "url": "https://www.ilfattoquotidiano.it/2026/12/15/chatgpt-sentenze-giudice-torino-csm-notizie/8603082/"
+    },
+    {
+      "label": "Domani: Il Csm condanna la giudice che ha scritto 27 sentenze usando l'intelligenza artificiale",
+      "url": "https://www.editorialedomani.it/giustizia/il-csm-condanna-la-giudice-che-ha-scritto-27-sentenze-usando-lintelligenza-artificiale-gysnvfpl"
+    },
+    {
+      "label": "La Sicilia: historic first censorship by the CSM against a judge",
+      "url": "https://en.lasicilia.it/news/italy-world/3098391/sentences-written-with-chatgpt-and-copilot-the-first-historical-censorship-of-the-csm-against-a-judge.html"
+    },
+    {
+      "label": "Il Giornale d'Italia: giudice Annalisa Palomba condannata",
+      "url": "https://www.ilgiornaleditalia.it/news/cronaca/844678/27-sentenze-scritte-con-chatgpt-giudice-annalisa-palomba-condannata.html"
+    },
+    {
+      "label": "italien.news: AI Rulings: Italy's Judicial Council Reprimands Turin Judge",
+      "url": "https://italien.news/en/chronicle/ai-rulings-csm-turin-judge-palomba/"
+    },
+    {
+      "label": "光明网: 意大利一法官用AI写裁决 受纪律处罚",
+      "url": "https://m.gmw.cn/2026-12/16/content_1304595727.htm"
+    }
+  ],
+  "updatedAt": "2026-12-16T23:41:43+00:00"
+}
