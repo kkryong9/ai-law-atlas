@@ -1,0 +1,38 @@
+{
+  "id": "us-newsweek-openai-class-action",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "진행 중",
+  "date": "2026-12-17",
+  "title": "Newsweek v. OpenAI (언론사 전체를 대표한 첫 저작권 집단소송)",
+  "forum": "미국 뉴욕남부연방지방법원 · No. 1:26-cv-11125",
+  "summary": "Newsweek가 2026년 12월 17일 뉴욕남부연방지방법원에 OpenAI를 상대로 저작권 침해 집단소송을 냈다. 라이선스 계약이 없는 신문·잡지·정기간행물 발행사 전체를 대표하겠다며, 손해배상과 함께 ChatGPT의 기사 검색(retrieval) 차단, 침해 저작물로 학습한 모델·데이터셋 폐기를 구했다.",
+  "body": "Newsweek가 OpenAI를 상대로 저작권 침해 집단소송을 냈음.\n소장은 2026년 12월 17일 뉴욕남부연방지방법원에 접수됐고, 사건번호는 1:26-cv-11125로 보도됐음.\n원고는 Newsweek LLC, Newsweek Publishing LLC, Newsweek Magazine LLC와 모회사 NW Media Holdings Corp.라고 보도됐음.\n원고 대리인은 집단소송 전문 로펌 Cohen Milstein Sellers & Toll임.\n\n이번 소송이 눈에 띄는 것은 형식 때문임.\n지금까지 언론사들은 뉴욕타임스처럼 자기 이름으로, 또는 여러 언론사가 함께 원고가 되어 OpenAI를 제소해 왔음.\nNewsweek는 처음으로 언론 업계 전체를 대표하는 집단소송(class action) 형태를 택했다고 보도됐음.\n집단소송은 대표 원고가 같은 처지에 있는 다수 권리자 전체를 위해 소송을 하는 미국 제도임.\n법원이 집단을 인증(class certification)해야 판결 효과가 집단 구성원 전체에 미치며, 아직 인증 전임.\n\n집단은 신문·잡지·정기간행물과 일부 학술 간행물 발행사로 제시됐다고 보도됐음.\n원고 측 변호인은 집단 규모가 수백, 많게는 수천 개 발행사에 이를 수 있다고 주장했다고 함.\n소장은 Newsweek가 다른 언론사들과 달리 OpenAI와 라이선스 계약을 맺지 않았다는 점을 강조했다고 보도됐음.\nOpenAI와 이미 콘텐츠 계약을 맺은 언론사들은 집단에서 빠지는 구조로 보이나, 정확한 집단 정의는 소장 원문으로 확인하지 못했음.\n\n청구원인은 저작권 침해와 저작권관리정보(CMI) 제거임.\nCMI는 기사에 붙은 저작자명·저작권 표시 같은 정보로, 미국 디지털밀레니엄저작권법(DMCA)은 이를 고의로 지우는 행위를 따로 금지함.\nOpenAI가 Newsweek 웹사이트 콘텐츠를 허락이나 대가 없이 모델 학습에 썼다는 것이 핵심 주장임.\n\n청구 내용도 강함.\n손해배상 외에 ChatGPT가 대상 정기간행물 콘텐츠를 검색해 오지 못하게 하는 명령을 구했다고 보도됐음.\n침해 저작물이 들어간 모델과 데이터셋의 폐기도 청구했다고 보도됐음.\n저작물 1건당 최대 15만 달러의 법정손해배상, CMI 위반 1건당 2만 5,000달러를 구한다는 보도도 있음.\n미국 저작권법의 법정손해배상은 실제 손해를 증명하지 않아도 저작물마다 법이 정한 범위에서 배상을 받게 하는 제도이고, 15만 달러는 고의 침해일 때의 상한임.\n\nNewsweek는 이 사건을 뉴욕타임스·뉴욕데일리뉴스 등의 OpenAI 상대 사건과 함께 다뤄 달라고 요청했다고 보도됐음.\n이들 사건은 대부분 Sidney Stein 판사 앞의 병합 절차(In re OpenAI Copyright Infringement Litigation)로 모여 있음.\n병합 절차에서는 공정 이용(fair use) 등에 관한 약식판결(summary judgment) 신청이 계류 중임.\nNewsweek 사건이 이 병합 절차에 합류할지는 법원이 정해야 함.\n\n한계도 분명함.\n소장 내용은 모두 원고의 주장이고, OpenAI는 아직 답변하지 않았음.\n피고가 OpenAI 법인 10곳이라는 보도와 OpenAI의 모든 법인이라는 표현이 엇갈려, 정확한 피고 명단은 확인하지 못했음.\n소장 원문은 직접 확인하지 못했고, 위 내용은 보도에 따른 것임.\n\n한 줄 요약: 개별 언론사 소송에서 업계 전체 집단소송으로 넘어가면서, 라이선스를 맺지 않은 발행사들이 한꺼번에 OpenAI와 맞서는 구도가 열렸음.",
+  "sources": [
+    {
+      "label": "Al Jazeera: Newsweek sues OpenAI, alleging copyright violations in training its models",
+      "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models"
+    },
+    {
+      "label": "Cohen Milstein: Newsweek Files First-in-the-Nation Copyright Class Action Against OpenAI",
+      "url": "https://www.cohenmilstein.com/newsweek-files-first-in-the-nation-copyright-class-action-against-openai/"
+    },
+    {
+      "label": "Washington Examiner: Newsweek files copyright lawsuit against OpenAI on behalf of news industry",
+      "url": "https://www.washingtonexaminer.com/news/justice/4838537/newsweek-copyright-lawsuit-openai-news-industry/"
+    },
+    {
+      "label": "TheWrap: Newsweek Sues OpenAI on Behalf of Publishers",
+      "url": "https://www.thewrap.com/industry-news/public-policy-legal/newsweek-sues-openai-copyright-class-action-publishers/"
+    },
+    {
+      "label": "PPC Land: Newsweek sues OpenAI on behalf of publishers left without a licensing deal",
+      "url": "https://ppc.land/newsweek-sues-openai-on-behalf-of-publishers-left-without-a-licensing-deal/"
+    },
+    {
+      "label": "Bloomberg Law: Newsweek Adds to Chorus of Outlets Suing OpenAI Over Scraping",
+      "url": "https://news.bloomberglaw.com/class-action/newsweek-adds-to-chorus-of-outlets-suing-openai-over-scraping"
+    }
+  ],
+  "updatedAt": "2026-12-17T23:45:00+00:00"
+}

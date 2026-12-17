@@ -1,0 +1,30 @@
+{
+  "id": "us-local-publishers-openai-microsoft-third-group",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "진행 중",
+  "date": "2026-12-16",
+  "title": "지역 언론사 연합 v. OpenAI·Microsoft (Platkin LLP 3차 소송, 49개 발행사 추가)",
+  "forum": "미국 뉴욕남부연방지방법원 · 사건번호 확인 못함",
+  "summary": "지역·전문 언론 발행사 49곳이 2026년 12월 16일 OpenAI와 Microsoft를 상대로 저작권 소송에 새로 합류했다고 대리 로펌 Platkin LLP가 밝혔다. 6월(약 400개 신문), 9월에 이은 세 번째 그룹으로, 로펌이 대리하는 매체는 800곳이 넘는다고 한다.",
+  "body": "미국 지역·전문 언론 발행사 49곳이 OpenAI와 Microsoft를 상대로 한 저작권 소송에 새로 합류했음.\n원고 대리 로펌 Platkin LLP는 2026년 12월 16일자 보도자료로 이를 알렸다고 검색 결과에서 확인했으나, 보도자료 원문 페이지는 직접 열어보지 못했음.\nLaw360도 지역 언론사들이 뉴욕 연방법원에 새 소송을 냈다고 보도했음.\n\nPlatkin LLP는 뉴저지주 법무장관을 지낸 Matthew Platkin이 세운 로펌으로 알려져 있음.\n이 로펌은 2026년 6월 24일 약 400개 지역 신문을 대리해 OpenAI와 Microsoft를 처음 제소했음.\n9월에는 두 번째 그룹을 모아 뉴욕남부연방지방법원에 별도 소송을 냈음.\n이번이 세 번째 그룹이며, 로펌은 이 소송에서 대리하는 매체·발행사가 800곳을 넘는다고 밝혔음.\n\n주장의 골자는 OpenAI와 Microsoft가 지역 언론의 기사를 허락이나 대가 없이 ChatGPT와 Copilot 학습에 썼다는 것임.\n기사에서 저작자명과 저작권 표시 같은 저작권관리정보(CMI)를 지웠다는 디지털밀레니엄저작권법(DMCA) 위반 주장도 함께 들어 있음.\n원고들은 AI 기업들이 책임지지 않으면 AI 붐이 지역 저널리즘의 '사망 선고(death knell)'가 될 것이라고 주장해 왔음.\n\n같은 시기 Newsweek는 라이선스가 없는 발행사 전체를 대표하는 집단소송을 따로 냈음.\n지역 언론사들은 다수 원고가 함께 이름을 올리는 방식이고, Newsweek는 대표 원고가 집단 전체를 대리하는 방식이라는 점이 다름.\n\n49곳의 명단, 새 소장의 사건번호와 담당 판사는 확인하지 못했음.\n49곳과 800곳이라는 숫자는 로펌 보도자료에 따른 것이고, 독립적으로 확인하지는 못했음.\n이 사건들이 Stein 판사의 OpenAI 저작권 병합 절차에 합류하는지도 확인하지 못했음.\n\n한 줄 요약: 지역 언론의 대 OpenAI·Microsoft 소송이 세 번째 원고 그룹을 맞아 800곳 이상 규모로 커졌음.",
+  "sources": [
+    {
+      "label": "Insider NJ: More than 250 Publications Join Copyright Fight Against OpenAI and Microsoft (Platkin LLP 보도자료, 이전 그룹 합류 관련)",
+      "url": "https://www.insidernj.com/press-release/more-than-250-publications-join-copyright-fight-against-openai-and-microsoft/"
+    },
+    {
+      "label": "Law360: OpenAI's IP Theft 'Death Knell' For Local News, Suit Alleges",
+      "url": "https://www.law360.com/technology/articles/2568308"
+    },
+    {
+      "label": "NJ.com: Newspapers take on AI giants in court, warn of death knell for local journalism",
+      "url": "https://www.nj.com/news/2026/07/newspapers-take-on-ai-giants-in-court-warn-of-death-knell-for-local-journalism.html"
+    },
+    {
+      "label": "Bloomberg Law: NJ’s Former Top Prosecutor Takes Big Swings at AI Behemoths",
+      "url": "https://news.bloomberglaw.com/business-and-practice/njs-former-top-prosecutor-takes-big-swings-at-ai-behemoths"
+    }
+  ],
+  "updatedAt": "2026-12-17T23:45:00+00:00"
+}

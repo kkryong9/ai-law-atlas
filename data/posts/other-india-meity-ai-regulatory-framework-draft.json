@@ -1,0 +1,30 @@
+{
+  "id": "other-india-meity-ai-regulatory-framework-draft",
+  "region": "other",
+  "type": "정책·지침",
+  "status": "발표",
+  "date": "2026-12-11",
+  "title": "인도 전자정보기술부(MeitY), '인도 AI 규제 프레임워크' 협의문서 초안 (15개 원칙·34개 질문)",
+  "forum": "인도 전자정보기술부(MeitY)",
+  "summary": "인도 전자정보기술부의 AI 규제 협의문서 초안 'Regulatory Framework for Artificial Intelligence in India'의 내용이 2026년 12월 11일 무렵 보도됐다. 새 포괄적 AI법을 전제하지 않으면서도, 고위험·프런티어 모델 개발사의 정부 포털 공시, AI안전연구소 권한 확대, 'AI가 확률적이라서'라는 면책 불인정 등을 제시했다. 공식 공개 여부와 날짜는 확인하지 못했다.",
+  "body": "인도 정부가 AI 규제 틀을 묻는 협의문서 초안을 마련했다고 보도됐음.\n문서 제목은 'Regulatory Framework for Artificial Intelligence in India'이고, 26쪽 분량에 15개 원칙과 34개 질문을 담았다고 함.\nThePrint가 2026년 12월 11일 무렵 초안 내용을 보도했음.\n\n작성 주체는 인도 전자정보기술부(MeitY)로, 한국의 과기정통부에 해당하는 IT 주무 부처임.\nMeitY는 2025년 11월 '인도 AI 거버넌스 가이드라인'을 내면서 별도 AI법 없이 기존 법으로 대응하겠다는 입장을 보였음.\n10월에는 장관이 한 달 안에 AI 규제 협의문서를 내겠다고 예고했었음.\n\n초안은 새 포괄적(horizontal) AI법이나 특정 규제 모델이 필요하다고 전제하지 않는다고 명시했다고 함.\n모든 AI 시스템에 출시 전 승인이나 허가를 요구하는 방식도 전제하지 않는다고 했음.\n\n대신 특정 고위험·프런티어 역량 기준을 넘는 모델 개발사에게 시스템 정보, 위험평가, 평가 보고서, 완화 조치를 정부가 운영하는 포털로 공시하게 하는 방안을 제시했다고 보도됐음.\n인도 AI안전연구소(IndiaAI Safety Institute)를 MeitY 안에 두거나 소속시키고, AI 위험 정보를 수집·감시하고 경보를 내는 역할을 주는 방안도 담겼다고 함.\n기업이 AI의 '확률적 성격'을 핑계로 피해 책임을 피할 수 없다는 원칙도 들어갔다고 보도됐음.\n\n질문 목록에는 인도 이용자에게 서비스하는 외국 AI 사업자에게 국내 대리인 지정 같은 추가 의무를 줄지가 포함됐다고 함.\n가중치를 공개한 오픈웨이트 모델에 의무를 달리 적용할지도 물었다고 함.\n컴패니언 챗봇에 대해서는 조작적 설계, 과도한 정서적 의존, 위기 이용자와의 부적절한 상호작용을 막는 안전장치를 제시했다고 보도됐음.\n\nMeitY 차관(Secretary) S. Krishnan이 최근 AI와 암호 기술 발전을 반영해 문서를 손보고 있으며 며칠 안에 공개될 것이라고 했다는 보도도 있음.\n따라서 보도된 내용은 공식 공개 전 초안일 수 있고, MeitY 누리집의 공식 공개본과 공개일은 확인하지 못했음.\n\n한 줄 요약: 인도는 포괄적 AI법 대신 고위험 모델 공시·안전연구소 중심의 단계적 규제를 검토하는 쪽으로 첫 협의문서를 준비하고 있음.",
+  "sources": [
+    {
+      "label": "ThePrint: Draft paper on AI regulation: Govt body may gather 'intel', firms can't blame AI's 'probabilistic nature'",
+      "url": "https://theprint.in/india/governance/draft-paper-on-ai-regulation-govt-body-may-gather-intel-firms-cant-blame-ais-probabilistic-nature/3124298/"
+    },
+    {
+      "label": "Elets CIO: Draft AI Regulation Framework: What MeitY Proposes",
+      "url": "https://cio.eletsonline.com/artificial-intelligence/draft-ai-regulation-framework-meity/77244/"
+    },
+    {
+      "label": "MediaNama: MeitY to release AI regulation consultation paper in a month",
+      "url": "https://www.medianama.com/2026/10/223-meity-consultation-paper-ai-regulation/"
+    },
+    {
+      "label": "Asianet Newsable: India’s Draft AI Rules Signal New Compliance Demands",
+      "url": "https://newsable.asianetnews.com/business/india-draft-ai-rules-signal-new-compliance-demands-for-companies-deploying-high-risk-systems-articleshow-g1xrvse"
+    }
+  ],
+  "updatedAt": "2026-12-17T23:45:00+00:00"
+}

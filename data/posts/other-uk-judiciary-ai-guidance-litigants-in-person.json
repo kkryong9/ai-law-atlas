@@ -1,0 +1,30 @@
+{
+  "id": "other-uk-judiciary-ai-guidance-litigants-in-person",
+  "region": "other",
+  "type": "정책·지침",
+  "status": "발표",
+  "date": "2026-12-14",
+  "title": "영국 사법부, 변호사 없이 소송하는 당사자를 위한 AI 사용 지침 발표",
+  "forum": "영국 법원·심판소 사법부(Courts and Tribunals Judiciary)",
+  "summary": "잉글랜드·웨일스 사법부가 2026년 12월 14일 변호사 없이 소송하는 당사자(litigant in person)를 위한 AI 사용 지침을 냈다. 구속력은 없지만, 판례 인용 확인·750단어 제한·AI 사용 기록 보관 등 8가지 권고를 담았고, 법원이 소송 관리·각하·소송비용 판단에서 참작할 수 있다.",
+  "body": "영국 사법부가 변호사 없이 소송하는 사람을 위한 AI 사용 지침을 냈음.\n지침 제목은 'Use of AI in courts and tribunals by people without legal representation'임.\n2026년 12월 14일 법원·심판소 사법부(Courts and Tribunals Judiciary)가 발표했음.\n\n적용 범위는 잉글랜드·웨일스 법원과, 스코틀랜드·북아일랜드의 일부 심판소(reserved tribunals)임.\n'Litigant in person'은 변호사 없이 직접 소송하는 당사자를 말하며, 한국의 나홀로 소송과 비슷함.\n그동안 영국 사법부 AI 지침은 판사용으로 나와 있었고, 이번에는 일반 당사자를 직접 겨냥했다는 점이 다름.\n\n배경에는 AI가 지어낸 판례를 법원에 내는 사례가 늘어난 사정이 있음.\n민사사법위원회(Civil Justice Council)가 2026년 10월 보고서에서 당사자의 AI 사용 문제를 시급히 다뤄야 한다고 권고했다고 함.\n\n지침은 8가지 실무 권고를 담았다고 보도됐음.\nAI는 지나치게 낙관적인 조언을 할 수 있으므로 균형 잡힌 답을 요구하고, 결과물을 모두 확인하라고 했음.\n특히 인용한 판례가 실제로 존재하는지 확인하라고 했음.\n서면은 AI에게 전체 750단어 이내로 쓰게 하고, 더 길면 앞부분에 요약을 넣으라고 권고했음.\n언제, 어떤 AI 모델을 어떻게 썼고 결과를 어떻게 검증했는지 기록해 두라고 했음.\n판사가 이를 물어볼 수 있기 때문임.\n사적·기밀 정보를 AI에 입력하면 법정모욕(contempt of court)이 될 위험이 있다고도 경고했음.\nAI의 도움을 받았든 아니든 법원에 낸 내용의 책임은 제출한 사람에게 있다고 못 박았음.\n\n지침 자체는 구속력이 없음.\n다만 법원이 소송 관리, 청구 각하(strike-out) 신청 판단, 소송비용 결정에서 지침을 참작할 수 있다고 해설됐음.\n영국은 패소자가 상대방 소송비용을 부담하는 구조여서, 비용 결정에 반영된다는 점은 실질적 제재가 될 수 있음.\n\n지침 원문은 직접 확인하지 못했고, 위 내용은 로펌 해설과 법률 매체 보도에 따른 것임.\n\n한 줄 요약: 영국 법원은 나홀로 소송 당사자에게도 'AI를 써도 되지만 검증과 책임은 당신 몫'이라는 기준을 명시했음.",
+  "sources": [
+    {
+      "label": "Lewis Silkin: Judicial guidance on the use of AI in courts and tribunals by litigants in person",
+      "url": "https://www.lewissilkin.com/insights/2026/12/15/judicial-guidance-on-the-use-of-ai-in-courts-and-tribunals-by-litigants-in-person-102oeu4"
+    },
+    {
+      "label": "HSF Kramer: Judiciary publishes guidance on use of AI by litigants in person",
+      "url": "https://www.hsfkramer.com/notes/litigation/2026-12/judiciary-publishes-guidance-on-use-of-ai-by-litigants-in-person"
+    },
+    {
+      "label": "Local Government Lawyer: Senior judges issue guidance to litigants in person on risks of using AI",
+      "url": "https://www.localgovernmentlawyer.co.uk/litigation-and-enforcement/400-litigation-news/102552-senior-judges-issue-guidance-to-litigants-in-person-on-risks-of-using-ai"
+    },
+    {
+      "label": "Legal Futures: Civil justice: Experts review and guidance for LiPs on using AI",
+      "url": "https://www.legalfutures.co.uk/latest-news/civil-justice-experts-review-and-guidance-for-lips-on-using-ai"
+    }
+  ],
+  "updatedAt": "2026-12-17T23:45:00+00:00"
+}
