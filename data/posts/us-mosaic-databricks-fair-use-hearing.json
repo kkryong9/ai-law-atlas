@@ -1,0 +1,30 @@
+{
+  "id": "us-mosaic-databricks-fair-use-hearing",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "진행 중",
+  "date": "2026-12-18",
+  "title": "In re Mosaic LLM Litigation (O'Nan v. Databricks, 공정 이용 약식판결 심리 열려 '성탄 전 결정' 예고)",
+  "forum": "미국 캘리포니아북부연방지방법원 · No. 3:24-cv-01451 (Charles Breyer 판사)",
+  "summary": "작가들이 Databricks·MosaicML을 상대로 낸 AI 학습 저작권 소송에서 2026년 12월 18일 양측의 약식판결 신청에 대한 심리가 열렸다. Breyer 판사는 크리스마스 전에 결정을 내겠다고 밝혔다고 보도됐다. Books3·Bibliotik 해적판 다운로드가 공정 이용인지가 핵심이다.",
+  "body": "작가들이 Databricks와 MosaicML을 상대로 낸 AI 학습 저작권 소송에서 약식판결 심리가 열렸음.\n심리는 2026년 12월 18일 미국 캘리포니아북부연방지방법원에서 열렸음.\n보도에 따르면 Charles Breyer 판사는 약 1시간 15분 동안 변론을 들었음.\n판사는 크리스마스 전에 결정을 내놓겠다고 했고, 어느 한쪽은 성탄 양말에 '석탄'을 받게 될 것이라는 농담도 했다고 보도됐음.\n\n사건명은 In re Mosaic LLM Litigation이고, 대표 원고 이름을 따 O'Nan v. Databricks로도 불림.\n원고는 소설가 Stewart O'Nan 등 작가들임.\n피고 MosaicML은 대형언어모델을 개발한 스타트업이고, 데이터·AI 플랫폼 기업 Databricks가 인수했음.\n변론은 피고 측 Jed Wakefield, 원고 측 Rohit Nath 변호사가 맡았다고 보도됐음.\n\n쟁점은 공정 이용(fair use)임.\n미국 저작권법은 이용 목적, 저작물의 성격, 이용된 양, 원저작물 시장에 미치는 영향이라는 네 가지 요소를 종합해 허락 없는 이용도 적법할 수 있다고 봄.\n피고들은 2026년 6월 29일 작가들의 책으로 언어모델을 학습시킨 것은 공정 이용이라며 약식판결을 신청했음.\n원고들은 해적판 사이트 Books3·Bibliotik에서 책을 공짜로 내려받은 것은 공정 이용이 아니라며, 19만 권이 넘는 책을 해적판 도서관에서 내려받고 배포한 것은 법률상 당연히 침해라고 부분 약식판결을 구했음.\n약식판결은 사실관계에 실질적 다툼이 없을 때 배심 재판 없이 판사가 법률 판단으로 결론을 내는 절차임.\n\n출판계도 의견을 냈음.\n미국출판협회(AAP), 뉴스미디어연합(N/MA), 국제과학기술의학출판협회(STM)는 2026년 8월 27일 법정조언자(amicus) 의견서를 내고, 허락 없는 AI 학습은 권리자의 라이선스 시장을 빼앗는다며 공정 이용 항변을 배척해 달라고 했음.\n\n이 사건이 중요한 이유가 있음.\n같은 법원에서 2025년 Alsup 판사(Bartz v. Anthropic)와 Chhabria 판사(Kadrey v. Meta)가 학습 자체는 공정 이용이라고 봤지만, 해적판 다운로드에 대한 평가는 엇갈렸음.\nAlsup 판사는 해적판 도서관을 만든 것은 공정 이용으로 정당화되지 않는다고 봤고, Chhabria 판사는 다운로드도 학습 목적에 비추어 공정 이용으로 봤음.\nBreyer 판사의 판단은 이 갈림길에서 세 번째 기준점이 될 수 있음.\n\n한계도 있음.\n심리 내용은 사건 전문 블로그 보도에 따른 것이고, 판사가 어느 쪽으로 기울었는지는 확인하지 못했음.\n결정이 실제로 크리스마스 전에 나올지도 지켜봐야 함.\n\nAI 학습과 해적판 다운로드를 둘러싼 미국 법원의 세 번째 본격 판단이 곧 나올 전망임.",
+  "sources": [
+    {
+      "label": "ChatGPT Is Eating the World: Judge Breyer says he expects a decision on summary judgment in Mosaic LLM case before Christmas (2026-12-18)",
+      "url": "https://chatgptiseatingtheworld.com/2026/12/18/judge-breyer-says-he-expects-a-decision-on-summary-judgment-in-mosaic-llm-case-before-christmas-coal-for-one-sides-stocking/"
+    },
+    {
+      "label": "Open Class Actions: Databricks & MosaicML AI Copyright Lawsuit: Dec. 18 Hearing",
+      "url": "https://openclassactions.com/lawsuits/databricks-mosaic-llm-ai-copyright-class-action-lawsuit.php"
+    },
+    {
+      "label": "AAP: Book, News, and Journal Publishers File Amicus Brief in In Re Mosaic LLM Litigation",
+      "url": "https://publishers.org/news/book-news-and-journal-publishers-file-amicus-brief-in-in-re-mosaic-llm-litigation/"
+    },
+    {
+      "label": "CourtListener: In re Mosaic LLM Litigation 사건기록 (ECF 466)",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.426188/gov.uscourts.cand.426188.466.0.pdf"
+    }
+  ],
+  "updatedAt": "2026-12-18T23:50:00+00:00"
+}
