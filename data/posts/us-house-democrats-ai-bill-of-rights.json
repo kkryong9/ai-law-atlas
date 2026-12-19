@@ -1,0 +1,50 @@
+{
+  "id": "us-house-democrats-ai-bill-of-rights",
+  "region": "us",
+  "type": "정책·지침",
+  "status": "발표",
+  "date": "2026-12-16",
+  "title": "미 하원 민주당, 10개 항목 'AI 권리장전(AI Bill of Rights)' 공개 (제120대 의회 초반 결의안 표결 예고)",
+  "forum": "미국 연방하원 · 하원 민주당 'AI·혁신경제 위원회'",
+  "summary": "차기 하원의장으로 지명된 하킴 제프리스 민주당 대표가 2026년 12월 16일 10개 항목의 'AI 권리장전'을 공개했다. 위험한 AI는 끌 수 있어야 한다는 안전권을 첫 항목으로 일자리·아동·개인정보·데이터센터 등을 담았고, 2027년 출범하는 제120대 의회 초반 결의안으로 표결하겠다고 밝혔다. 법적 구속력은 없고 구체적 법안도 함께 나오지 않았다.",
+  "body": "미국 하원 민주당이 AI 정책의 큰 방향을 담은 'AI 권리장전(AI Bill of Rights)'을 공개했음.\n발표일은 2026년 12월 16일임.\n발표자는 하킴 제프리스(Hakeem Jeffries) 민주당 하원 대표임.\n보도들은 그를 '차기 하원의장 지명자(Speaker-designate)'로 소개했음.\n2026년 11월 중간선거 결과 2027년 1월 새 의회부터 민주당이 하원 다수당이 된다는 뜻임.\n\n문서를 만든 곳은 하원 민주당의 'AI·혁신경제 위원회(House Democratic Commission on AI and the Innovation Economy)'임.\n제프리스가 2025년에 만든 당내 기구로, 공화당이 초당적 AI 태스크포스에서 빠진 뒤 생겼다고 보도됐음.\n테드 리우(Ted Lieu), 밸러리 포시(Valerie Foushee), 조시 고트하이머(Josh Gottheimer) 의원이 이끌었다고 함.\n\n내용은 10개 권리로 구성됐음.\n첫 번째는 AI 위협으로부터 안전할 권리이고, AI 시스템은 끌 수 있어야 한다는 내용이 들어갔다고 보도됐음.\n나머지는 시민권, 데이터센터, 일자리와 노동자 보호, 아동 안전, 개인정보, 교육, 경제적 이익 공유, 의료, 정부 효율성 등을 다룬다고 보도됐음.\n일자리·주거·신용·교육·의료에 관한 중요한 결정에 AI가 쓰이면 사람 결정권자를 요구할 수 있게 하자는 제안이 있다고 보도됐음.\n허락 없이 콘텐츠를 긁어 가는 봇으로부터 보호받을 권리를 담았다는 보도도 있음.\n데이터센터 건설 결정에 지역사회 참여를 늘리자는 내용도 있다고 함.\n미성년자가 캐릭터형 AI 컴패니언을 쓰지 못하게 하는 방안이 들어갔다는 보도도 있으나, 정확한 문구는 확인하지 못했음.\n10개 항목의 원문 전체 목록은 직접 확인하지 못했음.\n\n법적 성격부터 정리할 필요가 있음.\n이 문서는 법률이 아님.\n구체적 법안을 함께 내놓지도 않았음.\n제프리스는 제120대 의회 초반 하원에서 'AI 권리장전 결의안(resolution)'을 표결에 부치겠다고 밝혔음.\n미국 의회의 단순 결의안은 의회의 입장을 밝히는 것일 뿐 법적 구속력이 없음.\n그래서 실제 규제는 이후 개별 법안으로 나와야 함.\n\n그래도 의미는 있음.\n트럼프 행정부는 연방 차원의 AI 규제를 최소화하고 주법의 난립을 막겠다는 방향을 취해 왔음.\n이 문서는 다수당이 될 하원 민주당이 그와 다른 길, 즉 사람의 통제·안전 점검·업계 제한을 2027년 입법 의제로 삼겠다고 공개적으로 밝힌 것임.\n발표 전 하원의원과 당선인 66명이 제프리스에게 지지 서한을 보냈다고 보도됐음.\n같은 주에 4개 주 법무장관이 프런티어 AI 개발사를 상대로 소송을 내는 등 미국에서 AI 안전 규제 요구가 커지는 흐름과도 맞물림.\n\n한계도 큼.\n상원과 대통령의 동의 없이는 어떤 법도 만들 수 없음.\n시민단체 Public Citizen은 '시작일 뿐 더 필요하다'는 반응을 냈다고 보도됐음.\n\n한 줄 정리: 2027년 하원 다수당이 될 민주당이 'AI는 끌 수 있어야 하고 중요한 결정엔 사람이 있어야 한다'는 입법 방향을 먼저 깃발로 꽂았음.",
+  "sources": [
+    {
+      "label": "House Democratic Leader 보도자료 - AI Bill of Rights 공개",
+      "url": "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation"
+    },
+    {
+      "label": "Rep. Foushee 보도자료",
+      "url": "https://foushee.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights"
+    },
+    {
+      "label": "Roll Call (2026-12-16)",
+      "url": "https://www.rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework"
+    },
+    {
+      "label": "CNBC (2026-12-16)",
+      "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html"
+    },
+    {
+      "label": "Gizmodo",
+      "url": "https://gizmodo.com/house-democrats-ai-bill-of-rights-jeffries-2000853786"
+    },
+    {
+      "label": "Quartz",
+      "url": "https://qz.com/house-democrats-ai-bill-of-rights-jeffries-121726"
+    },
+    {
+      "label": "Deadline",
+      "url": "https://deadline.com/2026/12/democrats-ai-bill-of-rights-copyright-1237252495/"
+    },
+    {
+      "label": "IAPP",
+      "url": "https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress"
+    },
+    {
+      "label": "Public Citizen 성명",
+      "url": "https://www.citizen.org/news/public-citizen-ai-bill-of-rights-is-a-start-but-more-is-needed/"
+    }
+  ],
+  "updatedAt": "2026-12-19T23:55:00Z"
+}
