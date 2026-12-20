@@ -1,0 +1,34 @@
+{
+  "id": "eu-gc-nvidia-runai-article22",
+  "region": "eu",
+  "type": "소송·판결",
+  "status": "결정·판결",
+  "date": "2026-12-16",
+  "title": "Nvidia v. Commission (EU 일반법원, Run:ai 인수 심사 회부 결정 취소)",
+  "forum": "EU 일반법원(General Court) · T-15/25",
+  "summary": "EU 일반법원이 2026년 12월 16일 Nvidia의 AI 스타트업 Run:ai 인수를 심사하겠다며 이탈리아 경쟁당국의 회부 요청을 받아들인 집행위원회 결정을 취소했다. 신고 기준에 못 미치는 AI 인수도 회원국의 '직권 심사(call-in)'를 거쳐 EU 심사로 갈 수 있다는 길은 인정했지만, 이탈리아의 요청이 15영업일 기한을 넘겼다고 봤다.",
+  "body": "EU 일반법원이 Nvidia의 손을 들어줬음.\n2026년 12월 16일 선고됐고, 사건번호는 T-15/25임.\n일반법원은 EU 사법재판소(CJEU) 안의 1심 법원으로, 집행위원회 결정에 대한 취소소송을 맡음.\n판결문 전문은 직접 읽지 못했고, 아래는 법원 보도자료 목록과 로펌·언론 해설에 따른 것임.\n\nNvidia는 2024년 이스라엘 AI 스타트업 Run:ai 인수를 추진했음.\nRun:ai는 AI 학습에 쓰이는 GPU 자원을 효율적으로 배분하는 소프트웨어를 만드는 회사임.\n이 거래는 매출이 작아 EU 합병규칙상 신고 기준에 미달했음.\n그런데 이탈리아 경쟁당국(AGCM)이 자국법상 '직권 심사(call-in)' 권한으로 거래를 불러들인 뒤, 합병규칙 제22조에 따라 집행위원회에 심사를 넘겨 달라고 요청했음.\n제22조는 회원국이 자기에게 들어온 거래를 집행위원회가 대신 심사해 달라고 요청할 수 있게 한 조항임.\n집행위원회는 2024년 10월 31일 이 요청을 받아들였고, 같은 해 12월 무조건 승인했음.\nNvidia는 승인과 별개로 회부 수용 결정 자체가 위법하다며 취소소송을 냈음.\n\n먼저 소의 이익이 문제였음.\n거래가 이미 승인됐으니 다툴 실익이 없다는 주장이 가능했기 때문임.\n일반법원은 회부로 거래가 지연되고 추가 비용이 생겼고 Nvidia가 그 배상을 청구할 수 있으므로 소의 이익이 있다고 봤다고 보도됐음.\n\n본안의 핵심은 기한이었음.\n제22조 요청은 거래가 해당 회원국에 신고되거나, 신고 의무가 없으면 '알려진' 날부터 15영업일 안에 해야 함.\n이탈리아 요청은 2024년 9월 30일에 들어갔음.\n일반법원은 기한이 Nvidia가 이탈리아에 신고한 9월 11일이 아니라, 집행위원회가 AGCM에 거래 정보를 보낸 2024년 7월 17일부터 진행된다고 봤다고 보도됐음.\n그렇다면 요청은 기한을 넘긴 것이고, 이를 받아들인 집행위원회 결정도 취소돼야 한다는 결론임.\n\n다만 일반법원은 회원국이 국내 직권 심사 권한으로 거래를 불러들인 다음 제22조로 넘기는 경로 자체는 허용된다고 봤다고 보도됐음.\nCJEU는 2024년 9월 Illumina/Grail 판결에서, 회원국 자신이 심사 권한이 없는 거래를 제22조로 넘기는 것은 안 된다고 판단했음.\n이번 사건은 이탈리아가 국내법상 직권 심사 권한을 갖고 있었다는 점에서 Illumina/Grail과 구별됐음.\n\n이 판결은 이미 끝난 거래를 되돌리지 않음.\n하지만 빅테크의 소규모 AI 스타트업 인수, 이른바 '킬러 인수'를 잡으려는 EU의 수단에 절차적 한계를 그었다는 의미가 있음.\n직권 심사 제도를 둔 회원국이 늘고 있어, 앞으로는 회부 요청 시점이 더 엄격하게 따져질 것으로 보임.\n집행위원회는 판결 뒤 두 달 열흘 안에 CJEU에 상소할 수 있다는 해설이 있으며, 상소 여부는 확인하지 못했음.\n\nAI 인수에 대한 EU 심사 경로는 살아 있지만, 회원국이 서둘러 움직이지 않으면 그 문이 닫힌다는 판결임.",
+  "sources": [
+    {
+      "label": "CJEU 보도자료 (2026-12)",
+      "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260182en.pdf"
+    },
+    {
+      "label": "National Law Review, NVIDIA/Run:ai—General Court Confirms Call-In Route but Finds Italy's Request Too Late",
+      "url": "https://natlawreview.com/article/nvidiarun-ai-general-court-confirms-call-route-eu-merger-referrals-finds-italys"
+    },
+    {
+      "label": "Silicon Canals, EU court annuls Nvidia Run:ai referral decision",
+      "url": "https://siliconcanals.com/nvidia-runai-eu-court-call-in-powers-deadline/"
+    },
+    {
+      "label": "Agence Europe, Italian authority took too long to refer review of Nvidia's Run:ai acquisition",
+      "url": "https://agenceurope.eu/en/bulletin/article/14005/40/italian-authority-took-too-long-to-refer-review-of-nvidias-runai-acquisition-to-european-commission-eu-general-court-finds"
+    },
+    {
+      "label": "Lawyer Monthly, Nvidia Wins EU Court Challenge Over Run:ai Acquisition",
+      "url": "https://lawyer-monthly.com/2026/12/nvidia-runai-eu-acquisition-ruling/"
+    }
+  ],
+  "updatedAt": "2026-12-20T23:42:39.000Z"
+}

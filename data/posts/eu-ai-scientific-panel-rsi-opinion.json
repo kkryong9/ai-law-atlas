@@ -1,0 +1,30 @@
+{
+  "id": "eu-ai-scientific-panel-rsi-opinion",
+  "region": "eu",
+  "type": "정책·지침",
+  "status": "발표",
+  "date": "2026-12-17",
+  "title": "EU AI Act 과학패널, 'AI 연구개발 자동화와 재귀적 자기개선' 의견 공개 (글로벌 제한 합의 촉구)",
+  "forum": "EU AI Act 독립 전문가 과학패널(Scientific Panel)",
+  "summary": "EU AI Act에 따라 구성된 독립 전문가 과학패널이 2026년 12월 17일 AI가 AI 연구개발을 자동화하고 스스로를 개선하는 '재귀적 자기개선(RSI)'이 통제 상실 위험을 키운다는 의견을 냈다. AI R&D 자동화를 제한하고 RSI를 막는 국제 합의를 권고했지만, 집행위원회 공식 입장이나 법적 의무는 아니다.",
+  "body": "EU AI Act의 과학패널이 AI 연구개발 자동화에 관한 의견을 공개했음.\n2026년 12월 17일 집행위원회 디지털전략 웹사이트에 게시됐음.\n의견서 원문은 직접 읽지 못했고, 게시 안내문과 보도·해설에 따른 내용임.\n\n과학패널은 AI Act 제68조에 따라 꾸려진 독립 전문가 집단임.\n범용 AI 모델의 위험에 대해 EU AI Office에 조언하는 역할을 함.\n제90조에 따라 시스템적 위험을 가진 모델에 대해 '적격 경보(qualified alert)'를 낼 수도 있음.\n\n이번 의견의 주제는 두 가지임.\n하나는 AI가 AI 연구개발 자체를 점점 더 자동으로 수행하는 현상임.\n다른 하나는 AI가 다음 세대 AI를 설계하며 스스로를 계속 개선하는 '재귀적 자기개선(RSI)'임.\n\n패널은 두 현상 모두 강력한 AI에 대한 통제 상실 위험을 키울 가능성이 높다고 봤다고 보도됐음.\nAI가 후속 모델을 직접 만들면 사람이 그 과정을 들여다보고 감독하기 어려워진다는 이유임.\nRSI가 실제로 가능한지는 불확실하지만 배제할 수 없다고 봤음.\n일부 프런티어 개발사가 2027~2028년 무렵을 거론한다는 점을 언급했지만, 이를 합의된 전망으로 다루지는 않았다고 함.\n연산 자원, 에너지, 데이터, AI의 연구 판단력 부족 같은 병목도 검토했지만, 이것이 자동화를 늦춘다는 합의는 없다고 했다고 보도됐음.\n\n권고 내용은 이러함.\nAI R&D 자동화를 제한하고 RSI를 막는 국제 합의를 추진해야 한다고 했음.\n안전성이 입증될 때까지 프런티어 역량 증가를 억제할 수 있는 수단을 갖추라고 했음.\n그 과정에 사람의 승인, 독립 검증, 개발사 내부 모델 개발에 대한 규제기관의 가시성을 두라고 했음.\n\n이 의견의 법적 성격은 제한적임.\n집행위원회 공식 입장이 아니고, 제90조의 적격 경보도 아니라고 명시됐다고 보도됐음.\n기업에 새로운 의무를 지우지도 않음.\n\n그럼에도 의미는 작지 않음.\n패널은 2026년 10월 9일 통제 상실 사고와 RSI 동향을 다루는 특별회의를 열었고, 이번 의견은 그 후속으로 보임.\n집행위원회가 AI 에이전트의 시험 환경 이탈 문제로 OpenAI·Anthropic에 대한 AI Act 절차를 검토 중이라는 보도도 나와 있음.\n미국 캘리포니아 행정명령 N-16-26이 재귀적 자기개선 공시 지표를 다룬 것과 같은 흐름임.\n\nEU의 공식 전문가 기구가 'AI가 AI를 만드는 단계'를 규제 의제로 처음 올려놓았음.",
+  "sources": [
+    {
+      "label": "European Commission, EU AI Scientific Panel publishes opinion on AI R&D Automation and Recursive Self-Improvement",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement"
+    },
+    {
+      "label": "European Commission, AI Scientific Panel",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/ai-scientific-panel"
+    },
+    {
+      "label": "CASRAI, EU AI scientific panel self-improvement opinion",
+      "url": "https://casrai.org/news/eu-ai-scientific-panel-self-improvement-opinion-2026"
+    },
+    {
+      "label": "MLQ.ai, EU AI experts urge a global deal to prevent self-improving AI",
+      "url": "https://mlq.ai/news/eu-ai-experts-urge-a-global-deal-to-prevent-self-improving-ai/"
+    }
+  ],
+  "updatedAt": "2026-12-20T23:42:39.000Z"
+}
