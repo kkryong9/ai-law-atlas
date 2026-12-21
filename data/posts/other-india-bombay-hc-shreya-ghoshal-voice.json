@@ -1,0 +1,30 @@
+{
+  "id": "other-india-bombay-hc-shreya-ghoshal-voice",
+  "region": "other",
+  "type": "소송·판결",
+  "status": "진행 중",
+  "date": "2026-12-17",
+  "title": "Shreya Ghoshal v. Starbar Corporation (봄베이고등법원, AI 음성복제 플랫폼에 가수 목소리 사용 금지 가처분)",
+  "forum": "인도 봄베이고등법원 · Kamal Khata 판사(사건번호 미확인)",
+  "summary": "인도 봄베이고등법원이 2026년 12월 17일 유명 가수 슈레야 고샬의 목소리·창법·얼굴을 AI로 복제하는 행위를 금지하는 임시 가처분을 내렸다. 누구의 목소리든 고샬의 목소리로 바꿔 주는 도구 자체가 일응 인격권 침해라고 봤다. AI 음성복제 서비스 운영사들이 직접 피고가 됐다.",
+  "body": "인도 법원이 AI 음성복제 서비스를 상대로 가수의 목소리를 보호했음.\n봄베이고등법원 카말 카타(Kamal Khata) 판사가 2026년 12월 17일 명령을 내렸다고 보도됐음.\n사건명은 Shreya Ghoshal v. Starbar Corporation & Ors.임.\n사건번호는 확인하지 못했고, 명령문 원문도 읽지 못해 보도에 따라 정리했음.\n\n신청인 슈레야 고샬은 인도 영화음악을 대표하는 플레이백 가수임.\n플레이백 가수는 영화에서 배우 대신 노래를 녹음하는 가수를 말함.\n얼굴보다 목소리로 알려지는 직업이라 목소리 복제의 타격이 큼.\n\n상대방은 여러 부류임.\nVoiceStars를 운영하는 Starbar를 비롯해 Lalals, ModelsLab, Jammable, Any Voice Lab 같은 AI 음성 서비스가 거론됐음.\n굿즈 판매자, GIF 사이트, 플랫폼 사업자, 신원을 모르는 사람들도 포함됐음.\n\n법원의 판단은 도구 자체를 겨냥했음.\n누구든 자기 목소리를 고샬의 목소리로 바꿀 수 있게 하는 도구를 허락 없이 제공하는 것이 문제라는 것임.\n이는 고샬이 알려지고 생계를 얻는 바로 그 특성을 가져다 쓰는 것이라고 봤음.\n따라서 일응(prima facie) 인격권 침해라고 판단했음.\n일응이란 본안 심리 전에 제출된 자료만으로 볼 때 그렇다는 뜻임.\n\n저작권법 제38B조도 근거로 들었다고 보도됐음.\n이 조항은 실연자가 자기 실연의 왜곡이나 훼손을 막을 수 있는 인격권을 정한 것임.\n목소리 자체는 저작물이 아니지만, 실연자 권리로 보완한 셈임.\n\n금지 범위는 넓음.\n이름, 목소리, 창법, 보컬 스타일, 사진, 얼굴, 서명을 허락 없이 쓰는 행위가 막혔음.\nAI 음성 모델, 얼굴 합성, 딥페이크, GIF, 굿즈가 모두 들어감.\n특정된 링크를 내리고, 플랫폼은 게시자와 도메인 등록자 정보를 2주 안에 제공하라는 명령도 있었다고 함.\n도메인 3개의 사용도 정지시켰다고 보도됐음.\n\n이번 명령은 상대방의 말을 듣지 않고 내린 일방적(ex parte) 임시 조치임.\n효력은 2027년 3월 31일까지로, 다음 기일은 3월 30일로 보도됐음.\n피고들은 앞으로 다툴 수 있음.\n해외 서비스에 명령이 실제로 집행될지도 지켜봐야 함.\n\n봄베이고등법원은 2024년 가수 아리짓 싱, 2025년 아샤 보슬레 사건에서도 비슷한 보호를 했음.\n12월 4일 마드라스고등법원의 배우 프라부 사건이 유포된 결과물을 주로 문제 삼았다면, 이번에는 복제 도구 제공자가 앞에 섰음.\n\n한국과 비교할 부분도 있음.\n한국에서도 가수 이정은 씨가 AI 음성합성 음원데이터의 판매금지 가처분을 다툰 바 있음.\n목소리를 가진 사람이 도구 제공자를 직접 막을 수 있는지가 공통된 쟁점임.\n\n인도 법원은 결과물뿐 아니라 '목소리를 바꿔 주는 도구'도 인격권 침해가 될 수 있다고 봤음.",
+  "sources": [
+    {
+      "label": "Bar and Bench, \"Voice personal to singers\": Bombay High Court restrains AI use of Shreya Ghoshal's voice, image",
+      "url": "https://www.barandbench.com/news/voice-personal-to-singers-bombay-high-court-restrains-ai-use-of-shreya-ghoshals-voice-image"
+    },
+    {
+      "label": "LawChakra, Shreya Ghoshal's Voice Protected",
+      "url": "https://lawchakra.in/high-court/bombay-high-court/shreya-ghoshal-voice-ai/"
+    },
+    {
+      "label": "Outlook India, Shreya Ghoshal Personality Rights",
+      "url": "https://www.outlookindia.com/art-entertainment/shreya-ghoshal-personality-rights-bombay-hc-bars-ai-platforms-from-cloning-her-voice"
+    },
+    {
+      "label": "NewsBytes, Bombay HC grants Shreya Ghoshal interim protection",
+      "url": "https://www.newsbytesapp.com/news/entertainment/bombay-hc-safeguards-shreya-ghoshal-s-voice-rights/story"
+    }
+  ],
+  "updatedAt": "2026-12-21T23:42:38.000Z"
+}

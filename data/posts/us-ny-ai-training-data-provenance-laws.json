@@ -1,0 +1,42 @@
+{
+  "id": "us-ny-ai-training-data-provenance-laws",
+  "region": "us",
+  "type": "입법·규제",
+  "status": "제정·시행",
+  "date": "2026-12-19",
+  "title": "뉴욕주, AI 학습데이터 공개법(A.6578-B)·디지털 콘텐츠 출처표시법(S.6954-B/A.6540-E) 서명",
+  "forum": "미국 뉴욕주 · A.6578-B/S.6955-A(Chapter 507), S.6954-B/A.6540-E",
+  "summary": "뉴욕주 호컬 주지사가 생성형 AI 개발사에 학습데이터 요약 공개를 요구하는 법과, AI 생성 콘텐츠에 출처 메타데이터를 넣게 하는 법에 서명했다. 주지사실은 2026년 12월 20일 두 법의 서명을 함께 발표했다. 두 법 모두 내년 보완 입법이 예고돼 있어 적용 범위와 시행 시점은 바뀔 수 있다.",
+  "body": "뉴욕주가 AI 투명성 법 두 개를 한꺼번에 만들었음.\n캐시 호컬 주지사가 서명했고, 주지사실이 2026년 12월 20일 발표했음.\n학습데이터 법의 서명일은 주의회 기록상 12월 19일로 보도됐음.\n법률 원문과 주지사 승인 메시지 전문은 직접 읽지 못했고, 주지사실 발표와 의회 자료, 보도를 검색으로 확인한 내용임.\n\n첫째는 '인공지능 학습데이터 투명성법(Artificial Intelligence Training Data Transparency Act)'임.\n법안번호는 A.6578-B/S.6955-A이고, 2026년 법률 제507장(Chapter 507)이 됐음.\n생성형 AI를 만들거나 실질적으로 고친 개발자가 학습에 쓴 데이터셋의 개괄적 요약을 웹사이트에 올려야 함.\n데이터 출처, 데이터 양, 데이터 종류, 저작권이 있거나 라이선스를 받은 자료가 들어 있는지 등이 공개 항목으로 소개됐음.\n데이터 자체를 공개하라는 것은 아님.\n2022년 1월 1일 이후 나온 모델과 서비스가 대상이고, 유료인지 무료인지는 따지지 않음.\n항공기 운항 전용 AI와, 연방기관에만 제공되는 국가안보·군사·국방용 AI는 빠짐.\n발의자 메모는 이 법이 캘리포니아 법을 거의 그대로 옮긴 것이라고 설명했다고 보도됐음.\n캘리포니아 법이란 xAI가 위헌 소송으로 다투고 있는 AB 2013으로 보임.\n\n이 법에는 위반 시 제재를 따로 정한 조항이 없다고 보도됐음.\n그렇다면 누가 어떻게 집행할지가 숙제로 남음.\n\n둘째는 '디지털 콘텐츠 출처법(Digital Content Provenance Act)'임.\n법안번호는 S.6954-B/A.6540-E이고, 의회 심의 때 이름은 'Stop Deepfakes Act'였음.\nAI 서비스 제공자가 AI로 만들었거나 실질적으로 바꾼 콘텐츠에 그 사실을 알리는 메타데이터를 넣게 하는 법임.\n메타데이터는 파일 안에 함께 저장되는 이력 정보로, 언제 무엇으로 만들었는지를 담는 꼬리표 같은 것임.\nC2PA라는 업계 연합의 '콘텐츠 자격증명' 표준이 정의의 바탕이 됐다고 의회 자료에 나옴.\n대형 온라인 플랫폼이 이 정보를 지우지 못하고 이용자에게 보여 줘야 한다는 보도도 있음.\n주지사실 발표와 보도는 주로 이미지를 예로 들었고, 심의 단계 법안은 음성·영상까지 넓게 정의했음.\n최종 법률의 정확한 범위와 위반 시 제재 금액은 확인하지 못했음.\n\n시행 시점은 보도가 엇갈림.\n학습데이터 법은 문언상 즉시 시행이고 공개 기한은 2027년 1월 1일로 소개됐음.\n그런데 한 지역 정치 매체는 주지사와 의회가 이 시점을 5개월 늦추기로 합의했다고 전했음.\n출처표시법은 서명 180일 뒤인 2027년 6월 중순에 시행된다고 보도됐음.\n\n여기서 뉴욕주 특유의 관행을 알아둘 필요가 있음.\n뉴욕 주지사는 법안에 서명하면서 다음 회기에 고칠 내용을 의회와 미리 합의해 두는 경우가 많음.\n이를 '챕터 수정(chapter amendment)'이라고 부름.\n이번에도 승인 메시지에 적용 대상 제품의 범위와 예외를 분명히 하는 수정이 언급됐다고 보도됐음.\n서명된 문언만 보고 준수 계획을 확정하면 안 된다는 뜻임.\n\n저작권 쪽에서도 의미가 있음.\n미국 AI 저작권 소송에서 권리자는 자기 저작물이 학습에 쓰였는지부터 밝혀야 하는데, 공개된 요약이 단서가 될 수 있음.\n다만 요약은 개괄적 수준이라 개별 저작물의 이용 여부까지 드러날지는 의문임.\n\n변수는 더 있음.\n연방정부는 행정명령 14365로 주 AI법을 줄이려 하고 있음.\n캘리포니아의 닮은꼴 법은 표현의 자유와 영업비밀을 이유로 소송이 걸려 있어, 뉴욕법도 비슷한 다툼을 겪을 수 있음.\n\n캘리포니아에 이어 뉴욕까지 학습데이터 공개를 요구하면서, 미국에 서비스하는 생성형 AI 사업자에게 데이터 출처 정리는 피하기 어려운 과제가 됐음.",
+  "sources": [
+    {
+      "label": "New York Governor, AI Safety: Governor Hochul Signs Legislation to Help Identify Deepfakes…",
+      "url": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency"
+    },
+    {
+      "label": "NY State Senate, Assembly Bill A6578B",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/A6578"
+    },
+    {
+      "label": "NY State Senate, Senate Bill S6954B",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S6954"
+    },
+    {
+      "label": "New York Focus, Veto Watch: A6578",
+      "url": "https://nysfocus.com/interactives/2026-veto-watch/bills/A6578/"
+    },
+    {
+      "label": "City & State New York, Here's where key legislation stands with Gov. Kathy Hochul",
+      "url": "https://www.cityandstateny.com/policy/2026/12/heres-where-key-legislation-stands-gov-kathy-hochul/417125/"
+    },
+    {
+      "label": "FingerLakes1, Hochul signs New York laws to help identify deepfakes and disclose AI training data",
+      "url": "https://www.fingerlakes1.com/2026/12/21/hochul-signs-new-york-laws-to-help-identify-deepfakes-and-disclose-ai-training-data/"
+    },
+    {
+      "label": "AI Brief, New York Requires AI Training Data Summaries and Metadata on AI Images",
+      "url": "https://dailyaibrief.com/news/new-york-hochul-signs-ai-training-data-transparency-deepfake-provenance-laws-0aJgj9xo"
+    }
+  ],
+  "updatedAt": "2026-12-21T23:42:38.000Z"
+}

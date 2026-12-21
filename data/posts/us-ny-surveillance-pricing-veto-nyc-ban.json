@@ -1,0 +1,46 @@
+{
+  "id": "us-ny-surveillance-pricing-veto-nyc-ban",
+  "region": "us",
+  "type": "입법·규제",
+  "status": "발표",
+  "date": "2026-12-19",
+  "title": "뉴욕 주지사, '감시 가격' 금지법(One Fair Price Act) 거부권 행사… 뉴욕시 금지 조례는 유지",
+  "forum": "미국 뉴욕주 · S.8623-B/A.9349-B(Veto 167), 뉴욕시 Local Law 176 of 2026",
+  "summary": "호컬 뉴욕 주지사가 2026년 12월 19일 개인정보와 알고리즘으로 사람마다 다른 가격을 매기는 '감시 가격'을 금지하는 주 법안에 거부권을 행사했다. 반면 비슷한 내용의 뉴욕시 조례는 12월 12일 법이 됐고 2027년 12월 12일 시행된다. 거부권 덕분에 오히려 시 조례가 살아남은 구도다.",
+  "body": "뉴욕주의 '감시 가격' 금지법이 주지사 책상에서 멈췄음.\n캐시 호컬 주지사가 2026년 12월 19일 One Fair Price Act에 거부권을 행사했음.\n법안번호는 S.8623-B/A.9349-B이고, 거부권 번호는 167번으로 보도됐음.\n거부 메시지 전문은 직접 읽지 못했고, 보도에 인용된 부분을 기준으로 정리했음.\n\n감시 가격(surveillance pricing)은 개인정보와 알고리즘을 써서 같은 상품을 사람마다 다른 값에 파는 것을 말함.\n검색 기록이나 위치, 구매 이력으로 '이 사람은 비싸도 살 것'이라고 추정해 값을 올리는 식임.\n수요에 따라 모두에게 같은 값이 오르내리는 변동 가격과는 다름.\n\n법안은 이런 가격 책정과 이를 위한 개인정보 수집·공유를 금지하려 했음.\n첫 위반은 최대 5,000달러, 이후 위반은 건당 최대 2만 달러의 민사 제재금이 예정돼 있었음.\n집행은 주 법무장관이 맡는 구조였음.\n상원은 39대 21, 하원은 100대 42로 통과시켰다고 집계됐음.\n\n주지사는 법안이 너무 나갔다고 봤음.\n투명성 대신 금지를 택했다는 취지임.\n소비자를 착취적 관행에서 보호해야 하지만, 정직한 사업자가 소비자에게 실제 할인을 주는 것까지 막아서는 안 된다고 했음.\n기업 단체들도 개인정보를 쓰는 할인까지 막힌다고 반대해 왔음.\n\n거부 전에 수정 협상이 있었음.\n주지사 측은 금지를 상품에만 적용하고 차량 호출 같은 서비스는 빼자고 제안했다고 보도됐음.\n할인 목적의 이용도 허용하자는 내용이었음.\n발의자들과 법무장관이 받아들이지 않아 협상은 깨졌음.\n소비자단체는 주지사가 대기업에 굴복했다고 비판했고, 워싱턴포스트 사설은 거부권이 옳다고 평가했음.\n\n그런데 뉴욕시에는 별도의 금지 조례가 있음.\n2026년 제176호 지방법(Local Law 176, 의안번호 Int. 891-A)이 12월 12일 법이 됐고, 2027년 12월 12일 시행됨.\n개인정보를 쓰는 알고리즘으로 고객마다 다른 가격을 매기는 것을 금지함.\n위반하면 거래 한 건마다 최대 1,000달러의 민사 제재금이 붙음.\n집행은 시 소비자·노동자보호국(DCWP)이 맡고, 소비자가 직접 소송을 낼 권리는 따로 주지 않는다고 로펌들은 설명함.\n개인정보를 쓰지 않는 일반 할인은 막지 않고, 멤버십이나 구매 이력 등급 할인도 고지 등 요건을 갖추면 허용됨.\n\n재미있는 것은 두 규범의 관계임.\n주 법안이 통과됐으면 시 조례는 선점(preemption)으로 밀려났을 것이라는 분석이 나옴.\n선점은 상위 정부의 법이 같은 영역의 하위 규범을 배제하는 미국 법리임.\n결국 거부권이 뉴욕시 조례를 살려 준 셈임.\n\n이 흐름은 소송과도 이어짐.\n이 사이트가 다룬 델타항공 AI 개인화 운임 집단소송도 고객 데이터로 가격을 정했다는 의혹을 다투고 있음.\n\n남은 문제도 있음.\n주의회가 재의결로 거부권을 뒤집을지, 다음 회기에 수정안이 나올지는 확인하지 못했음.\n시 조례가 2027년 시행 전에 소송으로 다투어질 수도 있음.\n\n뉴욕주 전체 금지는 무산됐지만, 뉴욕시에서 개인별 가격을 매기는 사업자는 2027년 12월까지 가격 알고리즘을 점검해야 함.",
+  "sources": [
+    {
+      "label": "PPC Land, Hochul kills New York's surveillance pricing ban, leaving NYC's in place",
+      "url": "https://ppc.land/hochul-kills-new-yorks-surveillance-pricing-ban-leaving-nycs-in-place/"
+    },
+    {
+      "label": "Gothamist, NY Gov. Hochul vetoes balcony solar and surveillance pricing bills",
+      "url": "https://gothamist.com/news/ny-gov-hochul-vetoes-balcony-solar-and-surveillance-pricing-bills"
+    },
+    {
+      "label": "Times Union, Hochul blocks New York ban on surveillance pricing",
+      "url": "https://www.timesunion.com/capitol/article/hochul-blocks-new-york-ban-surveillance-pricing-22589762.php"
+    },
+    {
+      "label": "TechCrunch, Kathy Hochul's veto looks like good news for NYC surveillance pricing ban",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
+    },
+    {
+      "label": "New York Focus, Hochul's Decisions on New York Bills, December 19, 2026",
+      "url": "https://nysfocus.com/interactives/2026-veto-watch/days/2026-12-19/"
+    },
+    {
+      "label": "Crowell & Moring, New York City Bans Surveillance Pricing",
+      "url": "https://www.crowell.com/en/insights/client-alerts/new-york-city-bans-surveillance-pricing-what-businesses-need-to-know"
+    },
+    {
+      "label": "NYC DCWP, Mayor Mamdani Celebrates Landmark Law Banning Surveillance Pricing",
+      "url": "https://www.nyc.gov/site/dca/news/083-26/mayor-mamdani-celebrates-landmark-law-banning-surveillance-pricing"
+    },
+    {
+      "label": "Washington Post 사설",
+      "url": "https://www.washingtonpost.com/opinions/2026/12/21/kathy-hochul-rightly-vetoes-new-yorks-surveillance-pricing-ban/"
+    }
+  ],
+  "updatedAt": "2026-12-21T23:42:38.000Z"
+}

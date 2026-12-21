@@ -1,0 +1,30 @@
+{
+  "id": "us-mendones-cushman-deepfake-evidence-appeal",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "결정·판결",
+  "date": "2026-11-23",
+  "title": "Mendones v. Cushman & Wakefield (AI 딥페이크 증거 제출로 소송 종결, 캘리포니아 항소법원도 유지)",
+  "forum": "미국 캘리포니아주 제1항소구 항소법원 · No. A175443",
+  "summary": "캘리포니아 항소법원이 AI로 만든 가짜 영상 등을 증거로 낸 원고의 소송을 끝내 버린 1심 결과를 유지했다. 원고는 가족의 응급 상황으로 심문에 나가지 못했다며 구제를 요청했지만 받아들여지지 않았다. 2026년 12월 9일에는 재심리 신청도 기각됐다.",
+  "body": "딥페이크를 증거로 냈다가 소송 자체를 잃은 사건이 항소심에서도 그대로 유지됐음.\n캘리포니아주 제1항소구 항소법원이 판단했고, 사건번호는 A175443임.\n판례 데이터베이스에 따르면 판결은 2026년 11월 23일에 나왔음.\n12월 9일에는 판결문 일부를 고치면서 재심리(rehearing) 신청을 기각했고, 결론은 바뀌지 않았음.\n판결문 전문은 읽지 못했고, 데이터베이스에 나온 발췌와 보도로 정리했음.\n\n원고는 Ariel Mendones와 Maridol Mendones이고 변호사 없이 소송했음.\n피고 Cushman & Wakefield는 세계적인 상업용 부동산 서비스 회사임.\n1심은 캘리포니아주 앨러미다 카운티 상급법원이었음.\n\n문제는 원고가 낸 증인 영상 등이었음.\n1심 판사는 영상 속 인물에 표정이 거의 없고 같은 화면이 반복되는 점 등을 들어 AI 생성물이라고 봤음.\n이미지 형태의 증거 두 건도 생성형 AI의 산물이거나 적어도 실질적으로 변조됐다고 판단했음.\n원고가 허위 증거를 알면서 냈다는 결론이었음.\n\n그래서 2025년 9월 9일 '종결 제재(terminating sanctions)'를 내렸음.\n종결 제재는 소송 방해나 증거 조작이 심할 때 본안을 따지지 않고 소송을 끝내는 가장 무거운 제재임.\n근거는 캘리포니아 민사소송법 제128.7조였음.\n이 조항은 법원에 내는 서면에 사실상·법률상 근거가 있다는 점을 서명자가 보증하게 하고, 어기면 제재하는 규정임.\n소는 다시 제기할 수 없는 조건(with prejudice)으로 각하됐음.\n\n항소심의 쟁점은 딥페이크 여부 자체가 아니었음.\n법원이 제대로 된 주장으로 본 것은 제473조(b)에 따른 구제 신청뿐이었음.\n이 조항은 당사자의 실수나 부득이한 사정, 이른바 '변명 가능한 과실(excusable neglect)'이 있으면 판결을 풀어 주는 제도임.\nAriel Mendones는 아내를 응급실에 데려가느라 9월 9일 심문에 나가지 못했다고 주장했음.\n항소법원은 여러 이유를 들어 받아들이지 않았음.\n구체적인 이유는 확인하지 못했음.\n원고들이 심문 전날 실질적인 내용의 서면을 이미 냈다는 사정은 판결문에 언급돼 있음.\n\nMaridol Mendones의 항소는 그 전에 따로 끝났음.\n이 원고는 '남소자(vexatious litigant)'로 지정돼 있어 새 소송이나 항소를 하려면 법원 허가를 받아야 했음.\n2026년 2월 20일 항소법원장이 허가를 거부하고 항소를 각하했음.\n\n의미는 이러함.\nAI 허위 판례 인용은 제재금으로 끝나는 경우가 많음.\n증거 자체를 AI로 꾸민 경우에는 소송을 통째로 잃을 수 있다는 결과가 상급심에서도 흔들리지 않은 것임.\n\n한계도 있음.\n항소심은 딥페이크 판별 기준을 새로 세운 것으로 보이지 않음.\n이 판결이 선례로 공식 간행되는지도 확인하지 못했음.\n캘리포니아에서는 간행되지 않은 판결을 원칙적으로 선례로 인용할 수 없음.\n\nAI로 만든 증거는 불리하게 평가되는 데 그치지 않고 소송 자체를 끝낼 수 있음.",
+  "sources": [
+    {
+      "label": "Midpage, Mendones v. Cushman and Wakefield, Inc., A175443",
+      "url": "https://app.midpage.ai/document/mendones-et-al-v-cushman--96214a4f-4202-4f08-8d7b-768bc09ded8e"
+    },
+    {
+      "label": "Midpage, Mendones v. Cushman & Wakefield, Inc., A175443 (다른 결정문)",
+      "url": "https://app.midpage.ai/document/mendones-v-cushman-and-wakefield--24d6523a-c54d-4498-8432-8748722ff967"
+    },
+    {
+      "label": "1심 종결 제재 명령(DocumentCloud)",
+      "url": "https://s3.documentcloud.org/documents/26157672/mendones-v-cushman-wakefield.pdf"
+    },
+    {
+      "label": "Laws.com, California Court Upholds Dismissal Over AI Deepfake Evidence",
+      "url": "https://laws.com/news/business/california-court-upholds-dismissal-over-ai-deepfake-evidence-11425821"
+    }
+  ],
+  "updatedAt": "2026-12-21T23:42:38.000Z"
+}
