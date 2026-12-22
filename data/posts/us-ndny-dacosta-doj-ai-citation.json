@@ -1,0 +1,38 @@
+{
+ "id": "us-ndny-dacosta-doj-ai-citation",
+ "region": "us",
+ "type": "소송·판결",
+ "status": "결정·판결",
+ "date": "2026-12-17",
+ "title": "da Costa 인신보호 사건 (뉴욕북부 연방판사, 정부 측 서면의 'AI 의심' 허위 판례 설명 경고·석방 명령)",
+ "forum": "미국 뉴욕북부연방지방법원 · No. 9:26-cv-02546 (Mae A. D’Agostino 판사)",
+ "summary": "뉴욕북부연방지방법원 D’Agostino 판사가 2026년 12월 17일 이민 구금 중이던 브라질 국적자의 석방을 명하면서, 정부 측 서면이 판례 취지를 거꾸로 설명했다고 지적했음. 판사는 AI 사용 때문일 수 있다는 우려를 밝히고 Rule 11 제재 가능성을 경고했으나 이번에는 제재하지 않았음.",
+ "body": "미국 연방판사가 정부 측 변호사들에게 AI 허위 인용을 경고했음.\n뉴욕북부연방지방법원의 Mae A. D’Agostino 판사가 2026년 12월 17일 서명한 결정임.\n결정문 원문은 직접 읽지 못했고 보도를 검색으로 확인한 내용임.\n\n사건은 이민 구금에 관한 것임.\n브라질 국적의 Alessandro Negrini da Costa가 이민세관단속국(ICE) 구금이 위법하다며 인신보호(habeas corpus)를 청구했음.\n인신보호는 법원이 구금의 적법성을 심사해 풀어줄지 정하는 절차임.\n미국에 23년 살았다고 보도됐음.\n\n법원은 청구를 받아들였음.\n12월 18일 오후 5시까지 석방하고 다음 날까지 이행을 확인하라고 명했다고 보도됐음.\n다시 구금하려면 사전 통지와 심리가 필요하다고 함.\n그 심리에서 정부는 도주 우려나 위험성을 '명백하고 설득력 있는 증거'로 입증해야 한다고 함.\n\n문제는 정부 서면의 판례 인용이었음.\n정부는 Raspoutny v. Decker라는 2023년 결정을 들었음.\n구금된 사람은 행정 불복을 먼저 거쳐야 한다는 취지로 소개했음.\n그런데 정부가 적은 번호로 Westlaw를 찾으니 문서가 나오지 않았다고 함.\n정부가 적은 날짜에도 그런 결정은 없었다고 함.\n\nRaspoutny 사건 자체는 실제로 있음.\n다만 내용이 반대였음.\n그 사건 판사는 행정 불복을 요구하는 것이 무의미하다고 봤음.\nD’Agostino 판사는 정부의 설명이 '거짓(false)'이라고 했다고 보도됐음.\n한 매체는 다른 판례가 문제였다고 전해 세부 내용이 엇갈림.\n\n판사는 이 잘못이 AI 사용의 결과일 수 있다는 우려를 밝혔음.\nAI를 썼다고 인정한 것은 아님.\n앞으로 부정확한 인용이나 AI가 지어낸 내용을 내면 연방민사소송규칙 제11조(Rule 11)에 따라 제재할 수 있다고 경고했음.\nRule 11은 서면에 서명한 변호사가 사실과 법리를 합리적으로 확인했음을 보증하게 하는 규정임.\n이번에는 제재하지 않았음.\n\n법무부의 공개 답변은 보도 시점까지 없었다고 함.\n실제로 AI가 쓰였는지, 누가 서면을 썼는지는 확인되지 않았음.\n\n존재하지 않는 판례만 문제가 되는 것이 아니라는 점이 중요함.\n진짜 판례의 취지를 뒤집어 적는 것도 같은 위험임.\n사건명이 검색된다고 안심할 수 없고 본문까지 읽어야 걸러짐.\n\n한 줄 정리: AI 인용 검증 의무에서는 정부 측 변호사도 예외가 아님.",
+ "sources": [
+  {
+   "label": "Times Union",
+   "url": "https://www.timesunion.com/news/article/ai-immigration-case-false-citation-ruling-22591963.php"
+  },
+  {
+   "label": "WAMC (2026-12-22)",
+   "url": "https://www.wamc.org/news/2026-12-22/federal-judge-warns-against-ai-errors-in-immigration-case"
+  },
+  {
+   "label": "IBTimes UK",
+   "url": "https://www.ibtimes.co.uk/us-judge-releases-brazilian-man-false-citation-1840293"
+  },
+  {
+   "label": "Immigration Analytics (2026-12-21)",
+   "url": "https://immigration-analytics.com/2026/12/21/ai-citation-error-doj-albany-ice-case/"
+  },
+  {
+   "label": "GSM Global News",
+   "url": "https://gsmglobalnews.com/article/d20261217-dacosta1.html"
+  },
+  {
+   "label": "CourtListener, Raspoutny v. Decker",
+   "url": "https://www.courtlistener.com/opinion/9890235/raspoutny-v-decker/"
+  }
+ ],
+ "updatedAt": "2026-12-22T23:41:48Z"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "eu-meta-dsa-scam-ads-ai-impersonation",
+ "region": "eu",
+ "type": "집행·조사",
+ "status": "진행 중",
+ "date": "2026-12-03",
+ "title": "EU 집행위원회, Meta의 사기 광고 대응이 DSA 위반이라는 예비 판단 (AI로 유명인 사칭한 투자 광고 포함)",
+ "forum": "EU 집행위원회 · 디지털서비스법(DSA) 제34조·제35조",
+ "summary": "EU 집행위원회가 2026년 12월 3일 Meta가 Facebook·Instagram의 사기 광고 위험을 제대로 평가하고 줄이지 못해 DSA를 위반했다고 예비 판단했음. AI로 만들거나 조작한 콘텐츠로 유명인을 사칭한 투자 광고가 문제된 수법에 포함됐음. 최종 결정이 아니며 과징금도 아직 없고, Meta는 반박하고 있음.",
+ "body": "EU가 AI 사칭 광고를 방치한 책임을 플랫폼에 묻기 시작했음.\nEU 집행위원회가 2026년 12월 3일 Meta에 대한 예비 판단(preliminary findings)을 발표했음.\nFacebook과 Instagram의 사기 광고 대응이 디지털서비스법(DSA)에 어긋난다는 내용임.\n집행위 보도자료 원문은 직접 열지 못했고 전문 매체 보도를 검색으로 확인했음.\n\nDSA는 온라인 플랫폼의 의무를 정한 EU 규정임.\n이용자가 많은 초대형 플랫폼에는 더 무거운 의무가 붙음.\n제34조는 서비스가 낳는 구조적 위험을 스스로 평가하게 함.\n제35조는 그 위험을 줄일 합리적이고 효과적인 조치를 하게 함.\n이번 예비 판단은 이 두 조항에 관한 것임.\n\n집행위가 본 문제는 이럼.\n첫째는 위험평가임.\n사기 광고가 어떻게 퍼지는지, 피해가 얼마나 크고 잦은지를 제대로 따지지 않았다는 것임.\n둘째는 완화 조치임.\n사기 광고를 대량으로 올리는 가짜 계정을 찾아낼 조치가 부족했다고 봤음.\n이용자 신고 수단도 충분하지 않다고 봤음.\n\nAI는 수법 부분에서 등장함.\nAI로 만들거나 조작한 콘텐츠로 유명인을 사칭하는 광고가 지적됐음.\n그 유명인이 투자로 돈을 벌었다고 속이는 방식임.\n일부 광고는 이용자를 가짜 사이트나 WhatsApp 투자방으로 보냈다고 함.\n\nMeta는 받아들이지 않고 있음.\n사기 광고 1억 5,900만 건을 지웠고 그중 92%는 신고 전에 처리했다고 설명했다고 보도됐음.\n집행위가 이 수치를 검증한 것은 아니라고 함.\n\n예비 판단은 최종 결정이 아님.\n한국 공정위 절차의 심사보고서와 비슷한 단계로 보면 이해하기 쉬움.\nMeta는 조사기록을 열람하고 서면으로 반박할 수 있음.\n위반이 확정되면 전 세계 연 매출의 6%까지 과징금이 나올 수 있음.\n최종 결정의 기한은 정해져 있지 않음.\n이번 절차는 2024년 4월에 열린 정식 조사의 일부라고 보도됐음.\n\n의미는 규율의 방향에 있음.\nAI 딥페이크 규제는 보통 만든 사람이나 AI 개발사를 겨냥함.\n이번 건은 그 결과물을 광고로 유통한 플랫폼의 위험관리 의무를 문제 삼았음.\n개별 광고 하나의 위법성이 아니라 시스템이 충분했는지를 보는 접근임.\n\n한 줄 정리: EU에서는 AI 사칭 광고가 플랫폼의 위험평가 부실 문제로도 다뤄짐.",
+ "sources": [
+  {
+   "label": "Agence Europe",
+   "url": "https://agenceurope.eu/en/bulletin/article/13996/6/european-commission-accuses-meta-of-breaching-dsa-by-failing-to-protect-users-sufficiently-from-fraudulent-advertisements"
+  },
+  {
+   "label": "Society for Computers & Law",
+   "url": "https://www.scl.org/european-commission-preliminarily-finds-meta-in-breach-of-dsa-regarding-scam-advertisements/"
+  },
+  {
+   "label": "Unite.AI",
+   "url": "https://www.unite.ai/metas-scam-ad-safeguards-fall-short-in-preliminary-eu-dsa-findings/"
+  },
+  {
+   "label": "CEA Digital Law",
+   "url": "https://ceadigilaw.org/en/blog/commission-questions-meta-over-scam-ads-under-the-dsa/"
+  },
+  {
+   "label": "Captain Compliance",
+   "url": "https://captaincompliance.com/news/commission-dsa-preliminary-findings-meta-scam-ads/"
+  },
+  {
+   "label": "TechTimes (2026-12-04)",
+   "url": "https://www.techtimes.com/articles/332248/20261204/eu-says-meta-scam-ads-drew-billions-impressions-while-risk-stayed-flat-across-four-annual-reports.htm"
+  }
+ ],
+ "updatedAt": "2026-12-22T23:41:48Z"
+}

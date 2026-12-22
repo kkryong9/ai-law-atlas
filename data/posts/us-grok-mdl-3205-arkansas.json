@@ -1,0 +1,34 @@
+{
+ "id": "us-grok-mdl-3205-arkansas",
+ "region": "us",
+ "type": "소송·판결",
+ "status": "진행 중",
+ "date": "2026-12-14",
+ "title": "In re: Grok Artificial Intelligence Sexual Exploitation Litigation (Grok 성적 이미지 소송, 아칸소서부 연방지방법원으로 병합)",
+ "forum": "미국 다지구소송사법패널(JPML) · MDL No. 3205 → 아칸소서부연방지방법원 (Timothy L. Brooks 수석판사)",
+ "summary": "Grok이 만든 성적 이미지 피해를 주장하는 연방 소송들이 2026년 12월 14일 다지구소송(MDL)으로 묶였음. 담당은 아칸소서부연방지방법원의 Timothy L. Brooks 수석판사임. 패널은 미성년자뿐 아니라 성인 피해자 사건까지 포함하도록 범위를 넓혔다고 보도됐음.",
+ "body": "Grok 성적 이미지 소송이 한 판사 앞으로 모였음.\n미국 다지구소송사법패널(JPML)이 2026년 12월 14일 명령으로 MDL No. 3205를 만들었음.\n담당은 아칸소서부연방지방법원의 Timothy L. Brooks 수석판사임.\n패널 명령 원문은 직접 읽지 못했고, 소송기록 사이트와 보도를 검색으로 확인한 내용임.\n\nGrok은 xAI가 만든 생성형 AI 챗봇임.\nxAI는 2026년 2월 SpaceX에 인수됐고, AI 부문은 10월에 'SpaceX Super Intelligence'로 이름이 바뀌었다고 보도됐음.\n원고들은 Grok이 동의 없는 성적 이미지와 아동 성착취물을 만들어 냈다고 주장함.\nSpaceX 쪽은 주장을 다투고 있다고 함.\n\nMDL은 여러 연방지방법원에 흩어진 비슷한 사건을 한 판사에게 모으는 절차임.\n증거개시와 공통 쟁점에 대한 신청을 한 번에 처리하려는 것임.\n집단소송과는 다름.\n집단소송은 대표 원고가 전체를 대신하지만, MDL은 각 사건이 독립된 소송으로 남음.\n합의나 재판 전 절차가 끝나지 않은 사건은 원칙적으로 원래 법원으로 돌아감.\n\n출발점은 10월 2일자 병합 신청이었음.\n미성년 원고 쪽이 Brooks 판사 앞으로 사건을 모아 달라고 냈음.\n패널은 신청보다 범위를 넓혔다고 보도됐음.\n성인 피해자의 청구도 함께 다루게 하면서 사건명에서 미성년자를 가리키는 표현을 뺐다고 함.\n\n사건 수는 자료마다 다름.\n패널 앞의 사건이 13건이고 아칸소서부에 8건, 캘리포니아북부에 5건이 있었다는 보도가 있음.\n12건이라는 보도도 있음.\n소송기록 사이트에는 4건을 이송하는 명령으로 나옴.\n정확한 숫자는 확인하지 못했음.\n\n병합은 본안 판단이 아님.\nGrok의 책임이 인정됐다는 뜻이 전혀 아님.\n앞으로는 AI 회사가 이용자의 입력으로 나온 이미지에 제조물책임을 지는지, 플랫폼 면책 조항인 통신품위법 제230조를 원용할 수 있는지가 다뤄질 가능성이 큼.\n이 부분은 일반적인 전망이고 패널이 판단한 내용은 아님.\n향후 심리 일정은 확인하지 못했음.\n\n주 정부가 낸 소송은 별개로 봐야 함.\n뉴멕시코, 오리건, 버지니아의 Grok 소송이 이 MDL에 포함됐다는 내용은 확인하지 못했음.\n\n한 줄 정리: Grok 성적 이미지 피해자들의 연방 소송은 이제 아칸소의 한 판사가 재판 전 절차를 이끌게 됐음.",
+ "sources": [
+  {
+   "label": "CourtListener, MDL No. 3205",
+   "url": "https://www.courtlistener.com/docket/74927317/in-re-xaigrok-artificial-intelligence-minor-sexual-exploitation/"
+  },
+  {
+   "label": "KATV",
+   "url": "https://katv.com/news/local/grok-ai-sexual-exploitation-lawsuits-consolidated-in-western-district-of-arkansas-elon-musk-artificial-intelligence-law-firms-child-sexual-assault-material-monetary-damages-reforms"
+  },
+  {
+   "label": "AboutLawsuits",
+   "url": "https://www.aboutlawsuits.com/grok-ai-sexual-exploitation-lawsuits-consolidated-western-district-of-arkansas"
+  },
+  {
+   "label": "Law Commentary",
+   "url": "https://www.lawcommentary.com/articles/elon-musk-spacex-grok-ai-child-sexual-abuse-litigation"
+  },
+  {
+   "label": "AI.info",
+   "url": "https://ai.info/news/grok-sexual-image-lawsuits-centralized-arkansas"
+  }
+ ],
+ "updatedAt": "2026-12-22T23:41:48Z"
+}

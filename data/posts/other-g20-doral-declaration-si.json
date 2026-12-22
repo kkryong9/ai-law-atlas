@@ -1,0 +1,38 @@
+{
+ "id": "other-g20-doral-declaration-si",
+ "region": "other",
+ "type": "정책·지침",
+ "status": "발표",
+ "date": "2026-12-15",
+ "title": "G20 정상 '도럴 선언(Doral Declaration)' 발표: AI를 'Super Intelligence'로 표기, 규율은 각국 주권에",
+ "forum": "G20 마이애미 정상회의 (2026년 12월 14~15일, 미국 의장국)",
+ "summary": "G20 마이애미 정상회의가 2026년 12월 15일 도럴 선언을 냈음. 선언은 AI를 'Super Intelligence(SI)'로 부르고, 각국이 주권에 따라 자기 정책을 만들며 새 규제는 기존 제도로 다루지 못하는 문제에 집중하도록 권장했음. 구속력 있는 안전장치나 감독기구는 없음.",
+ "body": "G20 정상들이 AI에 관한 공동 입장을 냈음.\n2026년 12월 14~15일 미국 플로리다 도럴에서 열린 정상회의의 결과 문서임.\n이름은 '도럴 선언(Doral Declaration)'이고 백악관이 12월 15일자로 게시했음.\n전문은 직접 읽지 못했고, 백악관 게시본의 발췌와 보도를 검색으로 확인한 내용임.\n\n먼저 용어가 특이함.\n선언은 AI를 'Super Intelligence(SI)'라고 부름.\n각주에는 의장국을 존중하는 뜻에서 이 표현을 쓰고, 일부 국가는 이를 AI라고 부른다고 적혀 있음.\n학술적 의미의 초지능이 나왔다는 뜻이 아니라 지금의 AI를 가리키는 이름표라고 해설됨.\n계약서나 의견서에서 인용할 때 혼동하지 않도록 주의가 필요함.\n\n내용의 핵심은 각국 주권임.\n회원국은 신흥기술에 관한 정책을 각자 만들고 국가 주권을 지킨다고 했음.\n새 규제는 기존 제도로 다룰 수 없는 문제에 집중하도록 권장했음.\n국제 협력은 자발적인 것으로 표현됐다고 보도됐음.\n\n위험으로는 사이버보안이 언급됐음.\n선언이 이름을 붙여 든 위험은 사이버보안뿐이라는 분석이 있음.\n이전 G20 문서에 있던 인간의 감독, 개인정보 보호, 책임성 같은 항목이 빠졌다는 분석도 있음.\n감독기구나 이행 기한도 없다고 함.\n\n참여국을 두고는 보도가 엇갈림.\n발췌된 서두의 명단에는 한국, 일본, 중국, EU, 영국 등이 있음.\n브라질은 명단에 없고, 남아프리카공화국은 회의에서 배제됐다고 보도됐음.\n21개 회원 중 19개가 지지했다는 보도가 이와 맞음.\n모든 회원국이 지지했다고 쓴 매체도 있음.\n\n영국이 추진하는 'Manchester Compact'는 이번에 채택되지 않았음.\n영국은 2027년 의장국으로서 이를 협상하겠다는 계획임.\n버넘 총리의 구상은 인간의 통제와 독립적 위험평가를 앞세워 도럴 선언과 결이 다름.\n\n정상 선언은 조약이 아님.\n위반해도 법적 책임이 생기지 않고, 국내 규제를 바꿀 의무도 없음.\n한국 AI기본법이나 EU AI Act의 효력에는 영향이 없음.\n다만 각국이 규제 완화를 주장하거나 통상 협상에서 상대국 AI 규제를 문제 삼을 때 근거로 끌어 쓸 여지는 있음.\n\n한 줄 정리: G20은 AI 규율을 공통 규칙이 아니라 각국의 몫으로 남겼음.",
+ "sources": [
+  {
+   "label": "The White House, Doral Declaration",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+  },
+  {
+   "label": "PPC Land",
+   "url": "https://ppc.land/g20-calls-ai-super-intelligence-out-of-respect-for-the-us-presidency/"
+  },
+  {
+   "label": "Atlantic Council",
+   "url": "https://www.atlanticcouncil.org/dispatches/the-g20-lives-to-fight-another-day/"
+  },
+  {
+   "label": "WION",
+   "url": "https://www.wionews.com/world/g20-doral-declaration-silent-on-ai-regulation-ukraine-russia-iran-war-climate-change-diluted-on-energy-trade-and-tariffs-1797408871802"
+  },
+  {
+   "label": "AI Tools Police (이전 문서와 비교)",
+   "url": "https://aitoolspolice.com/analysis/g20-doral-declaration-super-intelligence/"
+  },
+  {
+   "label": "Wikipedia, 2026 G20 Miami summit",
+   "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit"
+  }
+ ],
+ "updatedAt": "2026-12-22T23:41:48Z"
+}
