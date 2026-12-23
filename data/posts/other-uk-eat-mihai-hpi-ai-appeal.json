@@ -1,0 +1,30 @@
+{
+ "id": "other-uk-eat-mihai-hpi-ai-appeal",
+ "region": "other",
+ "type": "소송·판결",
+ "status": "결정·판결",
+ "date": "2026-12-21",
+ "title": "Mihai v HPI UK Holding Ltd (영국 고용항소심판소, '항소를 AI에 외주 줄 수 없다')",
+ "forum": "영국 고용항소심판소(EAT) · [2026] EAT 204",
+ "summary": "영국 고용항소심판소가 2026년 12월 21일 변호사 없이 항소한 전직 호텔 포터의 신청을 받아들이지 않았다. AI를 쓰는 것 자체는 잘못이 아니지만 항소를 AI에 맡겨 버릴 수는 없고, 결과물의 책임은 전부 당사자에게 있다고 했다.",
+ "body": "영국 고용항소심판소가 AI로 항소하는 나홀로 당사자에게 선을 그었음.\n2026년 12월 21일 나온 Mihai v HPI UK Holding Ltd 판결임.\n인용번호는 [2026] EAT 204임.\n담당은 심판소 부소장인 제임스 테일러(James Tayler) 판사임.\n판결 원문은 열지 못했고, 법률매체 보도의 발췌를 기준으로 정리했음.\n\n고용항소심판소(EAT)는 해고·차별 같은 노동 사건의 2심을 맡는 곳임.\n1심 고용심판소의 사실인정을 다시 하지 않고 법률 문제만 봄.\n그래서 항소하려면 '다툴 만한 법률상 잘못'을 짚어야 함.\n\n신청인 Mihai는 HPI UK Holding이 운영하는 호텔의 전직 포터임.\n변호사 없이 직접 항소했음.\n서면 심사 단계에서 항소 이유가 없다는 의견을 받자 구두 심리를 신청했음.\nEAT 규칙 3(10)에 따른 절차로, 서면으로 걸러진 항소를 판사 앞에서 한 번 더 설명할 기회를 주는 제도임.\n\n심리에서 신청인은 누가 봐도 AI가 쓴 문서를 읽었다고 보도됐음.\n판사는 이를 점점 흔해지는 일의 한 예라고 했음.\n그런 낭독은 실질적 도움이 되지 않았다는 취지로 평가했음.\n결론은 다툴 만한 항소 이유가 하나도 없다는 것임.\n\nAI 사용을 금지한 판결은 아님.\n판사는 AI가 변호사 없는 사람이 법률상 잘못을 찾고 표현하는 데 도움이 될 수 있다고 인정했음.\n항소 이유를 쓰는 데 AI를 쓰는 것도 잘못이 아니라고 했음.\n다만 당사자는 \"항소를 AI에 외주 줄 수 없다\"고 했음.\n실무지침을 직접 읽고, 실제로 다툴 만한 법률 문제만 골라 내야 한다는 것임.\nAI가 만든 내용의 책임도 전부 낸 사람에게 있다고 했음.\n\n판결에는 12월 14일 나온 나홀로 소송 당사자용 AI 지침이 첨부됐다고 보도됐음.\n지침이 나온 지 일주일 만에 심판소가 판결에서 끌어다 쓴 셈임.\n\n같은 심판소는 앞서 Hancox v Sutherland 사건에서도 챗GPT로 만든 300쪽짜리 서면을 비판했음.\n그 사건이 분량의 문제였다면, 이번 사건은 이해하지 못한 글을 읽는 문제였음.\n\n한계도 있음.\n이번 판결은 항소 이유가 없다는 판단이 중심이고, AI 사용에 별도 제재를 했다는 보도는 찾지 못했음.\n신청인이 다시 불복했는지도 확인하지 못했음.\n\nAI가 써 준 항소장이라도 법정에서 설명해야 하는 사람은 본인임.",
+ "sources": [
+  {
+   "label": "GOV.UK: Mr D Mihai v HPI UK Holding Ltd [2026] EAT 204",
+   "url": "https://www.gov.uk/employment-appeal-tribunal-decisions/mr-d-mihai-v-hpi-uk-holding-ltd-2026-eat-204"
+  },
+  {
+   "label": "Solicitors Journal: appeals cannot be outsourced to AI, EAT warns",
+   "url": "https://www.solicitorsjournal.com/sjarticle/mihai-v-hpi-appeals-cannot-be-outsourced-to-ai-eat-warns"
+  },
+  {
+   "label": "Solicitor News: EAT warns against outsourcing legal appeals to AI",
+   "url": "https://solicitornews.co.uk/eat-warns-against-outsourcing-legal-appeals-to-ai/"
+  },
+  {
+   "label": "Legal Futures: Judge issues AI warning to LiPs after 300-page skeleton",
+   "url": "https://www.legalfutures.co.uk/latest-news/judge-issues-ai-warning-to-lips-after-300-page-skeleton"
+  }
+ ],
+ "updatedAt": "2026-12-23T23:42:40+00:00"
+}

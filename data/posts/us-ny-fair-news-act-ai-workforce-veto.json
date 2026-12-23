@@ -1,0 +1,34 @@
+{
+ "id": "us-ny-fair-news-act-ai-workforce-veto",
+ "region": "us",
+ "type": "입법·규제",
+ "status": "발표",
+ "date": "2026-12-19",
+ "title": "뉴욕 주지사, 뉴스룸 AI 규제법(FAIR News Act)·기업 AI 고용영향 보고법에 거부권 행사",
+ "forum": "미국 뉴욕주 · S.8451-B/A.8962-B, A.9581-B/S.8706-B",
+ "summary": "호컬 뉴욕 주지사가 2026년 12월 19일 언론사의 생성형 AI 사용을 규제하는 FAIR News Act와, 기업이 AI의 고용 영향을 매년 보고하게 하는 법안에 거부권을 행사했다. 앞의 법안은 문구가 넓고 정의가 불분명하다는 점, 뒤의 법안은 수만 개 기업의 부담이 이유로 보도됐다.",
+ "body": "뉴욕 주지사가 AI 법안 두 건을 거부했음.\n캐시 호컬 주지사가 2026년 12월 19일 처리한 것으로 보도됐음.\n하나는 뉴스룸의 AI 사용을 규제하는 FAIR News Act임.\n다른 하나는 기업이 AI의 고용 영향을 매년 보고하게 하는 법안임.\n거부 메시지 원문은 읽지 못했고, 보도와 로펌 요약을 기준으로 정리했음.\n\nFAIR News Act의 법안번호는 S.8451-B/A.8962-B임.\n2026년 6월 주의회를 통과했음.\n생성형 AI로 만든 뉴스에는 그 사실을 독자에게 밝히게 하는 법안임.\n언론사가 기자를 AI로 대체하지 못하게 하는 내용도 있었다고 보도됐음.\n위반하면 첫 번째는 1,000달러, 이후는 건당 5,000달러의 제재가 예정돼 있었다고 함.\n미국에서 언론의 AI 사용을 가장 넓게 제한하는 법안이라는 평가가 있었음.\n\n주지사는 문구가 지나치게 넓고 정의가 불분명하다고 봤음.\n실제로는 효과가 없거나 믿기 어려운 결과를 낳을 수 있다는 것임.\n언론이 필요하다고 판단하면 생성형 AI 도구를 쓸 수 있어야 한다는 취지도 밝혔다고 보도됐음.\n\n뉴욕 언론노조(NewsGuild of New York)는 반발했음.\n12월 21일 성명에서 거부권이 독자의 언론 신뢰를 해칠 것이라고 했음.\n언론사 쪽에서는 신문발행인 단체가 법안에 부정적이었다고 보도됐음.\n\n미국에서는 이런 법이 표현의 자유 문제와도 부딪힘.\n수정헌법 제1조는 정부가 언론에 특정 표시를 강제하는 것도 엄격하게 봄.\n다만 주지사가 이 점을 거부 이유로 들었는지는 확인하지 못했음.\n\n두 번째 법안의 번호는 A.9581-B/S.8706-B임.\n상장회사와 직원 50명을 넘는 사용자가 대상이었음.\nAI 도구가 인력에 어떤 영향을 줬는지 매년 3월 1일까지 주 노동부에 보고하게 했음.\n주지사는 수만 개 기업의 부담을 이유로 들었다고 로펌은 정리했음.\nAI가 노동시장에 미치는 영향을 파악하겠다는 뜻은 유지했다고 함.\n\n보고 의무가 전혀 없는 것은 아님.\n뉴욕주는 2025년 3월부터 대량해고 사전통지(WARN) 서식에서 기술혁신이나 자동화가 해고에 영향을 줬는지 묻고 있음.\n이 질문은 거부권과 무관하게 남아 있음.\n\n뉴욕은 AI 규제를 멈춘 것이 아님.\n주지사는 같은 시기 학습데이터 공개법과 AI 콘텐츠 출처표시법에는 서명했음.\n개발사와 플랫폼에는 투명성 의무를 지우고, 일반 기업과 언론에 지우는 의무는 막은 모양새임.\n\n두 법안이 수정돼 다음 회기에 다시 나올지는 확인하지 못했음.\n\n뉴욕은 AI를 만드는 쪽에는 의무를 더하고, 쓰는 쪽에는 이번에 한발 물러섰음.",
+ "sources": [
+  {
+   "label": "Thompson Coburn: Governor Hochul Vetoes AI Reporting and Ghost Jobs Bills",
+   "url": "https://www.thompsoncoburn.com/insights/governor-hochul-signs-anti-waiver-of-employment-rights-act-and-wage-payment-integrity-act-vetoes-ai-reporting-and-ghost-jobs-bills/"
+  },
+  {
+   "label": "Bloomberg Law: Hochul Vetoes NY Bill to Ban Replacing Journalists With AI Tools",
+   "url": "https://news.bloomberglaw.com/daily-labor-report/hochul-vetoes-ny-bill-to-ban-replacing-journalists-with-ai-tools"
+  },
+  {
+   "label": "Yahoo News: Hochul moves on several serious bills",
+   "url": "https://www.yahoo.com/news/politics/articles/hochul-moves-several-serious-bills-045900272.html"
+  },
+  {
+   "label": "NewsGuild of New York",
+   "url": "https://nyguild.org/"
+  },
+  {
+   "label": "뉴욕주 상원: Legislature Passes Landmark Bill to Disclose AI-Generated News",
+   "url": "https://nysenate.gov/newsroom/press-releases/2026/patricia-fahy/new-york-legislature-passes-landmark-bill-disclose-ai"
+  }
+ ],
+ "updatedAt": "2026-12-23T23:42:40+00:00"
+}

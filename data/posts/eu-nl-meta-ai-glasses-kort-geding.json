@@ -1,0 +1,30 @@
+{
+ "id": "eu-nl-meta-ai-glasses-kort-geding",
+ "region": "eu",
+ "type": "소송·판결",
+ "status": "진행 중",
+ "date": "2026-11-26",
+ "title": "Consumentenbond · Offlimits · The Firewall v. Meta (네덜란드, AI 카메라 안경 판매중지 가처분 사건)",
+ "forum": "네덜란드 암스테르담 지방법원 (kort geding) · 사건번호 미확인",
+ "summary": "네덜란드 소비자단체와 시민단체들이 메타의 AI 카메라 안경이 몰래 촬영을 가능하게 한다며 판매중지나 설계 변경을 구하는 가처분 소송을 냈다. 심리는 2026년 11월 26일 열렸고 판결은 늦어도 12월 24일 나올 예정이다. 이 글을 쓰는 시점에 결과는 확인되지 않았다.",
+ "body": "네덜란드 단체들이 메타의 AI 안경을 법정에 세웠음.\n소비자단체 Consumentenbond와 Offlimits, The Firewall임.\n암스테르담 지방법원이 2026년 11월 26일 두 사건을 함께 심리했음.\n판결은 늦어도 12월 24일 나올 예정임.\n이 글을 쓰는 시점에 결과는 찾지 못했음.\n소송 서류는 읽지 못했고, 현지 보도와 단체 발표를 기준으로 정리했음.\n\n절차 이름은 kort geding임.\n네덜란드의 신속 민사절차로, 한국의 가처분과 비슷함.\n본안 전에 빠르게 임시 판단을 내리며, 판매중지나 제품 수정을 명할 수도 있음.\n\n대상은 레이밴 메타 같은 카메라 달린 안경임.\n평범한 안경처럼 생겨서 찍히는 사람이 알아채기 어렵다는 것이 단체들의 문제의식임.\nAI 기능을 쓰면 촬영된 정보가 메타 서버로 갈 수 있다는 점도 다툼.\n\n두 사건의 요구는 조금 다름.\nOfflimits와 The Firewall은 몰래 찍을 수 있는 한 팔지 말라고 요구함.\n이미 팔린 안경도 고치라고 함.\nConsumentenbond는 안경과 기본 설정을 개인정보 보호법에 맞게 바꾸라고 요구함.\n그것이 안 될 때 판매금지를 구하는 구조임.\n이용자의 촬영 정보를 AI 학습에 쓰는 것도 멈추라고 했음.\n\n사실관계도 맞서 있음.\nConsumentenbond는 자체 기술시험에서 얼굴 정보가 메타 서버로 전송됐다고 주장함.\n기기 안에서 얼굴을 흐리게 한다는 메타 설명과 다르다는 것임.\n메타는 안경이 몰래 녹화하는 장치로 설계되거나 팔린 것이 아니라고 반박함.\n촬영 표시등을 가리면 녹화가 막히는 장치도 넣었다고 함.\n네덜란드에서 접수된 악용 신고는 몇 건에 그친다고도 주장했다고 보도됐음.\n\n한국과도 바로 이어지는 문제임.\n개인정보위는 12월 18일 스마트 글래스 안내서를 공개했음.\n한국은 안내서로 작동 표시 원칙을 제시했고, 네덜란드에서는 제품을 계속 팔 수 있는지를 법원이 묻고 있음.\n\n판결이 나와도 임시 판단이라는 한계가 있음.\n항소와 본안 소송으로 이어질 수 있음.\n법원이 단체들의 주장을 받아들일지도 아직 알 수 없음.\n\n찍히는 사람이 알 수 없는 카메라를 팔아도 되는지가 이 사건의 질문임.",
+ "sources": [
+  {
+   "label": "Consumentenbond: Meta, stop met die camerabril",
+   "url": "https://www.consumentenbond.nl/acties-claims/acties/meta-stop-met-camerabril"
+  },
+  {
+   "label": "The Firewall: Kort geding Meta-bril",
+   "url": "https://www.thefirewall.eu/artikelen/kort-geding-meta-bril"
+  },
+  {
+   "label": "AIwereld: Mag Meta zijn AI-bril blijven verkopen?",
+   "url": "https://aiwereld.nl/nieuws/mag-meta-zijn-ai-bril-blijven-verkopen-nederlandse-rechter-moet-beslissen"
+  },
+  {
+   "label": "Nieuws.nl: Meta-bril voor rechter",
+   "url": "https://nieuws.nl/economie/organisaties-eind-november-tegenover-meta-in-kort-geding-om-bril"
+  }
+ ],
+ "updatedAt": "2026-12-23T23:42:40+00:00"
+}

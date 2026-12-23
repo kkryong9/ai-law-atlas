@@ -1,0 +1,50 @@
+{
+ "id": "us-export-controls-modernization-act",
+ "region": "us",
+ "type": "입법·규제",
+ "status": "계류",
+ "date": "2026-12-21",
+ "title": "미 의회, AI 칩 수출통제법(Export Controls Modernization Act of 2026) 통과 (하원 331대 0, 트럼프는 거부권 시사)",
+ "forum": "미국 연방의회 · S. 6088",
+ "summary": "미국 하원이 2026년 12월 21일 첨단 AI 칩과 원격 접근, 반도체 장비 수출을 묶어 통제하는 S. 6088을 331대 0으로 통과시켰다. 상원은 이미 만장일치로 통과시켰다. 트럼프 대통령은 무역전쟁을 부를 수 있다며 거부권을 시사했고, 아직 법이 되지는 않았다.",
+ "body": "미국 의회가 AI 칩 수출통제를 법률로 못 박는 법안을 통과시켰음.\n하원은 2026년 12월 21일 331대 0으로 가결했음.\n상원은 그 직전 주말 회기에서 만장일치 동의(unanimous consent)로 통과시켰음.\n상원 통과일은 의회 기록상 12월 19일인데, 보도는 대체로 20일 새벽으로 적음.\n법안번호는 S. 6088이고 이름은 Export Controls Modernization Act of 2026임.\n법안과 보도 원문은 열지 못해 검색으로 확인된 발췌와 로펌·언론 요약을 기준으로 정리했음.\n\n이 법안은 따로 추진되던 여러 법안을 하나로 묶은 것임.\nAI OVERWATCH Act, Chip Security Act, MATCH Act, BLADE Act 등이 들어갔다고 소개됨.\n몇 개를 묶었는지는 자료마다 다름.\n국방수권법에 붙이려던 시도가 무산되면서 독립 법안이 됐다고 보도됐음.\n\n첫째 축은 AI 칩 자체임.\n로펌 해설에 따르면 일정한 첨단 AI 칩의 수출허가는 거부하는 쪽으로 추정됨.\n거부 추정(presumption of denial)은 신청하면 원칙적으로 불허하되, 예외를 완전히 닫지는 않는 심사 기준임.\n일부 허가 결정은 의회에 알려 심사를 받게 하는 내용도 있다고 보도됐음.\n\n둘째 축은 칩의 위치 확인임.\n첨단 칩에는 빼돌리기를 막는 '칩 보안 장치'를 갖추게 함.\n위치 확인 기능이 대표적인 예임.\n현장 점검이나 확인서 제출 같은 방법도 인정될 수 있다고 소개됐음.\n\n셋째 축은 원격 접근임.\n칩을 사지 않고 클라우드로 연산력만 빌려 쓰는 경우에도 허가를 받게 하려는 것임.\n중국, 러시아, 이란, 북한 등 우려국이 대상임.\n구체적 기준선은 상무부 산업안보국(BIS)이 정하고, 최종 규칙은 법 시행 후 60일 안에 내야 한다고 소개됐음.\nBIS가 11월에 낸 원격 접근 규칙은 행정부가 고칠 수 있는 규칙임.\n법률이 되면 대통령이 재량으로 풀기가 어려워진다는 차이가 있음.\n\n넷째 축은 반도체 제조장비임.\nMATCH Act 부분은 핵심 장비를 지정하고, 동맹국이 미국과 비슷한 통제를 하도록 요구함.\n동맹국에 주어진 시간은 150일로 보도됐음.\n네덜란드 ASML과 일본 장비업체가 직접 영향권에 있음.\n\n위반 제재도 무거워짐.\n민사 제재금 상한은 약 120만 달러 또는 거래금액의 4배로 오르고, 시효는 5년에서 10년으로 늘어난다고 정리됐음.\n\n아직 법은 아님.\n대통령은 법안을 받은 뒤 일요일을 빼고 10일 안에 서명하거나 거부할 수 있음.\n트럼프 대통령은 서명 여부를 묻자 \"두고 보자\"고 했음.\n12월 23일 보도에 따르면 월스트리트저널에 보낸 문자에서는 이 법이 \"대규모 무역전쟁, 그리고 그보다 나쁜 일\"을 부를 수 있다고 했음.\n거부되면 상·하원이 각각 3분의 2 찬성으로 다시 의결해야 법이 됨.\n표결만 보면 가능한 숫자이지만, 의원들이 이미 워싱턴을 떠나 재의결이 쉽지 않다는 관측도 있음.\n\n중국은 반발했음.\n중국 상무부는 12월 22일 미국이 강행하면 단호히 대응조치를 하겠다고 밝혔음.\n구체적 조치는 말하지 않았음.\n미중 무역휴전은 2027년 1월 10일 끝날 예정이라 협상과 맞물려 있음.\n\n한국 기업에도 남의 일이 아님.\n삼성전자와 SK하이닉스는 중국에 반도체 공장이 있음.\n우려국 밖에 본사를 둔 기업의 기존 공장은 장비 통제에서 빼는 예외가 있다고 소개됐음.\n다만 예외의 정확한 문구와 기간은 확인하지 못했음.\n두 회사 공장은 지금도 미국의 연간 허가에 의존한다고 보도됐음.\n해외에서 GPU 클라우드를 파는 기업이라면 고객의 최종 모회사가 어디인지 확인하는 의무도 살펴봐야 함.\n\n여야가 한 표의 반대도 없이 통과시킨 법안을 두고, 이제 공은 거부권을 만지작거리는 대통령에게 넘어갔음.",
+ "sources": [
+  {
+   "label": "GovInfo: S. 6088 (Enrolled Bill)",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+  },
+  {
+   "label": "Inside Global Tech (Covington): Congress Passes Tighter Chip Export Controls",
+   "url": "https://www.insideglobaltech.com/2026/12/23/congress-passes-tighter-chip-export-controls-in-final-hours-of-119th-congress/"
+  },
+  {
+   "label": "Bock Trade Law: Congress Passes the Export Controls Modernization Act of 2026",
+   "url": "https://bocktradelaw.com/insights/export-controls-modernization-act-2026/"
+  },
+  {
+   "label": "ABC News: House unanimously passes chip export control package",
+   "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+  },
+  {
+   "label": "MS NOW: Tighter AI chip export controls on China will cause trade war or worse",
+   "url": "https://www.ms.now/news/trump-ai-chip-export-law-veto"
+  },
+  {
+   "label": "Denver Gazette: Trump signals veto on chip export controls",
+   "url": "https://www.denvergazette.com/2026/12/23/trump-signals-veto-on-chip-export-controls-warns-of-trade-war/"
+  },
+  {
+   "label": "Xinhua: China vows countermeasures",
+   "url": "https://english.news.cn/20261222/3c320eae18c7490fbd6ea9cdb9fcfcb8/c.html"
+  },
+  {
+   "label": "vlsi.kr: House Passes Chip Export Controls S.6088",
+   "url": "https://www.vlsi.kr/en/house-chip-export-controls-s6088-passed-7-facts-en/"
+  },
+  {
+   "label": "ZDNet Korea: 美하원도 반도체 수출통제법 만장일치 가결",
+   "url": "https://zdnet.co.kr/view/?no=20261222083728"
+  }
+ ],
+ "updatedAt": "2026-12-23T23:42:40+00:00"
+}

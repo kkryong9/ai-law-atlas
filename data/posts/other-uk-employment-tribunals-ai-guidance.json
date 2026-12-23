@@ -1,0 +1,34 @@
+{
+ "id": "other-uk-employment-tribunals-ai-guidance",
+ "region": "other",
+ "type": "정책·지침",
+ "status": "제정·시행",
+ "date": "2026-12-21",
+ "title": "영국 고용심판소, AI 사용 소장 지침 시행 (서면 분량 제한·권장 프롬프트 공개)",
+ "forum": "고용심판소(잉글랜드·웨일스) 소장 Barry Clarke 판사",
+ "summary": "잉글랜드·웨일스 고용심판소가 2026년 12월 21일부터 AI 사용에 관한 소장 지침을 시행했다. AI를 금지하지 않는 대신 서면·증거 묶음의 기본 분량을 정하고, 당사자가 쓸 만한 프롬프트까지 제시했다. 증인진술서의 내용에는 AI를 쓰지 않았다는 확인을 요구한다.",
+ "body": "영국 고용심판소가 AI 사용 지침을 내놓았음.\n잉글랜드·웨일스 고용심판소장 배리 클라크(Barry Clarke) 판사가 낸 소장 지침(Presidential Guidance)임.\n2026년 12월 21일 시행됐음.\n지침 원문은 열지 못했고, 검색으로 확인된 발췌와 로펌·매체 해설을 기준으로 정리했음.\n\n고용심판소는 부당해고, 임금 체불, 차별 사건을 맡는 영국의 노동 전문 심판기관임.\n변호사 없이 오는 당사자가 많아 AI로 쓴 긴 서면의 부담이 큰 곳임.\n소장 지침은 법률은 아니지만 심판부가 고려해야 하는 기준임.\n\nAI를 금지하지는 않음.\n변호사 없는 사람의 사법 접근을 넓힐 수 있다는 점을 인정했음.\n국가안보 사건은 예외적으로 사용이 막힌다고 소개됐음.\n적용 대상은 신청인과 사용자뿐 아니라 대리인, 증인, 전문가까지임.\n\n첫째 내용은 분량 제한임.\n임금 체불 같은 간이 사건의 청구 내용은 500단어가 기본임.\n부당해고 같은 일반 사건은 1,000단어가 기본임.\n증인진술서는 간이 사건 3,000단어, 일반 사건 7,500단어, 복잡한 사건 1만 단어로 소개됐음.\n한쪽 당사자의 진술서를 모두 합친 분량 기준임.\n사용자 쪽에도 같은 기준이 적용됨.\nAI를 썼는지와 무관하게 적용되는 점이 중요함.\n\n분량 제한은 바로 적용되지 않음.\n지침 시행 후 두 달이 지나 완성한 문서부터라고 소개됐음.\n그 기준일은 자료에 따라 2027년 2월 21일과 22일로 하루 차이가 남.\n\n둘째 내용은 프롬프트임.\n심판소가 당사자에게 쓸 만한 질문 문구를 직접 제시했음.\n사건 대화를 시작할 때 붙여 넣는 20개 항목의 '기본 지시문'도 있음.\n법을 지어내지 말라는 식의 지시가 들어 있다고 보도됐음.\n길고 초점 없는 답을 부르는 프롬프트는 피하라고도 했음.\n\n셋째 내용은 증거임.\n증인의 진술은 증인 자신의 것이어야 함.\n진술서에는 내용을 만들거나 영향을 주는 데 AI를 쓰지 않았다는 확인을 넣어야 한다고 소개됐음.\n다른 사람의 비밀정보는 공개 AI 도구에 넣기 전에 익명으로 바꿔야 함.\n법조문과 판례는 원문으로 확인해야 함.\n\n한국과 비교하면 접근이 다름.\n한국 법원의 논의는 허위 판례를 낸 사람에게 비용이나 과태료를 물리는 쪽에 무게가 있음.\n영국 고용심판소는 분량을 줄이고 좋은 사용법을 알려 주는 쪽을 함께 택했음.\n\n남은 문제는 실효성임.\n분량을 넘긴 서면을 실제로 얼마나 엄격하게 돌려보낼지는 운영을 지켜봐야 함.\n\n금지 대신 '짧게, 확인하고, 본인 말로'를 요구한 지침임.",
+ "sources": [
+  {
+   "label": "영국 사법부: Presidential Guidance – The Use of Artificial Intelligence (PDF)",
+   "url": "https://www.judiciary.uk/wp-content/uploads/2026/12/Presidential-Guidance-The-Use-of-Artificial-Intelligence.pdf"
+  },
+  {
+   "label": "Legal Futures: Employment tribunal president details AI prompts for non-lawyers",
+   "url": "https://www.legalfutures.co.uk/latest-news/employment-tribunal-president-details-ai-prompts-for-non-lawyers"
+  },
+  {
+   "label": "Ashtons Legal: AI in the Employment Tribunal",
+   "url": "https://www.ashtonslegal.co.uk/insights/business-news/ai-in-the-employment-tribunal-new-presidential-guidance-and-what-it-means-for-employers"
+  },
+  {
+   "label": "Personnel Today: Employment tribunals attempt to curtail AI misuse",
+   "url": "https://www.personneltoday.com/hr/employment-tribunals-attempt-to-curtail-ai-claim-misuse/"
+  },
+  {
+   "label": "Lexology: Treacle, not oil",
+   "url": "https://www.lexology.com/library/detail.aspx?g=cb92838c-ec9c-4731-8450-609fe96a40d9"
+  }
+ ],
+ "updatedAt": "2026-12-23T23:42:40+00:00"
+}
