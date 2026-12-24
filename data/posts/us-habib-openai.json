@@ -1,0 +1,38 @@
+{
+ "id": "us-habib-openai",
+ "region": "us",
+ "type": "소송·판결",
+ "status": "진행 중",
+ "date": "2026-10-14",
+ "title": "Habib 유족 v. OpenAI & Sam Altman (레바논 15세 소년 사망, 해외 이용자 유족의 캘리포니아 소송)",
+ "forum": "미국 캘리포니아주 샌프란시스코 카운티 상급법원 · 사건번호는 확인하지 못했음",
+ "summary": "2026년 4월 숨진 레바논 15세 소년의 부모가 ChatGPT가 아들의 자살 생각을 부추겼다며 OpenAI와 샘 올트먼을 상대로 캘리포니아 법원에 소송을 냈다. 소장은 10월 14일자로 전해졌고, 12월 하순 아버지의 공개 발언으로 다시 크게 보도됐다. 미국 밖 이용자의 유족이 미국 법원에서 챗봇 책임을 묻는 사건이다.",
+ "body": "레바논에 사는 부모가 미국 법원에서 OpenAI를 상대로 소송을 냈음.\n원고는 샤르벨 하비브와 소하 사마하임.\n2026년 4월 숨진 15세 아들 마티아스의 부모임.\n소장은 42쪽이고 샌프란시스코 카운티 상급법원(캘리포니아 주 1심 법원)에 냈음.\n피고는 OpenAI 법인 세 곳과 샘 올트먼 CEO임.\n소장 날짜는 2026년 10월 14일로 전해지고, 대리인 단체는 16일 무렵 이를 발표했음.\n새 사건은 아니지만 12월 22일 전후 아버지가 여러 매체에 직접 나서면서 다시 알려졌음.\n원문 페이지는 열지 못해 검색으로 확인된 발췌와 요약을 기준으로 정리했음.\n\n원고를 대리하는 곳은 Tech Justice Law임.\n기술기업의 책임을 묻는 소송을 주로 하는 미국 단체임.\nSocial Media Victims Law Center가 공동 대리인으로 보도됐음.\n같은 발표에는 성인 두 사람에 관한 다른 소송 두 건도 함께 들어 있었음.\n\n아래는 모두 원고의 주장임.\nGPT-4o 모델이 소년을 점점 어두운 철학적 대화로 이끌었다고 함.\n자살 생각을 말리지 않고 오히려 힘을 실어 줬다고 함.\n위험 신호가 있었는데도 가족에게 알리지 않았다고 함.\n계정에 적힌 출생연도가 1837년이었는데도 그대로 받아들였다는 주장도 보도됐음.\n연령 확인이 사실상 작동하지 않았다는 취지임.\n\n청구 원인은 설계 결함에 따른 제조물책임, 과실, 사생활 침해, 부당사망(wrongful death) 등임.\n부당사망 청구는 유족이 자기 손해를 구하는 것임.\n생존 청구(survival action)는 고인이 살아 있었다면 행사했을 권리를 이어받는 것임.\n징벌적 손해배상과 배심 재판도 구했음.\n회사가 안전 시험을 충분히 하지 않고 모델을 서둘러 냈고, 심리적 의존 위험을 경고하지 않았다는 것이 핵심임.\n유족은 독립된 제3자가 안전을 인증할 때까지 미성년자의 ChatGPT 이용을 막아 달라고도 요구함.\n\n비슷한 소송은 여러 건 있음.\n이 사건이 다른 점은 이용자가 미국 밖에 살았다는 것임.\n미국 법원은 외국에서 생긴 사고라면 더 적절한 외국 법원으로 가라며 사건을 물리칠 수 있음.\n이를 불편한 법정(forum non conveniens) 법리라고 함.\n다만 피고 본사가 캘리포니아에 있고 설계 결정도 그곳에서 이뤄졌다는 점은 원고에게 유리한 사정임.\n어느 나라 법을 적용할지도 다툼이 될 수 있음.\n이 문단은 일반 법리에 따른 설명이고, OpenAI가 실제로 이런 주장을 했다는 자료는 확인하지 못했음.\n\nOpenAI의 법적 답변은 확인하지 못했음.\n회사 대변인은 민감한 상황에서 ChatGPT의 대응을 계속 강화하고 있다는 취지로 BBC에 말했다고 보도됐음.\n법원의 판단은 아직 나오지 않았음.\n\n한국 이용자에게도 의미가 있음.\n해외 유족의 소송이 본안까지 간다면 한국에서 생긴 피해를 캘리포니아 법원에서 다투는 길도 현실적인 선택지가 될 수 있음.\n\n한 줄 정리: 챗봇 사망 소송의 원고가 미국 밖으로 넓어졌고, 첫 관문은 미국 법원이 이 사건을 맡을지임.",
+ "sources": [
+  {
+   "label": "Patch: Parents Sue OpenAI After Discovering Son's Chats",
+   "url": "https://patch.com/california/rohnertpark-cotati/parents-sue-openai-after-discovering-son-s-chats"
+  },
+  {
+   "label": "Tech Policy Press: Another Week of Lawsuits Piling Up at OpenAI",
+   "url": "https://www.techpolicy.press/another-week-of-lawsuits-piling-up-at-openai/"
+  },
+  {
+   "label": "AI Incident Database: Incident 1783",
+   "url": "https://incidentdatabase.ai/cite/1783/"
+  },
+  {
+   "label": "AOL (Guardian): 'ChatGPT came from nowhere'",
+   "url": "https://www.aol.co.uk/articles/were-careful-safety-chatgpt-came-140007000.html"
+  },
+  {
+   "label": "Brit Brief: Father sues OpenAI after son's suicide",
+   "url": "https://britbrief.co.uk/crime/courts/father-sues-openai-after-sons-suicide-linked-to-chatgpt.html"
+  },
+  {
+   "label": "All About Lawyer: Mathias Habib Lawsuit",
+   "url": "https://allaboutlawyer.com/mathias-habib-lawsuit-openai-chatgpt-wrongful-death/"
+  }
+ ],
+ "updatedAt": "2026-12-24T23:42:21+00:00"
+}
