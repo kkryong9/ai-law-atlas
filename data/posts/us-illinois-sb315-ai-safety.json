@@ -1,0 +1,38 @@
+{
+ "id": "us-illinois-sb315-ai-safety",
+ "region": "us",
+ "type": "입법·규제",
+ "status": "제정·시행",
+ "date": "2026-07-06",
+ "title": "일리노이주 「Artificial Intelligence Safety Measures Act」(SB 315), 2027년 1월 1일 시행 (프런티어 AI 외부 감사 의무화)",
+ "forum": "미국 일리노이주 · Public Act 104-0538 (SB 315)",
+ "summary": "일리노이주의 프런티어 AI 안전법이 2027년 1월 1일 시행된다. 대형 개발사에 재난적 위험 관리체계 공개와 중대 사고 72시간 내 보고를 요구한다. 독립된 외부 감사를 매년 받게 한 점이 특징인데, 감사 의무는 2028년 1월 1일부터 적용된다고 소개됐다.",
+ "body": "새해 첫날 일리노이주에서 새 AI 안전법이 효력을 가짐.\n이름은 「Artificial Intelligence Safety Measures Act」이고 법안번호는 SB 315임.\nPritzker 주지사가 2026년 7월 6일 서명했고, 시행일은 2027년 1월 1일임.\n이 글은 시행 전인 2026년 12월 26일 기준으로 정리했음.\n기사와 문서 원문 페이지는 직접 열지 못했고, 검색으로 확인된 발췌와 요약을 기준으로 정리했음.\n\n대상은 최첨단 AI를 만드는 회사임.\n법은 10의 26제곱을 넘는 연산으로 학습한 모델을 기준으로 삼음.\n그중 계열사를 합쳐 전년도 매출이 5억 달러를 넘는 곳이 '대형 프런티어 개발사'임.\n대부분의 의무가 이 대형 개발사에 집중됨.\nAI를 가져다 쓰는 일반 기업을 겨냥한 법이 아님.\n\n의무는 크게 네 가지임.\n첫째, 재난적 위험을 어떻게 관리할지 정한 안전 체계를 공개하고 해마다 고쳐야 함.\n둘째, 새 모델이나 크게 바뀐 모델을 내놓을 때 투명성 보고서를 공개해야 함.\n셋째, 중대한 안전 사고를 알게 되면 72시간 안에 주 재난관리 당국과 법무장관에게 보고해야 함.\n임박한 위험이 있으면 24시간으로 줄어든다는 설명도 있으나 한 자료에서만 확인했음.\n넷째, 독립된 제3자에게 해마다 법 준수 여부를 감사받아야 함.\n민감한 내용을 가린 감사 요약본은 당국에 내야 함.\n\n가장 새로운 것은 네 번째임.\n로펌과 관련 단체들은 외부 감사를 의무화한 미국 첫 주법이라고 소개함.\n캘리포니아와 뉴욕의 프런티어 AI 법은 공개와 보고가 중심임.\n회사가 스스로 쓴 문서를 밖에서 검증하게 한 점이 다름.\n\n적용 시점은 나눠 봐야 함.\n법 자체는 2027년 1월 1일 시행됨.\n그런데 감사 의무는 2028년 1월 1일부터라는 설명이 많음.\n일부 로펌은 대형 개발사의 안전 체계 의무까지 2028년에 시작한다고 적었음.\n설명이 엇갈리고 법 원문의 해당 조항을 직접 확인하지 못했음.\n의무별 시작일은 공포된 법률 문언으로 확인할 필요가 있음.\n\n집행은 주 법무장관만 할 수 있음.\n민사 제재금은 첫 위반에 최대 100만 달러임.\n그 뒤 위반은 건마다 최대 300만 달러로 소개됐음.\n개인이 이 법을 근거로 소송을 낼 권리는 만들지 않는다고 법안 요지에 적혀 있음.\n내부고발자 보호 조항도 있음.\n\n변수는 연방정부임.\n백악관은 2025년 12월 행정명령으로 주별 AI 규제에 대응하겠다는 방침을 내놓았음.\n이 법을 상대로 한 연방정부나 업계의 소송이 있는지는 확인하지 못했음.\n\n같은 날 일리노이에서는 다른 AI 법도 시행됨.\nSB 2909는 학교 관리자가 AI로 교사를 평가하지 못하게 한다고 보도됐음.\n\n한 줄 정리: 프런티어 AI 규제가 '스스로 공개하라'에서 '외부 감사를 받아라'로 한 걸음 나아갔음.",
+ "sources": [
+  {
+   "label": "일리노이주 의회: Public Act 104-0538",
+   "url": "https://my.ilga.gov/Documents/Legislation/PublicActs/104/PDF/104-0538.pdf"
+  },
+  {
+   "label": "일리노이주 의회: SB 315 Bill Status",
+   "url": "https://www.ilga.gov/ftp/legislation/104/BillStatus/HTML/10400SB0315.html"
+  },
+  {
+   "label": "Pritzker 주지사 보도자료",
+   "url": "https://gov-pritzker-newsroom.prezly.com/gov-pritzker-signs-nation-leading-artificial-intelligence-safety-law"
+  },
+  {
+   "label": "WSGR: Illinois Enacts AI Safety and Transparency Law",
+   "url": "https://www.wsgr.com/en/insights/illinois-enacts-ai-safety-and-transparency-law-for-frontier-ai-developers.html"
+  },
+  {
+   "label": "Covington Inside Global Tech: Illinois Enacts Frontier Model Safety Law",
+   "url": "https://www.insideglobaltech.com/2026/07/07/illinois-enacts-frontier-model-safety-law/"
+  },
+  {
+   "label": "WVIK: AI regulations, consumer measures among new 2027 laws",
+   "url": "https://www.wvik.org/illinois/2026-12-23/ai-regulations-consumer-measures-among-new-2027-laws"
+  }
+ ],
+ "updatedAt": "2026-12-25T23:42:08+00:00"
+}

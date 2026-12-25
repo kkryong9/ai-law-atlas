@@ -1,0 +1,30 @@
+{
+ "id": "us-smith-google-gemini-student-data",
+ "region": "us",
+ "type": "소송·판결",
+ "status": "진행 중",
+ "date": "2026-12-18",
+ "title": "Smith v. Google LLC (워싱턴주 학부모, 학교용 Gemini의 학생 데이터 수집에 집단소송)",
+ "forum": "미국 워싱턴서부연방지방법원 · No. 2:26-cv-05124 (Tana Lin 판사)",
+ "summary": "워싱턴주의 한 학부모가 2026년 12월 18일 Google을 상대로 집단소송을 냈다. Gemini와 Classroom, 크롬북 등 학교용 제품이 부모 동의 없이 학생 정보를 모았고 일부를 AI 학습에 썼다는 주장이다. FTC와 Google의 10억 달러 합의가 나온 지 이틀 만이다.",
+ "body": "Google의 학교용 AI를 두고 또 집단소송이 나왔음.\n워싱턴주 학부모 Larissa Smith가 2026년 12월 18일 Google을 시애틀 연방법원에 제소했음.\n사건명은 Smith v. Google LLC임.\n사건번호는 2:26-cv-05124로 소개됐으나 법원 기록에서 직접 대조하지는 못했음.\n기사와 문서 원문 페이지는 직접 열지 못했고, 검색으로 확인된 발췌와 요약을 기준으로 정리했음.\n\n원고의 자녀는 워싱턴주 파이프(Fife) 지역 공립학교 학생임.\n학교나 교육청은 피고가 아님.\n대상 제품은 Gemini, Gmail, Drive, Classroom, 크롬북, 유튜브임.\n\n시점이 눈길을 끎.\n이틀 전인 12월 16일 Google은 연방거래위원회(FTC)와 10억 달러 합의를 했음.\nGemini를 13세 미만 아동에게 제공하면서 아동 온라인 개인정보 보호법(COPPA)을 어겼다는 사건임.\n소장은 그 합의가 워싱턴주 가족에게는 아무것도 주지 않는다고 적었다고 함.\nCOPPA는 주로 FTC와 주 법무장관이 집행하는 법임.\n개인이 이 법을 직접 근거로 소송을 내기는 어려움.\n그래서 원고는 주법을 들고 나왔음.\n\n첫째 쟁점은 동의를 누구에게 받아야 하느냐임.\n원고는 Google이 부모가 아니라 학교 직원의 동의에 기댔다고 주장함.\n학교가 부모를 대신해 동의할 수 있는지가 다퉈질 것으로 보임.\n\n둘째 쟁점은 데이터를 어디에 썼느냐임.\n소장은 이름과 위치, 검색 기록, 학생이 보고 만든 콘텐츠가 수집됐다고 함.\nGoogle이 학생 데이터를 광고에 쓰지는 않는다는 점은 소장도 인정함.\n다만 AI 학습을 포함한 다른 상업적 목적에 일부를 썼다고 주장함.\n\n법적 근거는 세 갈래로 보도됐음.\n하나는 워싱턴주 학생 개인정보법 위반을 바탕으로 한 소비자보호법 청구임.\n둘은 사생활 침입(intrusion upon seclusion)임.\n남의 사적 영역에 부당하게 들어갔다는 불법행위임.\n셋은 부당이득임.\n\n원고가 원하는 구제도 강함.\n수집 전에 확인 가능한 부모 동의를 받으라고 요구함.\n위법하게 얻은 데이터뿐 아니라 그 데이터로 학습한 모델까지 지우라고 함.\n부모가 자녀의 Gemini 대화 기록을 볼 수 있게 하라는 요구도 있음.\n소비자보호법에 따른 3배 배상도 청구했음.\n\n사이트에 정리한 Sophia 외 v. Google과는 다른 사건임.\n그 사건은 텍사스에서 학교 제품의 AI 기능을 끄게 해 달라고 금지명령을 구한 것임.\n이번 사건은 데이터 수집 자체와 손해배상이 중심임.\n\n아직 소장 단계라 모두 원고 측 주장임.\n12월 23일 기준 Google은 법원에 답변을 내지 않았다고 보도됐음.\n집단소송으로 진행하려면 법원의 집단 인증(class certification)도 받아야 함.\n\n한 줄 정리: FTC 합의로 끝난 줄 알았던 Gemini 아동 데이터 문제가 주법 집단소송으로 이어졌음.",
+ "sources": [
+  {
+   "label": "Seattle Times: WA parent sues Google over Gemini AI chatbot collecting student data",
+   "url": "https://www.seattletimes.com/business/technology/wa-parent-sues-google-over-gemini-ai-chatbot-collecting-student-data/"
+  },
+  {
+   "label": "The Chronicle: Washington parent sues Google",
+   "url": "https://www.chronline.com/stories/washington-parent-sues-google-over-gemini-ai-chatbot-collecting-student-data,413952"
+  },
+  {
+   "label": "PPC Land: Google faces Gemini student data suit days after $1bn FTC penalty",
+   "url": "https://ppc.land/google-faces-gemini-student-data-suit-days-after-1bn-ftc-penalty/"
+  },
+  {
+   "label": "Yahoo News: Washington parent sues Google over data collected from students",
+   "url": "https://www.yahoo.com/news/us/articles/washington-parent-sues-google-over-174519019.html"
+  }
+ ],
+ "updatedAt": "2026-12-25T23:42:08+00:00"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "us-carreyrou-anthropic",
+ "region": "us",
+ "type": "소송·판결",
+ "status": "진행 중",
+ "date": "2026-12-17",
+ "title": "Carreyrou v. Anthropic (Bartz 합의에서 빠져나온 작가들의 개별 저작권 소송, 각하 신청 심리)",
+ "forum": "미국 캘리포니아북부연방지방법원 · No. 3:25-cv-10897 (P. Casey Pitts 판사)",
+ "summary": "15억 달러 규모 Bartz v. Anthropic 합의에서 빠진 작가들이 따로 낸 소송이다. 처음에는 AI 기업 6곳을 한꺼번에 제소했지만 법원이 2026년 6월 사건을 쪼개 Anthropic만 남겼다. 2026년 12월 17일 각하 신청 심리가 열렸고 판단은 아직 나오지 않은 것으로 전해졌다.",
+ "body": "거액 합의를 마다한 작가들의 소송이 첫 관문에 섰음.\n원고 중에는 John Carreyrou가 있음.\n테라노스 사기를 파헤친 책 'Bad Blood'를 쓴 기자임.\n피고는 Claude를 만든 Anthropic임.\n2026년 12월 17일 각하 신청 심리가 열렸다고 소송 추적 사이트가 전했음.\n심리 결과는 이 사이트 한 곳에서만 확인됐음.\n기사와 문서 원문 페이지는 직접 열지 못했고, 검색으로 확인된 발췌와 요약을 기준으로 정리했음.\n\n배경에는 Bartz v. Anthropic 합의가 있음.\n해적판 도서를 내려받은 문제로 Anthropic이 작가들에게 15억 달러를 내기로 한 집단소송 합의임.\n미국 집단소송에서는 구성원이 합의에서 빠지겠다고 신청할 수 있음.\n이를 옵트아웃(opt-out)이라고 함.\n빠지면 합의금을 받지 못하는 대신 따로 소송할 권리를 지킴.\n이 사건 원고들이 그 길을 택했음.\n\n소송은 2025년 12월에 시작됐음.\n처음에는 Anthropic, Google, OpenAI, Meta, xAI, Perplexity를 한꺼번에 제소했음.\nLibGen, Z-Library, OceanofPDF 같은 해적판 사이트에서 책을 복제해 AI를 학습시켰다는 주장임.\n2026년 3월에는 Carreyrou 개인 대신 그의 회사 Cambronne가 원고로 들어섰고, NVIDIA와 Apple도 피고로 추가됐음.\n\n한 번에 묶는 전략은 막혔음.\nPitts 판사는 2026년 6월 8일 다른 AI 기업들에 대한 청구를 분리했음.\n이 사건에는 Anthropic만 남겼음.\n회사마다 사실관계가 다르면 한 소송에 묶기 어렵다는 것이 분리(severance) 문제의 핵심임.\nOpenAI에 대한 청구는 뉴욕의 OpenAI 저작권 병합 사건으로 넘어갔다고 함.\n\nAnthropic은 9월 24일 각하 신청을 냈음.\n비슷한 작가 소송들도 Pitts 판사에게 모여 있어 신청을 하나로 묶어 냈음.\n주장 가운데 하나는 소멸시효임.\n미국 저작권 침해 청구는 청구권이 생긴 때부터 3년 안에 내야 함.\nAnthropic은 11월 30일 재반박 서면도 냈다고 보도됐음.\n각하 신청의 나머지 근거는 모두 확인하지 못했음.\n\n12월 17일 심리에서는 두 가지가 다뤄졌다고 함.\n하나는 각하 신청이고, 다른 하나는 증거개시(discovery)를 멈춰 달라는 신청임.\n증거개시는 재판 전에 서로 내부 자료를 내놓게 하는 절차임.\n판사는 그 자리에서 결론을 내지 않고 나중에 명령을 내기로 했다고 전해졌음.\n법정에서 오간 구체적 주장은 확인하지 못했음.\n그 뒤에 나온 결정도 찾지 못했음.\n\n의미는 합의 바깥의 값어치임.\n옵트아웃 원고가 시효에 막히면 합의에서 빠진 선택은 큰 손해가 됨.\n반대로 소송이 이어지면 앞으로 AI 저작권 합의에서 빠지려는 권리자가 늘 수 있음.\n\n한 줄 정리: 15억 달러 합의를 거절한 작가들이 더 받을 수 있을지는 우선 시효의 벽을 넘느냐에 달려 있음.",
+ "sources": [
+  {
+   "label": "AI Lawsuit Tracker: Carreyrou v. Anthropic (3:25-cv-10897)",
+   "url": "https://ailawsuittracker.com/cases/carreyrou-v-anthropic-pbc-3-25-cv-10897/"
+  },
+  {
+   "label": "ChatGPT Is Eating the World: Anthropic reply in support of dismissal",
+   "url": "https://chatgptiseatingtheworld.com/2026/12/01/anthropic-reply-in-support-of-dismissal-of-claims-by-john-carreyrou-aka-cambronne/"
+  },
+  {
+   "label": "ChatGPT Is Eating the World: Anthropic moves to dismiss post-Bartz suit",
+   "url": "https://chatgptiseatingtheworld.com/2026/09/25/anthropic-moves-to-dismiss-post-bartz-suit-by-authors-who-opted-out-including-john-carreyrou-angie-cruz-r-o-kwon-meanwhile-kimberly-kay-hoang-drops-out-of-suit/"
+  },
+  {
+   "label": "ChatGPT Is Eating the World: Judge Pitts severs 5 AI companies",
+   "url": "https://chatgptiseatingtheworld.com/2026/06/08/judge-pitts-puts-an-end-to-book-author-john-carreyrous-attempt-to-sue-the-entire-us-ai-industry-judge-severs-5-ai-companies-from-case-and-keeps-suit-v-anthropic-alone/"
+  },
+  {
+   "label": "ChatGPT Is Eating the World: Cambronne 원고 교체, NVIDIA·Apple 추가",
+   "url": "https://chatgptiseatingtheworld.com/2026/03/11/following-motion-to-dismiss-john-carreyrou-substitutes-his-company-cambronne-as-plaintiff-plus-adds-nvidia-and-apple-to-the-omnibus-copyright-suit-v-the-u-s-ai-industry/"
+  }
+ ],
+ "updatedAt": "2026-12-25T23:42:08+00:00"
+}
