@@ -1,0 +1,34 @@
+{
+ "id": "us-pennsylvania-ai-ad-disclosure-act99",
+ "region": "us",
+ "type": "입법·규제",
+ "status": "제정·시행",
+ "date": "2026-12-21",
+ "title": "펜실베이니아주 「Artificial Intelligence Deceptive Advertising Act」(Act 99, SB 806) 시행 (오인을 부르는 AI 광고에 표시 의무)",
+ "forum": "미국 펜실베이니아주 · Act 99 of 2026 (SB 806)",
+ "summary": "펜실베이니아주의 AI 광고 표시법이 2026년 12월 21일 시행됐다. AI로 만들거나 고친 이미지·영상·음성이 상품에 대해 잘못된 인식을 만들면 'AI로 생성·수정됐다'고 분명히 표시해야 한다. AI를 썼다는 이유만으로 표시 의무가 생기지는 않는다.",
+ "body": "펜실베이니아에서 AI 광고 표시법이 시행됐음.\n2026년 12월 21일부터임.\n이름은 Artificial Intelligence Deceptive Advertising Act이고 법안번호는 SB 806임.\nJosh Shapiro 주지사가 10월 22일 서명했고, 60일 뒤 효력이 생겼음.\n원문 페이지는 직접 열지 못했고, 검색으로 확인된 발췌와 요약을 기준으로 정리했음.\n\n대상은 광고에 들어간 '합성 콘텐츠'임.\nAI로 만들거나 상당히 고친 이미지, 영상, 음성이 중심임.\n글로만 된 광고는 빠진다고 로펌들은 설명함.\n\nAI를 썼다고 무조건 표시하는 법은 아님.\n합성 콘텐츠가 상품이나 서비스의 성질, 출처, 진정성에 관해 소비자에게 잘못된 인식을 줄 때 의무가 생김.\n예를 들어 실제 제품과 다른 모습을 AI로 꾸며 보여 주는 광고가 문제 될 수 있음.\n배경을 AI로 만든 정도라면 해당하지 않을 여지가 있음.\n\n표시 내용은 정해져 있음.\n광고에 AI로 수정되거나 생성된 콘텐츠가 있다고 밝혀야 함.\n그 콘텐츠가 처음 나올 때, 같은 매체 형식으로, 눈에 띄게 해야 함.\n기술적으로 가능하면 지우기 어렵게 만들어야 한다고 정리됐음.\n\n표시했다고 면책되지는 않음.\n법은 표시가 다른 법적 구제수단을 제한하지 않는다고 적었음.\n원래 속이는 광고라면 표시와 상관없이 기존 허위광고 규제와 FTC법 제5조에 걸릴 수 있음.\nFTC법 제5조는 불공정·기만적 거래행위를 금지하는 연방 조항임.\n\n집행은 주 법무장관과 지방검사가 맡음.\n금지명령을 구할 수 있고, 민사 벌금은 최대 3,000달러로 소개됨.\n위반을 광고 한 건으로 셀지 노출 횟수로 셀지는 법에 없다는 지적이 있음.\n이 차이에 따라 실제 부담이 크게 달라짐.\n소비자 개인이 이 법으로 직접 소송할 수는 없다는 해설이 있음.\n\n고의나 과실이 필요한지는 자료가 엇갈림.\n알았거나 무모하게 쓴 경우로 한정된다는 설명이 있음.\n주관적 요건이 최종본에서 빠졌다는 설명도 있음.\n법률 원문을 열지 못해 어느 쪽이 맞는지 확인하지 못했음.\n명백한 허구, 패러디, 풍자, 논평 등은 예외라고 정리됐음.\n\n비슷한 법과 방향이 다름.\n뉴욕주의 광고 표시법은 AI로 만든 '가상 출연자'를 겨냥하고 2026년 6월 9일부터 시행 중임.\n캘리포니아의 가상 출연자 관련 법은 2027년 1월 1일 시행된다고 함.\n펜실베이니아는 사람 모습이 없어도 적용되는 대신, 오인이라는 문턱을 두었음.\n\n한국은 공정위가 AI 표시·광고 가이드라인안을 내고 논의 중임.\n미국에 온라인 광고를 내는 한국 기업이라면 주마다 다른 표시 문턱을 따로 확인해야 함.\n\n한 줄 정리: 이 법이 묻는 것은 AI를 썼는지가 아니라, AI가 소비자를 헷갈리게 했는지임.",
+ "sources": [
+  {
+   "label": "Inside Privacy (Covington): Pennsylvania Enacts Artificial Intelligence Deceptive Advertising Act",
+   "url": "https://www.insideprivacy.com/artificial-intelligence/pennsylvania-enacts-artificial-intelligence-deceptive-advertising-act/"
+  },
+  {
+   "label": "Mayer Brown: Pennsylvania Joins California and New York By Passing a Synthetic Content Disclosure Law",
+   "url": "https://www.mayerbrown.com/en/insights/publications/2026/11/pennsylvania-joins-california-and-new-york-by-passing-a-synthetic-content-disclosure-law"
+  },
+  {
+   "label": "Davis+Gilbert: Pennsylvania’s AI Advertising Disclosure Law Takes Effect December 21, 2026",
+   "url": "https://www.dglaw.com/pennsylvanias-ai-advertising-disclosure-law-takes-effect-december-21-2026/"
+  },
+  {
+   "label": "Morgan Lewis: Pennsylvania Enacts New AI Advertising Disclosure Law",
+   "url": "https://www.morganlewis.com/pubs/2026/11/seeing-isnt-believing-pennsylvania-enacts-new-ai-advertising-disclosure-law"
+  },
+  {
+   "label": "Holland & Knight: Did AI Touch Your Ad? Pennsylvania May Require You to Say So",
+   "url": "https://www.hklaw.com/en/insights/publications/2026/10/did-ai-touch-your-ad-pennsylvania-may-require-you-to-say-so"
+  }
+ ],
+ "updatedAt": "2026-12-27T23:43:15+00:00"
+}

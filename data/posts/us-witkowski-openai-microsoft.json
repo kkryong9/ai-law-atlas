@@ -1,0 +1,26 @@
+{
+ "id": "us-witkowski-openai-microsoft",
+ "region": "us",
+ "type": "소송·판결",
+ "status": "진행 중",
+ "date": "2026-12-21",
+ "title": "Witkowski v. OpenAI, Sam Altman & Microsoft (ChatGPT가 초음파 영상을 해석하고 항우울제 감량을 이끌었다는 소송)",
+ "forum": "미국 캘리포니아주 샌프란시스코 카운티 상급법원 · 사건번호 미확인",
+ "summary": "오하이오주에 사는 여성이 ChatGPT의 초음파 해석과 항우울제 감량 조언 때문에 심한 금단 증상과 자살 위기를 겪었다며 2026년 12월 21일 OpenAI, 샘 올트먼, Microsoft를 상대로 소송을 냈다. 손해배상과 함께 영상 진단·약 용량 지시를 기술적으로 막으라고 요구했다. 모두 원고의 주장이고 법원 판단은 아직 없다.",
+ "body": "ChatGPT가 의사 노릇을 했다는 소송이 또 나왔음.\n원고는 오하이오주에 사는 Martha Witkowski임.\n2026년 12월 21일 샌프란시스코 카운티 상급법원에 84쪽짜리 소장을 냈다고 보도됐음.\n피고는 OpenAI와 CEO 샘 올트먼, Microsoft임.\n원문 페이지는 직접 열지 못했고, 검색으로 확인된 발췌와 요약을 기준으로 정리했음.\n사건번호는 확인하지 못했음.\n아래 사실관계는 모두 원고의 주장이고, 법정에서 입증된 것이 아님.\n\n원고는 다섯 번째 유산을 겪은 뒤 2025년 3월 17일 초음파 영상 6개를 ChatGPT에 올렸다고 함.\nChatGPT는 의료진이 진단하지 않은 이상을 찾았다고 답했다고 함.\n원고는 이를 계기로 6년간 하루 50mg씩 먹던 항우울제 sertraline을 의사와 상의 없이 줄이기 시작했다고 주장함.\n\n감량 과정도 ChatGPT가 이끌었다는 것이 원고의 주장임.\n50mg에서 25mg으로 줄이고, 하루걸러 먹는 방식도 괜찮다고 했다고 함.\n2025년 7월에는 11mg을 맞추려면 액상 약 0.55ml를 먹으라고 구체적인 양까지 알려줬다고 함.\n전문의가 챗봇의 결론을 받아들이지 않은 뒤에도 원고는 다시 ChatGPT와 상의했다고 보도됐음.\n원고는 자살 위기를 겪었고 금단으로 인한 건강 문제가 1년 넘게 이어졌다고 주장함.\n\nMicrosoft가 피고가 된 이유도 볼 만함.\n소장은 Microsoft가 OpenAI에 130억 달러 넘게 투자해 영리 자회사 지분 27%를 가졌다고 적었음.\n안전성 검토가 7일로 줄었는데도 GPT-4o 출시를 승인했다는 주장도 담겼다고 함.\n투자자이자 협력사에도 제품 출시 책임을 물을 수 있는지가 쟁점이 될 수 있음.\n\n요구 사항은 돈에 그치지 않음.\n금액을 특정하지 않은 손해배상과 징벌적 손해배상을 청구했음.\nChatGPT Plus 구독료 320달러를 돌려달라고도 했음.\n5년간 독립 감독인을 두고, 진단 영상 해석과 약 용량 지시를 기술적으로 막으라고 요구했음.\n징벌적 손해배상은 실제 손해를 넘어 처벌과 억제를 위해 물리는 배상으로, 배심이 금액을 정하는 경우가 많음.\n원고는 배심재판을 신청했음.\n\n이 사이트에 정리한 Wan v. OpenAI도 뇌전증 약 감량 조언이 문제 된 사건임.\n그 사건은 사망 사건이고, 이번 사건은 살아 있는 이용자가 직접 낸 소송이라는 차이가 있음.\n약 용량처럼 결과를 특정하기 쉬운 조언은 추상적인 대화보다 인과관계를 다투기 좋은 소재임.\n반대로 이용자가 의사의 말을 듣지 않은 사정은 피고의 방어 논리가 될 수 있음.\n\n소장에 적힌 청구원인의 정확한 목록은 확인하지 못했음.\n이 소송에 대한 OpenAI와 Microsoft의 입장도 찾지 못했음.\n\n한 줄 정리: 챗봇이 진단과 처방의 선을 넘었는지를 묻는 소송이 사망 사건 밖으로도 넓어지고 있음.",
+ "sources": [
+  {
+   "label": "El Fondo: OpenAI faces California lawsuit over ChatGPT medical guidance",
+   "url": "https://www.el-fondo.com/en/news/openai-faces-california-lawsuit-over-chatgpt-medical-guidance"
+  },
+  {
+   "label": "Tech Times UK: Woman Who Suffered Five Miscarriages Sues OpenAI Over Medication Advice",
+   "url": "https://www.techtimes.co.uk/ohio-mother-sues-openai-over-chatgpt-medical-advice-1811416"
+  },
+  {
+   "label": "Runtime Wire: ChatGPT Told Her to Ignore Her Doctor After a Miscarriage, Lawsuit Says",
+   "url": "https://runtimewire.com/article/chatgpt-told-her-to-ignore-her-doctor-after-a-miscarriage-lawsuit-says"
+  }
+ ],
+ "updatedAt": "2026-12-27T23:43:15+00:00"
+}

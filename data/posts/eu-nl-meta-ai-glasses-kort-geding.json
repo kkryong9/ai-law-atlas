@@ -2,12 +2,12 @@
  "id": "eu-nl-meta-ai-glasses-kort-geding",
  "region": "eu",
  "type": "소송·판결",
- "status": "진행 중",
- "date": "2026-11-26",
- "title": "Consumentenbond · Offlimits · The Firewall v. Meta (네덜란드, AI 카메라 안경 판매중지 가처분 사건)",
+ "status": "결정·판결",
+ "date": "2026-12-24",
+ "title": "Consumentenbond · Offlimits · The Firewall v. Meta (네덜란드 법원, AI 카메라 안경 판매금지·AI 학습 이용금지 가처분)",
  "forum": "네덜란드 암스테르담 지방법원 (kort geding) · 사건번호 미확인",
- "summary": "네덜란드 소비자단체와 시민단체들이 메타의 AI 카메라 안경이 몰래 촬영을 가능하게 한다며 판매중지나 설계 변경을 구하는 가처분 소송을 냈다. 심리는 2026년 11월 26일 열렸고 판결은 늦어도 12월 24일 나올 예정이다. 이 글을 쓰는 시점에 결과는 확인되지 않았다.",
- "body": "네덜란드 단체들이 메타의 AI 안경을 법정에 세웠음.\n소비자단체 Consumentenbond와 Offlimits, The Firewall임.\n암스테르담 지방법원이 2026년 11월 26일 두 사건을 함께 심리했음.\n판결은 늦어도 12월 24일 나올 예정임.\n이 글을 쓰는 시점에 결과는 찾지 못했음.\n소송 서류는 읽지 못했고, 현지 보도와 단체 발표를 기준으로 정리했음.\n\n절차 이름은 kort geding임.\n네덜란드의 신속 민사절차로, 한국의 가처분과 비슷함.\n본안 전에 빠르게 임시 판단을 내리며, 판매중지나 제품 수정을 명할 수도 있음.\n\n대상은 레이밴 메타 같은 카메라 달린 안경임.\n평범한 안경처럼 생겨서 찍히는 사람이 알아채기 어렵다는 것이 단체들의 문제의식임.\nAI 기능을 쓰면 촬영된 정보가 메타 서버로 갈 수 있다는 점도 다툼.\n\n두 사건의 요구는 조금 다름.\nOfflimits와 The Firewall은 몰래 찍을 수 있는 한 팔지 말라고 요구함.\n이미 팔린 안경도 고치라고 함.\nConsumentenbond는 안경과 기본 설정을 개인정보 보호법에 맞게 바꾸라고 요구함.\n그것이 안 될 때 판매금지를 구하는 구조임.\n이용자의 촬영 정보를 AI 학습에 쓰는 것도 멈추라고 했음.\n\n사실관계도 맞서 있음.\nConsumentenbond는 자체 기술시험에서 얼굴 정보가 메타 서버로 전송됐다고 주장함.\n기기 안에서 얼굴을 흐리게 한다는 메타 설명과 다르다는 것임.\n메타는 안경이 몰래 녹화하는 장치로 설계되거나 팔린 것이 아니라고 반박함.\n촬영 표시등을 가리면 녹화가 막히는 장치도 넣었다고 함.\n네덜란드에서 접수된 악용 신고는 몇 건에 그친다고도 주장했다고 보도됐음.\n\n한국과도 바로 이어지는 문제임.\n개인정보위는 12월 18일 스마트 글래스 안내서를 공개했음.\n한국은 안내서로 작동 표시 원칙을 제시했고, 네덜란드에서는 제품을 계속 팔 수 있는지를 법원이 묻고 있음.\n\n판결이 나와도 임시 판단이라는 한계가 있음.\n항소와 본안 소송으로 이어질 수 있음.\n법원이 단체들의 주장을 받아들일지도 아직 알 수 없음.\n\n찍히는 사람이 알 수 없는 카메라를 팔아도 되는지가 이 사건의 질문임.",
+ "summary": "암스테르담 지방법원이 2026년 12월 24일 Meta에 AI 카메라 안경의 네덜란드 판매를 즉시 멈추라고 명했다. 네덜란드 거주자가 찍힌 기록을 처리하거나 AI 학습에 쓰는 것도 금지했다. 어기면 2027년 1월 18일부터 하루 10만 유로, 최대 1천만 유로를 내야 하며, Meta는 항소하겠다고 밝혔다.",
+ "body": "네덜란드 단체들이 메타의 AI 안경을 법정에 세웠음.\n소비자단체 Consumentenbond와 Offlimits, The Firewall임.\n암스테르담 지방법원이 2026년 11월 26일 두 사건을 함께 심리했음.\n판결은 늦어도 12월 24일 나올 예정임.\n이 글을 쓰는 시점에 결과는 찾지 못했음.\n소송 서류는 읽지 못했고, 현지 보도와 단체 발표를 기준으로 정리했음.\n\n절차 이름은 kort geding임.\n네덜란드의 신속 민사절차로, 한국의 가처분과 비슷함.\n본안 전에 빠르게 임시 판단을 내리며, 판매중지나 제품 수정을 명할 수도 있음.\n\n대상은 레이밴 메타 같은 카메라 달린 안경임.\n평범한 안경처럼 생겨서 찍히는 사람이 알아채기 어렵다는 것이 단체들의 문제의식임.\nAI 기능을 쓰면 촬영된 정보가 메타 서버로 갈 수 있다는 점도 다툼.\n\n두 사건의 요구는 조금 다름.\nOfflimits와 The Firewall은 몰래 찍을 수 있는 한 팔지 말라고 요구함.\n이미 팔린 안경도 고치라고 함.\nConsumentenbond는 안경과 기본 설정을 개인정보 보호법에 맞게 바꾸라고 요구함.\n그것이 안 될 때 판매금지를 구하는 구조임.\n이용자의 촬영 정보를 AI 학습에 쓰는 것도 멈추라고 했음.\n\n사실관계도 맞서 있음.\nConsumentenbond는 자체 기술시험에서 얼굴 정보가 메타 서버로 전송됐다고 주장함.\n기기 안에서 얼굴을 흐리게 한다는 메타 설명과 다르다는 것임.\n메타는 안경이 몰래 녹화하는 장치로 설계되거나 팔린 것이 아니라고 반박함.\n촬영 표시등을 가리면 녹화가 막히는 장치도 넣었다고 함.\n네덜란드에서 접수된 악용 신고는 몇 건에 그친다고도 주장했다고 보도됐음.\n\n한국과도 바로 이어지는 문제임.\n개인정보위는 12월 18일 스마트 글래스 안내서를 공개했음.\n한국은 안내서로 작동 표시 원칙을 제시했고, 네덜란드에서는 제품을 계속 팔 수 있는지를 법원이 묻고 있음.\n\n판결이 나와도 임시 판단이라는 한계가 있음.\n항소와 본안 소송으로 이어질 수 있음.\n법원이 단체들의 주장을 받아들일지도 아직 알 수 없음.\n\n찍히는 사람이 알 수 없는 카메라를 팔아도 되는지가 이 사건의 질문임.\n\n[2026-12-24 추가] 법원이 단체들의 손을 들어줬음.\n암스테르담 지방법원 가처분 판사는 12월 24일 Meta에 네덜란드에서 메타 안경을 더는 팔지 말라고 명했음.\n효력은 바로 생겼음.\n레이밴과 오클리 버전도 포함된다고 보도됐음.\n원문 페이지는 직접 열지 못했고, 검색으로 확인된 발췌와 요약을 기준으로 정리했음.\n판결문과 ECLI 번호(유럽 판례 식별번호)는 확인하지 못했음.\n\n첫째 이유는 설계임.\n안경은 평범해 보이고, 촬영할 때 깜빡이는 LED 표시등은 충분히 효과적이지 않다고 봤음.\n그래서 남을 모르게 찍는 데 쓰일 개연성이 충분하다고 했음.\n법원은 이런 설계가 GDPR에 어긋난다고 판단했다고 보도됐음.\n\n둘째 이유는 데이터 처리임.\n찍힌 사람이 매번 동의한다고 보기는 어렵다고 했음.\nMeta는 어떤 법적 근거로 이 데이터를 처리하는지 설명하지 않았다고 지적됐음.\n그래서 네덜란드 거주자가 찍힌 기록을 처리하거나 AI 학습에 쓰는 것도 금지했음.\n안경의 AI 비서를 쓸 때 처리되는 데이터도 문제 삼았음.\n\n어기면 2027년 1월 18일부터 하루 10만 유로의 이행강제금(dwangsom)이 붙음.\n상한은 1천만 유로임.\n상한이 금지마다 따로 적용된다는 보도도 있어 정확한 구조는 확인이 필요함.\n안경 제조사 Luxottica에 대한 청구는 기각됐음.\n이미 산 사람이 안경을 갖고 있는 것은 금지되지 않았고, 다른 나라 판매에도 효력이 미치지 않음.\n\nMeta는 판결에 근본적으로 동의하지 않는다며 항소하겠다고 했음.\nOfflimits는 항소 중에도 금지가 유지된다고 설명했음.\n임시 판단이라 본안에서 결론이 달라질 수 있음.\n\n앞에서 던진 질문에 1심 가처분 법원은 팔 수 없다는 쪽으로 답한 셈임.",
  "sources": [
   {
    "label": "Consumentenbond: Meta, stop met die camerabril",
@@ -24,7 +24,23 @@
   {
    "label": "Nieuws.nl: Meta-bril voor rechter",
    "url": "https://nieuws.nl/economie/organisaties-eind-november-tegenover-meta-in-kort-geding-om-bril"
+  },
+  {
+   "label": "암스테르담 지방법원: Verkoop Meta-bril in Nederland verboden",
+   "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+  },
+  {
+   "label": "PBS NewsHour: Dutch court orders immediate ban on sale of Meta glasses",
+   "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+  },
+  {
+   "label": "The Firewall: Offlimits en The Firewall winnen kort geding",
+   "url": "https://www.thefirewall.eu/artikelen/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
+  },
+  {
+   "label": "Emerce: Verkoop Meta-bril in Nederland verboden",
+   "url": "https://www.emerce.nl/nieuws/verkoop-metabril-nederland-verboden"
   }
  ],
- "updatedAt": "2026-12-23T23:42:40+00:00"
+ "updatedAt": "2026-12-27T23:43:15+00:00"
 }

@@ -1,0 +1,30 @@
+{
+ "id": "other-india-calcutta-hc-ai-crime-scene-map",
+ "region": "other",
+ "type": "소송·판결",
+ "status": "결정·판결",
+ "date": "2026-12-23",
+ "title": "Rafiqul Alam v. State of West Bengal (인도 캘커타고등법원, 재판부가 AI로 범행 현장 지도를 재구성하고 무기징역 유지)",
+ "forum": "인도 캘커타고등법원 · CRA 403 of 2005 · 2026:CHC-AS:2288-DB (Rajasekhar Mantha·Anuj Singh 판사)",
+ "summary": "인도 캘커타고등법원이 2001년 살인 사건 항소심에서 AI로 현장 지도를 다시 그려 판결에 활용했다. 수사관의 약도에 목격자들의 집이 빠져 있었기 때문이다. 법원은 유죄 판단의 근거는 기존 증거이고 지도는 결정적 근거가 아니라고 밝히며 9명의 무기징역을 유지했다.",
+ "body": "이번에는 변호사가 아니라 판사가 AI를 썼음.\n인도 캘커타고등법원이 살인 사건 항소심 판결을 쓰면서 AI로 범행 현장 지도를 만들었음.\n판결일은 2026년 12월 23일이고, 변론은 전날 끝났음.\n원문 페이지는 직접 열지 못했고, 검색으로 확인된 발췌와 요약을 기준으로 정리했음.\n\n사건은 2001년으로 거슬러 올라감.\n서벵골주 비르붐 지역에서 재산 다툼 끝에 주민이 살해됐음.\n1심은 2005년 9명에게 무기징역을 선고했음.\n항소심이 20년 넘게 걸렸음.\n\n문제는 수사관이 그린 약도였음.\n주요 목격자들의 집이 어디인지 표시돼 있지 않았음.\n목격자가 그 자리에서 범행을 볼 수 있었는지 판단하기 어려웠음.\n변호인은 수사의 허점과 증언의 차이를 공격했음.\n\n재판부는 수사관의 원래 약도를 고정된 틀로 두었음.\n그 위에 목격자들이 말한 위치를 AI로 얹어 그림을 만들었음.\n새 사실을 찾은 것이 아니라 이미 기록에 있는 증언을 시각화했다는 것임.\n\n법원은 선을 그었다고 보도됐음.\n지도는 결론을 좌우하지 않았고 유죄의 근거도 아니라고 했음.\n목격 증언이 의학적 증거와 맞는다는 것이 판단의 이유임.\n경찰 진술서에 사소한 내용이 빠졌다고 일관된 증언이 무너지지는 않는다고 봤음.\n항소는 기각됐고, 9명의 무기징역이 유지됐음.\n\n그래도 따져 볼 점이 있음.\n당사자가 낸 증거가 아니라 재판부가 스스로 만든 자료임.\n변론이 끝난 다음 날 판결이 나왔는데, 양쪽이 이 지도를 미리 보고 다툴 기회가 있었는지는 확인하지 못했음.\n어떤 AI 도구를 썼는지, 어떤 지시를 넣었는지도 확인하지 못했음.\n지도가 판단에 얼마나 영향을 줬는지는 보도마다 조금씩 다르게 전함.\n\n한국 형사소송으로 옮겨 보면 증거조사를 거치지 않은 자료를 심증에 쓸 수 있는지의 문제가 됨.\n'이해를 돕는 그림'과 '증거' 사이의 경계가 핵심임.\n인도 대법원은 법원의 AI 사용에 관한 규칙안을 2026년 6월 공개했지만 아직 확정되지 않았다고 전해짐.\n\n한 줄 정리: 판사가 AI 그림을 써도 되는지보다, 그 그림을 당사자가 다툴 수 있었는지가 더 중요한 질문임.",
+ "sources": [
+  {
+   "label": "LiveLaw: Calcutta High Court Uses AI To Reconstruct Crime Scene",
+   "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-uses-ai-to-reconstruct-crime-scene-upholds-life-sentences-of-nine-men-in-2001-murder-case-564142"
+  },
+  {
+   "label": "Verdictum: Rafiqul Alam @ Rafiqul Sk. & Ors. v. The State of West Bengal",
+   "url": "https://www.verdictum.in/calcutta-high-court/rafiqul-alam-rafiqul-sk-ors-v-the-state-of-west-bengal-2026chc-as2288-db-1628522"
+  },
+  {
+   "label": "Millennium Post: HC uses AI to reconstruct 2001 murder, upholds life terms of 9",
+   "url": "https://www.millenniumpost.in/bengal/hc-uses-ai-to-reconstruct-2001-murder-upholds-life-terms-of-9-688410"
+  },
+  {
+   "label": "The Statesman: Calcutta HC takes to AI to reconstruct murder scene",
+   "url": "https://www.thestatesman.com/cities/kolkata/calcutta-hc-takes-to-ai-to-reconstruct-murder-scene-1503678890.html"
+  }
+ ],
+ "updatedAt": "2026-12-27T23:43:15+00:00"
+}
