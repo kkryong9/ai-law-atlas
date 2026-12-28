@@ -1,0 +1,30 @@
+{
+ "id": "us-ny-judges-fabricated-citations-rulings",
+ "region": "us",
+ "type": "집행·조사",
+ "status": "진행 중",
+ "date": "2026-12-22",
+ "title": "뉴욕주 1심 판사 2명, 존재하지 않는 인용이 담긴 결정 12건 이상 (법원행정처, 4건 정정 확인 · AI 사용 여부는 미확인)",
+ "forum": "미국 뉴욕주 법원(Supreme Court, 1심) · 뉴욕주 법원행정처(OCA)",
+ "summary": "뉴욕로저널이 2026년 12월 22일 뉴욕주 1심 판사 2명의 결정 12건 이상에서 잘못되거나 존재하지 않는 인용이 발견됐다고 보도했다. 법원행정처는 그중 킹고(Hasa Kingo) 판사가 정정 결정을 냈다고 밝혔다. AI가 원인이라는 의심이 제기됐지만 확인된 것은 아니다.",
+ "body": "변호사가 아니라 판사의 결정문에서 가짜 인용이 나왔음.\n뉴욕로저널(Law.com)은 2026년 12월 22일 뉴욕주 1심 판사 두 명이 이런 결정을 최소 12건 냈다고 보도했음.\n2025년 이후 나온 결정들을 분석한 결과라고 함.\n기사 원문은 직접 열지 못했고, 검색으로 확인된 발췌와 요약을 기준으로 정리했음.\n\n이름부터 헷갈릴 수 있음.\n뉴욕주의 'Supreme Court'는 대법원이 아니라 1심 법원임.\n뉴욕주 최고법원은 'Court of Appeals'라고 부름.\n\n먼저 문제를 제기한 사람은 변호사이자 뉴스레터 필자인 올리버 로버츠(Oliver Roberts)임.\n그는 12월 14일 하사 킹고(Hasa Kingo) 판사의 결정 네 건에 오류가 있다고 밝혔음.\n존재하지 않는 별개의견을 인용한 것이 있었다고 함.\n법률 조문에 없는 문장을 따옴표로 옮기고, 없는 항을 든 것도 있었다고 함.\n12월 21일에는 다른 판사의 결정 여덟 건도 지적했음.\n두 번째 판사의 이름은 2차 매체에서만 확인돼 여기서는 적지 않음.\n\n법원도 움직였음.\n뉴욕주 법원행정처(OCA) 대변인은 상황을 알게 된 즉시 킹고 판사에게 문제를 제기했다고 밝혔음.\n킹고 판사가 정정한 결정을 냈다고 알려 왔다고도 했음.\n\n여기서 조심할 점이 있음.\nAI가 원인이라는 것은 확인되지 않았음.\n로버츠는 AI가 유력한 원인이라고 봤지만 추론임.\n결정 두 건을 따로 검증한 업체도 인용이 원문에 없다는 점은 확인했으나, AI 사용은 입증되지 않았다고 했음.\n판사가 직접 AI를 썼다고 인정했다는 자료는 찾지 못했음.\n\n그래도 의미는 작지 않음.\n변호사가 가짜 판례를 내면 제재금, 사건 배제, 징계가 뒤따름.\n판사의 오류는 보통 상소나 정정으로 바로잡음.\n같은 실수에 대한 책임의 틀이 다른 것임.\n판사의 AI 사용 책임을 정하자는 주 법안도 나와 있다고 함.\n뉴욕주 1심 판사 단체는 상소와 기존 징계 절차로 충분하다며 반대했다고 보도됐음.\n\n이 사이트에 정리한 제5연방항소법원 사례와 비교해 볼 만함.\n그 사건에서는 AI 환각이 담긴 명령을 낸 판사에게서 사건을 떼어 다른 판사에게 맡겼음.\n인도 델리고등법원도 12월에 AI 작성이 의심되는 하급심 명령에 해명을 요구했음.\n\n당사자 입장에서는 할 일이 하나 늘었음.\n이긴 결정이라도 인용이 가짜면 상소심에서 흔들릴 수 있음.\n상대방 서면뿐 아니라 결정문의 인용도 확인해야 함.\n\n정정으로 결론까지 바뀐 사건이 있는지는 확인하지 못했음.\n두 번째 판사의 결정이 정정됐는지, 징계 절차가 시작됐는지도 확인하지 못했음.\n\n한 줄 정리: 인용 검증은 이제 법원에 내는 서면만이 아니라 법원에서 나온 문서에도 필요함.",
+ "sources": [
+  {
+   "label": "New York Law Journal: Two Manhattan Judges Issued 12 Rulings Containing Fake Legal Citations",
+   "url": "https://www.law.com/newyorklawjournal/2026/12/22/two-manhattan-judges-issued-12-rulings-containing-fake-legal-citations-/"
+  },
+  {
+   "label": "Oliver Roberts 뉴스레터: NY Supreme Court Justice Cites Fake Law in 4 Decisions",
+   "url": "https://oliverwickardai.substack.com/p/ny-supreme-court-justice-cites-fake"
+  },
+  {
+   "label": "Vibe Graveyard: Newsletter author suspects AI in NY judge's quotes",
+   "url": "https://vibegraveyard.ai/story/new-york-justice-decisions-quotations-not-in-sources/"
+  },
+  {
+   "label": "My AI Strategist: When Even the Judge's Citations Are Fake",
+   "url": "https://myaistrategist.substack.com/p/when-even-the-judges-citations-are"
+  }
+ ],
+ "updatedAt": "2026-12-28T23:43:31+00:00"
+}

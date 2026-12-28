@@ -1,0 +1,46 @@
+{
+ "id": "us-california-workplace-ai-laws-2027",
+ "region": "us",
+ "type": "입법·규제",
+ "status": "제정·시행",
+ "date": "2026-09-30",
+ "title": "캘리포니아 직장 AI 4개 법 (AI 해고 통지·감정 추론 감시 금지 2027년 1월 1일 시행, 'No Robo Bosses Act'는 7월 1일)",
+ "forum": "미국 캘리포니아주 · SB 951, AB 1883, AB 1331, SB 947",
+ "summary": "캘리포니아 뉴섬 주지사가 2026년 9월 30일 서명한 직장 AI 법들이 2027년 1월 1일부터 차례로 시행된다. AI 때문에 대량해고를 하면 통지서 첫머리에 그 사실을 적어야 하고, AI로 직원의 감정을 추론하거나 신경 데이터를 모으는 감시는 금지된다. 자동화 시스템만으로 징계·해고하는 것을 막는 SB 947은 7월 1일부터 적용된다.",
+ "body": "캘리포니아에서 AI를 쓰는 회사의 인사 규칙이 새해부터 바뀜.\n뉴섬 주지사는 2026년 9월 30일 직장 AI 관련 법안 네 건에 서명했다고 여러 로펌이 정리했음.\nSB 951, AB 1883, AB 1331은 2027년 1월 1일 시행됨.\nSB 947은 2027년 7월 1일부터 적용됨.\n서명은 석 달 전 일이지만 이 사이트에 없던 내용이고 시행이 임박해 정리했음.\n법문과 해설 원문은 직접 열지 못했고, 검색으로 확인된 발췌와 요약을 기준으로 했음.\n\n첫째는 SB 951, AI 해고 통지임.\n캘리포니아에는 Cal-WARN이라는 법이 있음.\n일정 규모 이상의 대량해고, 이전, 폐업 때 60일 전에 알리게 하는 법임.\nSB 951은 여기에 AI 항목을 더했음.\n해고의 전부 또는 상당 부분이 AI나 자동화 기술 때문이면 통지서 첫머리에 정해진 문구를 넣어야 함.\n문구는 'This notice is for a technology displacement'임.\n영향받는 직원 수와 직종, 근무지, 자동화되는 업무, 쓰인 기술의 종류도 적어야 함.\n적용 대상 규모, 60일 기간, 벌칙은 그대로라고 함.\n주 고용개발국은 통지 요약과 분기별 통계를 공개해야 함.\n회사가 AI 때문에 사람을 줄였는지가 공개 기록으로 남는 셈임.\n\n둘째는 AB 1883, 감시 도구임.\nAI를 쓴 직장 감시로 직원의 감정 상태를 알아내거나 예측하는 것을 금지함.\n뇌파 같은 신경 데이터를 모으는 것도 금지함.\n안전 확보용 도구에는 예외가 있음.\n뉴섬 주지사는 서명하면서 정의에 보완할 점이 있다고 지적했다고 함.\n\n셋째는 AB 1331임.\n직장 화장실 등에서의 감시를 제한하는 법이고, AI를 쓰지 않는 도구에도 적용됨.\n위반 1건당 최대 500달러의 민사벌금이 정해졌다고 함.\n다만 주 의회 정보를 정리한 한 사이트에는 이 법안이 보류 상태로 나와 있어 최종 공포 여부는 원문 확인이 필요함.\n\n넷째는 SB 947, 이른바 'No Robo Bosses Act'임.\n징계나 해고를 자동화 의사결정 시스템에만 의존해 결정하지 못하게 함.\n시스템에 주로 의존했다면 사람이 독립적으로 확인하는 절차가 필요하고, 직원에게 서면으로 알려야 함.\n직원은 시스템이 쓴 자기 데이터에 대한 설명을 요구할 수 있음.\n사람의 확인이 어느 정도여야 충분한지는 다툼이 생길 것이라는 지적이 있음.\n\nSB 947은 누가 집행하는지도 중요함.\n초안에 있던 직원의 직접 소송권(private right of action)은 최종 법에서 빠졌다고 다수 로펌이 설명함.\n이는 법 위반을 이유로 개인이 바로 소송할 수 있는 권리임.\n대신 주 노동청장과 공공 검사가 집행하고, 위반 1건당 500달러 민사벌금이 붙음.\n다만 PAGA라는 우회로가 거론됨.\nPAGA는 직원이 주정부를 대신해 노동법 위반 벌금을 청구할 수 있게 하는 캘리포니아 법임.\n이 길이 열리면 직원 수만큼 벌금이 쌓일 수 있음.\n\n한국 회사에도 남의 일이 아님.\n캘리포니아에 자회사나 지점이 있으면 적용될 수 있음.\n인수 대상 회사가 채용·평가·근태 관리에 AI 도구를 쓴다면 실사 항목에 넣어야 함.\n인수 뒤 구조조정 계획이 있다면 'AI 때문'이라는 설명을 어디에 어떻게 썼는지도 점검해야 함.\n투자자에게는 AI로 인력을 줄인다고 하고 통지서에는 적지 않으면 어긋난 기록이 남음.\n\n한 줄 정리: 캘리포니아는 AI로 사람을 내보내는 것을 막지는 않되, 숨기거나 기계에만 맡기지는 못하게 했음.",
+ "sources": [
+  {
+   "label": "King & Spalding: Four New Laws on “Robo Bosses,” Monitoring, and AI-Driven Layoffs",
+   "url": "https://www.kslaw.com/insights/articles/california-legislation-regulates-employers%E2%80%99-use-of-ai-in-the-workplace-four-new-laws"
+  },
+  {
+   "label": "Sheppard: California Signs Landmark New AI Workplace Laws",
+   "url": "https://www.sheppard.com/insights/blogs/california-signs-landmark-new-ai-workplace-laws-on-termination-layoffs-and-surveillance"
+  },
+  {
+   "label": "Paul Hastings: Gov. Gavin Newsom Signs New AI Laws Affecting California Employers",
+   "url": "https://www.paulhastings.com/insights/client-alerts/gov-gavin-newsom-signs-new-ai-laws-affecting-california-employers"
+  },
+  {
+   "label": "Ogletree: California Amends Cal/WARN Act to Require AI and Automation Disclosures",
+   "url": "https://ogletree.com/insights-resources/blog-posts/california-amends-cal-warn-act-to-require-ai-and-automation-disclosures-in-layoff-notices/"
+  },
+  {
+   "label": "Ogletree: California's 'No Robo Bosses Act'",
+   "url": "https://ogletree.com/insights-resources/blog-posts/californias-no-robo-bosses-act-new-restrictions-on-employers-use-of-ai/"
+  },
+  {
+   "label": "LCW: SB 951 Expands Cal-WARN Notice Requirements",
+   "url": "https://www.lcwlegal.com/news/sb-951-expands-cal-warn-notice-requirements-for-layoffs-caused-by-ai-or-other-automated-technology/"
+  },
+  {
+   "label": "Keller Grover: California's No Robo Bosses Act",
+   "url": "https://www.kellergrover.com/news/employment-law/californias-no-robo-bosses-act-ai-can-no-longer-be-the-only-reason-for-discipline-or-termination/"
+  },
+  {
+   "label": "캘리포니아 의회: SB-951 법문",
+   "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB951"
+  }
+ ],
+ "updatedAt": "2026-12-28T23:43:31+00:00"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "other-india-delhi-hc-abhishek-sharma-personality-rights",
+ "region": "other",
+ "type": "소송·판결",
+ "status": "결정·판결",
+ "date": "2026-11-23",
+ "title": "Abhishek Sharma v. Ashok Kumar & Ors. (인도 델리고등법원, 딥페이크 금지는 확정하면서 '인격권' 포괄 금지명령은 거부)",
+ "forum": "인도 델리고등법원 · CS(COMM) 702/2026 · 2026:DHC:10534 (Purushaindra Kumar Kaurav 판사)",
+ "summary": "인도 델리고등법원이 2026년 11월 23일 크리켓 선수 아비셰크 샤르마의 AI 딥페이크·무단 굿즈 금지명령을 확정했다. 다만 '인격권'을 하나의 권리로 묶어 포괄 금지명령을 내리는 방식은 받아들이지 않았다. 풍자, 패러디, 비평, 팬 표현은 금지 대상이 아니라고 분명히 했다.",
+ "body": "인도 법원이 유명인 딥페이크 소송의 틀에 제동을 걸었음.\n사건명은 Abhishek Sharma v. Ashok Kumar & Ors.임.\n델리고등법원 카우라브(Purushaindra Kumar Kaurav) 판사가 2026년 11월 23일 판결했음.\n날짜를 11월 20일로 적은 자료도 있으나 다수는 23일임.\n한 달 전 판결이지만 이 사이트에 없던 내용이고, 이후 사건에 영향을 주고 있어 정리했음.\n판결문 원문은 직접 열지 못했고, 현지 법률매체의 발췌와 요약을 기준으로 했음.\n\n원고는 인도 크리켓 선수 아비셰크 샤르마임.\n피고 이름 'Ashok Kumar'는 실제 사람이 아님.\n인도에서 신원을 모르는 침해자를 부를 때 쓰는 이름으로, 영미의 John Doe와 같음.\n원고는 AI로 만들거나 합성한 영상·이미지와 허락 없는 굿즈를 문제 삼았음.\n\n앞서 2026년 7월 9일 같은 법원의 다른 판사가 임시 금지명령을 내렸음.\n상대방 말을 듣지 않고 먼저 내린 명령(ex parte)이었음.\n11월 판결은 이 명령을 확정했음.\n문제 된 게시물이 이미 내려가 원고는 손해배상 등 나머지 청구는 더 다투지 않았다고 함.\n\n중요한 것은 결론보다 이유임.\n인도에는 인격권이나 퍼블리시티권을 정한 별도 법률이 없음.\n그동안 법원은 프라이버시, 상표, 저작권, 명예훼손을 섞어 '인격권'이라는 이름으로 넓은 금지명령을 내려 왔음.\n\n판사는 이 방식을 따르지 않겠다고 했음.\n여러 청구를 '인격권'이라는 하나의 청구원인으로 묶고 포괄 금지명령으로 답하는 개념에 동의하지 않는다고 했음.\n권리마다 요건이 다르니 하나씩 따져야 한다는 뜻임.\n2026년 10월 29일 배우 크리티 사논 사건(Kriti Sanon v. BBE Marketing Inc.)에서 같은 법원이 밝힌 입장을 이어간 것임.\n\n명예훼손 부분이 특히 실무적임.\n명예훼손 표현을 재판 전에 막으려면 매우 높은 문턱을 넘어야 함.\n법원은 같은 내용을 '인격 요소 무단 이용'이라고 바꿔 불러서 이 문턱을 낮출 수 없다고 봤음.\n\n표현의 자유를 위한 선도 그었음.\n뉴스, 논평, 비평, 풍자, 패러디, 캐리커처, 팬 표현은 금지명령 대상이 아니라고 했음.\n반대로 유명해야만 보호받는 것도 아니라고 했음.\n일반인도 딥페이크 피해를 다툴 길이 있다는 의미로 읽힘.\n\n한계도 있음.\n피고 측이 적극적으로 다투지 않은 사건임.\n주장된 청구원인 하나하나에 대한 본안 판단은 아니라는 설명이 있음.\n다른 법원은 다르게 움직이고 있음.\n봄베이고등법원은 12월 17일 가수 슈레야 고샬에게 임시 금지명령을 내렸음.\n델리고등법원에서는 배우 마두리 딕시트 사건이 2027년 1월 7일 다시 열림.\n\n한국은 부정경쟁방지법과 민법으로 비슷한 문제를 다루고, 퍼블리시티 입법도 논의 중임.\n권리를 새로 묶을지, 기존 권리를 나눠 쓸지라는 고민은 같음.\n\n한 줄 정리: 딥페이크는 막되, '인격권'이라는 말 하나로 모든 것을 막을 수는 없다는 판결임.",
+ "sources": [
+  {
+   "label": "Lexology: Delhi HC Decrees Abhishek Sharma's Personality Rights Suit",
+   "url": "https://www.lexology.com/library/detail.aspx?g=db859a20-f43f-4018-9151-fa54473090c1"
+  },
+  {
+   "label": "MediaNama: 'Personality rights' not a single right, Delhi HC says",
+   "url": "https://www.medianama.com/2026/11/223-delhi-hc-rejects-omnibus-personality-rights-abhishek-sharma/"
+  },
+  {
+   "label": "Verdictum: Abhishek Sharma v. Ashok Kumar and others (2026:DHC:10534)",
+   "url": "https://www.verdictum.in/delhi-high-court/abhishek-sharma-v-ashok-kumar-and-others-2026dhc10534-personality-rights-1626680"
+  },
+  {
+   "label": "Bar & Bench: Delhi High Court flags challenges in adjudicating personality rights suits",
+   "url": "https://www.barandbench.com/news/in-cricketer-abhishek-sharmas-case-delhi-high-court-flags-challenges-in-adjudicating-personality-rights-suits"
+  },
+  {
+   "label": "LiveLawBiz: Personality Rights Not A Collective Concept For An Omnibus Injunction",
+   "url": "https://www.livelawbiz.com/personality-rights/personality-rights-not-a-collective-concept-that-can-be-met-with-omnibus-injunction-delhi-high-court-560269"
+  },
+  {
+   "label": "ANI: Delhi HC orders removal of Kriti Sanon deepfakes",
+   "url": "https://www.aninews.in/news/national/general-news/delhi-hc-orders-removal-of-kriti-sanon-deepfakes-impersonation-content-says-8216personality-rights8217-cannot-be-basis-for-omnibus-injunction20261104212633/"
+  }
+ ],
+ "updatedAt": "2026-12-28T23:43:31+00:00"
+}
