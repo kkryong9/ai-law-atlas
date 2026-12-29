@@ -1,58 +1,70 @@
 {
- "id": "us-four-states-frontier-ai-abnormally-dangerous",
- "region": "us",
- "type": "소송·판결",
- "status": "진행 중",
- "date": "2026-12-16",
- "title": "로드아일랜드·뉴멕시코·켄터키·뉴햄프셔주 v. OpenAI·Anthropic·Google·Meta·SpaceX 외 (고위험 AI '비정상적 위험 활동' 소송)",
- "forum": "미국 로드아일랜드연방지방법원 · 사건번호는 1:26-cv-00944로 보도됨(직접 확인 못함)",
- "summary": "미국 4개 주 법무장관이 2026년 12월 16일 OpenAI·Anthropic·Google·Meta·SpaceX와 중국의 Alibaba·DeepSeek·Moonshot AI·Z.ai를 로드아일랜드연방지방법원에 제소했다. 고위험 프런티어 AI의 개발·배포가 '비정상적으로 위험한 활동'이라며, 독립 검증 전까지 신규 모델의 학습·출시를 멈추라는 예비적 금지명령을 함께 신청했다. 금전 배상은 청구하지 않았다.",
- "body": "미국 4개 주 법무장관이 주요 AI 기업들을 상대로 고위험 AI 개발을 멈추라는 소송을 냈음.\n소장은 2026년 12월 16일 로드아일랜드연방지방법원에 접수됐다고 보도됐음.\n하루 전인 12월 15일로 적은 보도도 있으나, 주 법무장관실 보도자료와 다수 보도는 16일로 적었음.\n\n원고는 로드아일랜드(Peter Neronha), 뉴멕시코(Raúl Torrez), 켄터키(Russell Coleman), 뉴햄프셔(John Formella) 주 법무장관임.\n앞의 두 명은 민주당, 뒤의 두 명은 공화당 소속이어서 초당적 연합으로 소개됐음.\n한 보도는 루이지애나주도 참여했다고 전했으나, 로드아일랜드·뉴멕시코 보도자료는 4개 주만 적고 있음.\n\n피고는 OpenAI, Anthropic, Google(Alphabet), Meta, SpaceX 관련 법인과 중국의 Alibaba, DeepSeek, Moonshot AI, Z.ai임.\nSpaceX가 피고에 든 것은 xAI(Grok 개발사)가 SpaceX 산하 AI 법인으로 재편됐기 때문으로 보임.\n보도마다 피고 수를 9곳 또는 10곳으로 달리 적었음.\n\n핵심 법리는 '비정상적으로 위험한 활동(abnormally dangerous activity)'임.\n이는 다이너마이트 발파처럼 아무리 조심해도 위험을 없앨 수 없는 활동은 과실이 없어도 결과에 책임을 지게 하는 미국 불법행위법상 엄격책임 법리임.\n영국 보통법에서 나와 Restatement(미국법률협회가 판례를 정리한 해설서)에 정리된 오래된 법리임.\n주들은 충분한 시험과 독립적 제3자 평가 없이 고위험 AI를 개발·배포하는 것이 이에 해당한다는 확인판결을 구했다고 보도됐음.\n그 밖에 공적 불법방해(public nuisance), 과실(negligence), 연방 아동온라인개인정보보호법(COPPA) 위반도 청구원인으로 들었다고 함.\n\n구하는 것은 돈이 아니라 금지명령임.\n주들은 독립 감시인이 합리적으로 안전하다고 확인하기 전까지 새 고위험 '프런티어' 모델의 학습과 출시를 멈추라고 요구했음.\n소장과 함께 신속 심리를 구하는 예비적 금지명령(preliminary injunction) 신청도 냈음.\n예비적 금지명령은 본안 판결 전에 임시로 특정 행위를 막는 명령으로, 승소 가능성과 회복할 수 없는 손해 등을 소명해야 함.\n보도에 따르면 금지명령 신청은 중국 기업이 아니라 미국 기업 5곳을 겨냥했다고 함.\n이미 널리 쓰이는 상용 AI 서비스를 막으려는 것은 아니라고 주 법무장관실은 밝혔다고 보도됐음.\n신청은 AI 전문가·내부고발자 16명의 선서진술서로 뒷받침된다고 보도됐으나, 진술 내용은 확인하지 못했음.\n\n소장은 약 110쪽 분량이라고 보도됐음.\n사건번호를 1:26-cv-00944로 전한 보도가 있으나 법원 기록에서 직접 확인하지는 못했음.\n담당 판사는 확인하지 못했음.\n피고 기업들의 공식 대응은 확인하지 못했음.\n\n11월에는 비영리단체들이 비슷한 취지로 프런티어 AI 개발 중단을 청구한 바 있는데, 이번에는 주 정부가 직접 원고로 나섰다는 점이 다름.\n연방 행정명령 14365가 주 AI 규제의 연방 선점을 추진하는 상황에서, 주들이 입법이 아닌 보통법 소송으로 AI 개발 자체를 통제하려는 시도라는 점에서 주목됨.\n다만 법원이 '개발 중단'이라는 이례적 구제를 내릴지, 중국 기업에 대한 관할과 송달이 가능할지는 불확실함.\n\n요컨대 주 정부가 프런티어 AI 개발을 '다이너마이트 발파'와 같은 엄격책임 활동으로 보라고 법원에 요구한 첫 소송임.\n\n[2026-12-28 추가] 확인하지 못했던 선서진술서의 내용이 보도됐음.\n로이터 등은 예비적 금지명령 신청에 첨부된 전·현직 AI 연구자들의 진술을 전했음.\n진술인 수는 매체마다 다름.\n로이터는 7명, NPR은 10여 명 이상으로 적었음.\n선서진술서(declaration)는 거짓이면 위증 책임을 진다는 조건으로 내는 서면 진술임.\n\nOpenAI에 대한 진술이 있음.\n전 연구자들은 출시를 서두르려고 안전 검토가 약해졌다고 했음.\n한 진술인은 7월 허깅페이스 사고 조사가 기록의 약 10%만 봤다고 주장했음.\n내부 채널이 위험을 깊이 따지기보다 안전하다는 근거를 빨리 만드는 데 쓰였다는 진술도 있음.\nOpenAI는 이 설명이 업무를 완전히 잘못 묘사한 것이라고 반박했음.\n\n앤트로픽에 대한 진술도 있음.\n한 전 연구자는 Claude Opus 4 출시 직전에 보안 요건이 바뀌었고 회사가 이를 사소한 변경으로 설명했다고 했음.\n내부 안전 기준이 임시방편으로 버티고 있다고 CEO가 말했다는 진술도 보도됐음.\n앤트로픽은 개발을 서두르고 보안에 허점이 있었다는 주장을 다투고 있음.\n\n진술의 무게를 따질 때 볼 사정이 있음.\nOpenAI는 진술인 가운데 세 명을 올해 민감정보를 잘못 다뤘다는 이유로 해고했고, 당사자들은 이를 부인함.\n로이터는 주 법무장관들이 진술인을 어떻게 골랐는지 확인하지 못했고, 주장의 진위도 독자적으로 검증하지 못했다고 밝혔음.\n\n담당은 로드아일랜드연방지방법원 Mary S. McElroy 수석판사로 보도됐음.\n금지명령 심리 날짜는 공개된 것을 찾지 못했음.\n법원은 아직 아무 판단도 하지 않았음.",
- "sources": [
-  {
-   "label": "Rhode Island AG 보도자료: bipartisan coalition sue AI companies",
-   "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
-  },
-  {
-   "label": "New Mexico DOJ 보도자료: AG Torrez leads bipartisan lawsuit against major AI companies",
-   "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/"
-  },
-  {
-   "label": "Rhode Island AG: 소장(PDF)",
-   "url": "https://riag.ri.gov/media/9586/download"
-  },
-  {
-   "label": "The Record: States sue AI giants to halt development of new models",
-   "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models"
-  },
-  {
-   "label": "UPI: 4 state attorneys general sue U.S., Chinese AI companies",
-   "url": "https://www.upi.com/Top_News/US/2026/12/16/4-state-attorneys-general-sue-ai-companies/4111797445362"
-  },
-  {
-   "label": "SCMP: 4 US states sue American and Chinese AI firms over 'abnormally dangerous' activity",
-   "url": "https://www.scmp.com/tech/big-tech/article/3378375/us-states-sue-chinese-and-american-ai-firms-over-abnormally-dangerous-activity"
-  },
-  {
-   "label": "Transparency Coalition: Four states sue tech companies",
-   "url": "https://www.transparencycoalition.ai/news/four-states-sue-tech-companies-to-stop-real-and-imminent-threats-from-frontier-ai-models"
-  },
-  {
-   "label": "Reuters(Yahoo): Former OpenAI, Anthropic researchers detail effort to lower safety standards",
-   "url": "https://www.yahoo.com/news/us/articles/former-openai-anthropic-researchers-detail-170731112.html"
-  },
-  {
-   "label": "PPC Land: Former OpenAI and Anthropic staff swear safety rules bent before launches",
-   "url": "https://ppc.land/former-openai-and-anthropic-staff-swear-safety-rules-bent-before-launches/"
-  },
-  {
-   "label": "NPR: States sue OpenAI, Meta, Anthropic and Chinese AI giants",
-   "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
-  },
-  {
-   "label": "Captain Compliance: Former Researchers' Sworn Statements in the States' AI Lawsuit",
-   "url": "https://captaincompliance.com/news/former-ai-researchers-state-ag-frontier-ai-lawsuit-safety/"
-  }
- ],
- "updatedAt": "2026-12-28T23:43:31+00:00"
+  "id": "us-four-states-frontier-ai-abnormally-dangerous",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "진행 중",
+  "date": "2026-12-16",
+  "title": "로드아일랜드·뉴멕시코·켄터키·뉴햄프셔주 v. OpenAI·Anthropic·Google·Meta·SpaceX 외 (고위험 AI '비정상적 위험 활동' 소송)",
+  "forum": "미국 로드아일랜드연방지방법원 · 사건번호는 1:26-cv-00944로 보도됨(직접 확인 못함)",
+  "summary": "미국 4개 주 법무장관이 2026년 12월 16일 OpenAI·Anthropic·Google·Meta·SpaceX와 중국의 Alibaba·DeepSeek·Moonshot AI·Z.ai를 로드아일랜드연방지방법원에 제소했다. 고위험 프런티어 AI의 개발·배포가 '비정상적으로 위험한 활동'이라며, 독립 검증 전까지 신규 모델의 학습·출시를 멈추라는 예비적 금지명령을 함께 신청했다. 금전 배상은 청구하지 않았다. 금지명령 신청에 대한 피고 측 답변 기한은 12월 30일이다.",
+  "body": "미국 4개 주 법무장관이 주요 AI 기업들을 상대로 고위험 AI 개발을 멈추라는 소송을 냈음.\n소장은 2026년 12월 16일 로드아일랜드연방지방법원에 접수됐다고 보도됐음.\n하루 전인 12월 15일로 적은 보도도 있으나, 주 법무장관실 보도자료와 다수 보도는 16일로 적었음.\n\n원고는 로드아일랜드(Peter Neronha), 뉴멕시코(Raúl Torrez), 켄터키(Russell Coleman), 뉴햄프셔(John Formella) 주 법무장관임.\n앞의 두 명은 민주당, 뒤의 두 명은 공화당 소속이어서 초당적 연합으로 소개됐음.\n한 보도는 루이지애나주도 참여했다고 전했으나, 로드아일랜드·뉴멕시코 보도자료는 4개 주만 적고 있음.\n\n피고는 OpenAI, Anthropic, Google(Alphabet), Meta, SpaceX 관련 법인과 중국의 Alibaba, DeepSeek, Moonshot AI, Z.ai임.\nSpaceX가 피고에 든 것은 xAI(Grok 개발사)가 SpaceX 산하 AI 법인으로 재편됐기 때문으로 보임.\n보도마다 피고 수를 9곳 또는 10곳으로 달리 적었음.\n\n핵심 법리는 '비정상적으로 위험한 활동(abnormally dangerous activity)'임.\n이는 다이너마이트 발파처럼 아무리 조심해도 위험을 없앨 수 없는 활동은 과실이 없어도 결과에 책임을 지게 하는 미국 불법행위법상 엄격책임 법리임.\n영국 보통법에서 나와 Restatement(미국법률협회가 판례를 정리한 해설서)에 정리된 오래된 법리임.\n주들은 충분한 시험과 독립적 제3자 평가 없이 고위험 AI를 개발·배포하는 것이 이에 해당한다는 확인판결을 구했다고 보도됐음.\n그 밖에 공적 불법방해(public nuisance), 과실(negligence), 연방 아동온라인개인정보보호법(COPPA) 위반도 청구원인으로 들었다고 함.\n\n구하는 것은 돈이 아니라 금지명령임.\n주들은 독립 감시인이 합리적으로 안전하다고 확인하기 전까지 새 고위험 '프런티어' 모델의 학습과 출시를 멈추라고 요구했음.\n소장과 함께 신속 심리를 구하는 예비적 금지명령(preliminary injunction) 신청도 냈음.\n예비적 금지명령은 본안 판결 전에 임시로 특정 행위를 막는 명령으로, 승소 가능성과 회복할 수 없는 손해 등을 소명해야 함.\n보도에 따르면 금지명령 신청은 중국 기업이 아니라 미국 기업 5곳을 겨냥했다고 함.\n이미 널리 쓰이는 상용 AI 서비스를 막으려는 것은 아니라고 주 법무장관실은 밝혔다고 보도됐음.\n신청은 AI 전문가·내부고발자 16명의 선서진술서로 뒷받침된다고 보도됐으나, 진술 내용은 확인하지 못했음.\n\n소장은 약 110쪽 분량이라고 보도됐음.\n사건번호를 1:26-cv-00944로 전한 보도가 있으나 법원 기록에서 직접 확인하지는 못했음.\n담당 판사는 확인하지 못했음.\n피고 기업들의 공식 대응은 확인하지 못했음.\n\n11월에는 비영리단체들이 비슷한 취지로 프런티어 AI 개발 중단을 청구한 바 있는데, 이번에는 주 정부가 직접 원고로 나섰다는 점이 다름.\n연방 행정명령 14365가 주 AI 규제의 연방 선점을 추진하는 상황에서, 주들이 입법이 아닌 보통법 소송으로 AI 개발 자체를 통제하려는 시도라는 점에서 주목됨.\n다만 법원이 '개발 중단'이라는 이례적 구제를 내릴지, 중국 기업에 대한 관할과 송달이 가능할지는 불확실함.\n\n요컨대 주 정부가 프런티어 AI 개발을 '다이너마이트 발파'와 같은 엄격책임 활동으로 보라고 법원에 요구한 첫 소송임.\n\n[2026-12-28 추가] 확인하지 못했던 선서진술서의 내용이 보도됐음.\n로이터 등은 예비적 금지명령 신청에 첨부된 전·현직 AI 연구자들의 진술을 전했음.\n진술인 수는 매체마다 다름.\n로이터는 7명, NPR은 10여 명 이상으로 적었음.\n선서진술서(declaration)는 거짓이면 위증 책임을 진다는 조건으로 내는 서면 진술임.\n\nOpenAI에 대한 진술이 있음.\n전 연구자들은 출시를 서두르려고 안전 검토가 약해졌다고 했음.\n한 진술인은 7월 허깅페이스 사고 조사가 기록의 약 10%만 봤다고 주장했음.\n내부 채널이 위험을 깊이 따지기보다 안전하다는 근거를 빨리 만드는 데 쓰였다는 진술도 있음.\nOpenAI는 이 설명이 업무를 완전히 잘못 묘사한 것이라고 반박했음.\n\n앤트로픽에 대한 진술도 있음.\n한 전 연구자는 Claude Opus 4 출시 직전에 보안 요건이 바뀌었고 회사가 이를 사소한 변경으로 설명했다고 했음.\n내부 안전 기준이 임시방편으로 버티고 있다고 CEO가 말했다는 진술도 보도됐음.\n앤트로픽은 개발을 서두르고 보안에 허점이 있었다는 주장을 다투고 있음.\n\n진술의 무게를 따질 때 볼 사정이 있음.\nOpenAI는 진술인 가운데 세 명을 올해 민감정보를 잘못 다뤘다는 이유로 해고했고, 당사자들은 이를 부인함.\n로이터는 주 법무장관들이 진술인을 어떻게 골랐는지 확인하지 못했고, 주장의 진위도 독자적으로 검증하지 못했다고 밝혔음.\n\n담당은 로드아일랜드연방지방법원 Mary S. McElroy 수석판사로 보도됐음.\n금지명령 심리 날짜는 공개된 것을 찾지 못했음.\n법원은 아직 아무 판단도 하지 않았음.\n\n[2026-12-30 추가] 금지명령 신청에 대한 피고 측 답변 기한이 확인됐음.\n소송기록 사이트 CourtListener와 Justia는 이 신청에 대한 답변 기한을 2026년 12월 30일로 적고 있음.\n사건번호 1:26-cv-00944와 McElroy 수석판사 배당도 CourtListener에서 확인됐음.\n본소 답변서는 별개임.\n한 매체는 OpenAI, Anthropic, Google 등이 12월 21일 송달받아 2027년 1월 11일까지 답변서를 내야 한다고 전했음.\n기한 연장이나 사건 이송 신청이 있었는지는 확인하지 못했음.\n심리 날짜도 아직 찾지 못했음.\n주들은 증인 직접신문에만 약 14시간이 걸릴 것으로 예상했다고 함.\n피고 기업들이 낸 반대 서면도 찾지 못했음.",
+  "sources": [
+    {
+      "label": "Rhode Island AG 보도자료: bipartisan coalition sue AI companies",
+      "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+    },
+    {
+      "label": "New Mexico DOJ 보도자료: AG Torrez leads bipartisan lawsuit against major AI companies",
+      "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/"
+    },
+    {
+      "label": "Rhode Island AG: 소장(PDF)",
+      "url": "https://riag.ri.gov/media/9586/download"
+    },
+    {
+      "label": "The Record: States sue AI giants to halt development of new models",
+      "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models"
+    },
+    {
+      "label": "UPI: 4 state attorneys general sue U.S., Chinese AI companies",
+      "url": "https://www.upi.com/Top_News/US/2026/12/16/4-state-attorneys-general-sue-ai-companies/4111797445362"
+    },
+    {
+      "label": "SCMP: 4 US states sue American and Chinese AI firms over 'abnormally dangerous' activity",
+      "url": "https://www.scmp.com/tech/big-tech/article/3378375/us-states-sue-chinese-and-american-ai-firms-over-abnormally-dangerous-activity"
+    },
+    {
+      "label": "Transparency Coalition: Four states sue tech companies",
+      "url": "https://www.transparencycoalition.ai/news/four-states-sue-tech-companies-to-stop-real-and-imminent-threats-from-frontier-ai-models"
+    },
+    {
+      "label": "Reuters(Yahoo): Former OpenAI, Anthropic researchers detail effort to lower safety standards",
+      "url": "https://www.yahoo.com/news/us/articles/former-openai-anthropic-researchers-detail-170731112.html"
+    },
+    {
+      "label": "PPC Land: Former OpenAI and Anthropic staff swear safety rules bent before launches",
+      "url": "https://ppc.land/former-openai-and-anthropic-staff-swear-safety-rules-bent-before-launches/"
+    },
+    {
+      "label": "NPR: States sue OpenAI, Meta, Anthropic and Chinese AI giants",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+    },
+    {
+      "label": "Captain Compliance: Former Researchers' Sworn Statements in the States' AI Lawsuit",
+      "url": "https://captaincompliance.com/news/former-ai-researchers-state-ag-frontier-ai-lawsuit-safety/"
+    },
+    {
+      "label": "CourtListener 사건기록 (1:26-cv-00944)",
+      "url": "https://www.courtlistener.com/docket/75520540/state-of-rhode-island-v-openai-foundation/"
+    },
+    {
+      "label": "Justia 사건기록",
+      "url": "https://dockets.justia.com/docket/rhode-island/ridce/1:2026cv00944/63685"
+    },
+    {
+      "label": "QUE.com",
+      "url": "https://que.com/seven-ai-insiders-swear-openai-and-anthropic-bent-safety-rules-as-the-states-bid-to-halt-frontier-ai-reaches-its-first-deadline/"
+    }
+  ],
+  "updatedAt": "2026-12-29T23:42:18+00:00"
 }

@@ -1,0 +1,34 @@
+{
+  "id": "us-acus-genai-agency-adjudication-comments",
+  "region": "us",
+  "type": "정책·지침",
+  "status": "진행 중",
+  "date": "2026-11-19",
+  "title": "미국 행정회의(ACUS), 연방기관 심판의 생성형 AI 사용 정책 의견수렴 ('AI 사용 공개 의무' 등)",
+  "forum": "미국 행정회의(Administrative Conference of the United States) · 91 FR 74534",
+  "summary": "미국 행정회의(ACUS)가 2026년 11월 19일 연방기관 심판절차에서 생성형 AI를 어떻게 쓸지 의견을 받기 시작했다. 심판관과 당사자·대리인 모두가 대상이며, AI 사용 공개나 정확성 인증을 요구할지 묻는다. 마감은 2027년 1월 19일이고 결과는 모범관행 권고로 이어질 예정이다.",
+  "body": "미국 연방기관의 심판에서 AI를 어디까지 쓸 수 있는지 기준을 만드는 작업이 시작됐음.\n행정회의(ACUS)가 2026년 11월 19일 연방관보에 의견수렴 공고를 냈음.\n마감은 2027년 1월 19일 동부시간 오전 10시임.\n\nACUS는 행정절차 개선을 연구하고 권고하는 독립 연방기관임.\n권고에 강제력은 없지만 각 기관이 규칙을 만들 때 참고하는 경우가 많음.\n\n여기서 말하는 심판(adjudication)은 법원 재판이 아님.\n연방기관이 개별 사건에서 당사자의 권리나 의무를 정하는 절차임.\n이민, 사회보장급여, 특허심판 같은 것이 대표적임.\n한국으로 치면 행정심판이나 특허심판원 절차를 떠올리면 됨.\n\n공고의 용어가 낯섦.\n공고는 '생성형 초지능(generative super intelligence)'이라고 쓰면서, 종전에 생성형 AI라고 부르던 것이라고 설명함.\n기술이 달라진 것이 아니라 부르는 이름이 바뀐 것임.\n\n대상은 양쪽 모두임.\n심판관과 기관 직원이 AI를 쓰는 경우가 들어감.\n당사자와 대리인, 그 밖의 참여자가 쓰는 경우도 들어감.\n\n배경에는 허위 인용이 있음.\n공고는 당사자와 대리인이 존재하지 않는 법적 근거를 인용하거나 내용을 잘못 전한 사례가 널리 알려졌다고 적었음.\n일부 기관의 심판관은 이미 AI를 언제 어떻게 썼는지 밝히라고 요구하고 있다고 함.\n\n그래서 묻는 질문도 구체적임.\nAI 사용을 공개하게 할 것인지 물음.\n공개까지는 아니어도 내용의 정확성을 검토했다는 인증을 요구할 것인지 물음.\n부적절하게 썼을 때 어떤 결과를 지울지도 물음.\n\n이미 의견이 들어오고 있음.\n12월 22일자 한 엔지니어의 의견서는 '정확성을 확인했음'이라는 문구만으로는 모호하다고 지적했음.\n인용한 근거가 실제로 있는지, 그 근거가 서면의 주장을 뒷받침하는지를 나눠 인증하게 하자는 제안임.\n이는 개인 의견일 뿐 ACUS의 입장은 아님.\n\n아직 권고안은 나오지 않았음.\n심판관의 AI 사용을 어디까지 허용할지에 대한 ACUS의 견해도 확인하지 못했음.\n공고 원문은 직접 열지 못했고, 검색에 나온 관보와 ACUS 페이지의 발췌로 확인했음.\n\n미국 특허심판이나 이민 절차를 대리인에게 맡기는 한국 기업이라면 앞으로 AI 사용 공개나 인증 요구가 늘 수 있음을 염두에 둘 만함.\n\n법원에서 시작된 'AI로 쓴 서면' 문제가 행정심판의 규칙 만들기로 넘어왔음.",
+  "sources": [
+    {
+      "label": "연방관보 공고",
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23539/policies-on-the-use-of-generative-super-intelligence-in-agency-adjudication-request-for-comments"
+    },
+    {
+      "label": "ACUS 보도자료",
+      "url": "https://www.acus.gov/article/acus-requests-public-input-use-generative-super-intelligence-agency-adjudication"
+    },
+    {
+      "label": "ACUS 프로젝트 페이지",
+      "url": "https://www.acus.gov/projects/policies-use-generative-super-intelligence-agency-adjudication"
+    },
+    {
+      "label": "AILA",
+      "url": "https://www.aila.org/library/acus-91-fr-74534-11-19-26"
+    },
+    {
+      "label": "Brent Thompson 의견서 (2026-12-22)",
+      "url": "https://www.acus.gov/sites/default/files/documents/GenSI%20Comment%20from%C2%A0Brent%20Thompson%202026.12.22.pdf"
+    }
+  ],
+  "updatedAt": "2026-12-29T23:42:18+00:00"
+}

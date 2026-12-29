@@ -1,0 +1,34 @@
+{
+  "id": "other-brazil-ai-bill-pl2338-postponed",
+  "region": "other",
+  "type": "입법·규제",
+  "status": "계류",
+  "date": "2026-12-21",
+  "title": "브라질 AI 기본법안(PL 2338/2023), 하원 표결 2027년 2월로 연기",
+  "forum": "브라질 하원(Câmara dos Deputados) · PL 2338/2023",
+  "summary": "브라질 하원이 2026년 12월 21일 AI 기본법안 표결을 2027년 2월로 미뤘다. 새 수정안은 위험도별 규제와 함께 AI 학습에 쓰인 저작물 권리자에 대한 보상, 위반 건당 최대 5,000만 헤알의 과징금을 담은 것으로 보도됐다. 수정안이 통과되면 상원으로 돌아간다.",
+  "body": "브라질의 AI 기본법이 연내 통과를 코앞에 두고 해를 넘겼음.\n하원은 2026년 12월 21일 법안 표결을 2027년 2월로 미루기로 했음.\n우구 모타(Hugo Motta) 하원의장이 원내대표 회의 뒤 발표했다고 보도됐음.\n2월 첫째 주에 안건으로 올릴 예정이라고 함.\n\n법안 번호는 PL 2338/2023임.\n상원은 2024년 12월에 이미 통과시켰음.\n그 뒤 하원으로 넘어와 2년 가까이 논의됐음.\n하원 보고위원은 PP(Progressistas)당 소속 아기나우두 히베이루(Aguinaldo Ribeiro) 의원임.\n브라질에서는 보고위원이 법안의 수정안을 써서 표결에 부치므로 영향력이 큼.\n\n히베이루 의원은 새 수정안을 내놓았음.\n뼈대는 EU AI Act와 비슷한 위험도별 규제임.\n위험한 용도는 금지하고 고위험 시스템에는 별도 의무를 지움.\n\n한국 기업이 볼 대목은 두 가지임.\n하나는 저작권임.\n수정안은 AI 학습에 쓴 콘텐츠의 저작자에게 개발사가 대가를 지급하도록 한다고 보도됐음.\n미국은 공정이용으로 다투고 EU는 권리자의 거부권을 인정하는 방식인데, 보상을 법에 적는 쪽이라 결이 다름.\n다른 하나는 제재임.\n위반 한 건에 최대 5,000만 헤알의 과징금이 가능하다고 하원 라디오가 전했음.\n\n미룬 이유는 합의 부족임.\n기술업계 단체 Brasscom은 수정안을 검토할 시간이 부족하다고 했음.\n기업 단체 52곳이 시간을 더 달라고 요청했다고 보도됐음.\n준법 비용이 커지고 제재가 과하다는 비판도 나왔음.\n여러 주의 당선증 교부 행사 때문에 앞서 잡힌 표결 일정이 밀렸다는 보도도 있음.\n시민사회 쪽 매체는 업계 압박에 밀렸다고 평가했음.\n\n절차에 관한 약속도 있었다고 함.\n최종안은 표결 일주일 전까지 배포하고, 표결은 의원별 찬반이 남는 기명 방식으로 하기로 했다고 보도됐음.\n히베이루 의원은 의견을 더 받아 새 버전을 내겠다고 했음.\n지금 알려진 조문은 바뀔 수 있다는 뜻임.\n\n하원이 고친 채 통과시키면 법안은 상원으로 돌아감.\n2월에 하원을 넘어도 바로 시행되는 것은 아님.\n수정안 원문은 직접 읽지 못했고, 위 내용은 하원 공식 매체와 현지 언론의 보도를 검색으로 확인한 것임.\n고위험의 정의와 감독기관, 시행 시기는 확인하지 못했음.\n\n브라질은 AI 학습 보상을 법으로 정할지 2월에 결정하게 됨.",
+  "sources": [
+    {
+      "label": "Correio Braziliense (표결 연기)",
+      "url": "https://www.correiobraziliense.com.br/politica/2026/12/7558117-ia-camara-adia-votacao-do-marco-legal-da-inteligencia-artificial.html"
+    },
+    {
+      "label": "Correio Braziliense (히베이루 의원)",
+      "url": "https://www.correiobraziliense.com.br/politica/2026/12/7557827-votacao-do-marco-da-ia-fica-para-fevereiro-diz-aguinaldo-ribeiro.html"
+    },
+    {
+      "label": "Brasil de Fato",
+      "url": "https://www.brasildefato.com.br/2026/12/21/sob-pressao-de-setores-empresariais-camara-adia-votacao-de-marco-regulatorio-da-inteligencia-artificial-para-2027/"
+    },
+    {
+      "label": "브라질 하원 뉴스",
+      "url": "https://www.camara.leg.br/noticias/1331756-camara-pode-votar-hoje-projeto-que-institui-a-lei-geral-de-inteligencia-artificial"
+    },
+    {
+      "label": "브라질 하원 라디오",
+      "url": "https://www.camara.leg.br/radio/radioagencia"
+    }
+  ],
+  "updatedAt": "2026-12-29T23:42:18+00:00"
+}
