@@ -1,0 +1,38 @@
+{
+  "id": "other-india-delhi-hc-akasa-judge-in-the-loop",
+  "region": "other",
+  "type": "소송·판결",
+  "status": "결정·판결",
+  "date": "2026-12-16",
+  "title": "SNV Aviation Pvt Ltd v. ABS Tour and Travels (인도 델리고등법원, 'AI로 쓴 듯한' 1심 판결 취소·'Judge-in-the-Loop' 의무 선언)",
+  "forum": "인도 델리고등법원 · RFA(COMM) 284/2026 · 2026:DHC:11912-DB",
+  "summary": "델리고등법원이 Akasa Air 운영사에 약 1,088만 루피를 물린 상사법원 판결을 취소했다. 1심이 같은 대법원 판례를 정반대 취지로 인용해, 검증 없이 AI 요약을 쓴 것으로 보인다는 이유다. 판사가 AI를 쓸 수는 있지만 검증과 판단은 판사가 직접 해야 한다는 'Judge-in-the-Loop' 원칙을 의무라고 선언했다.",
+  "body": "인도 델리고등법원이 AI로 쓴 것으로 보이는 1심 판결을 취소했음.\n사건은 SNV Aviation Pvt Ltd v. ABS Tour and Travels임.\n판결일은 2026년 12월 16일, 공개일은 12월 29일로 보도됐음.\n12월 29일을 판결일로 적은 매체도 있음.\nPrathiba M. Singh 판사와 Dinesh Bhatt 판사의 합의부가 판단했음.\n\nSNV Aviation은 인도 저비용 항공사 Akasa Air의 운영사임.\n상대방 ABS Tour and Travels는 여행사임.\n여행사는 2023~24년 연말 성수기 델리-고아 노선 좌석 640석을 예약했다고 함.\n이 거래가 틀어지면서 손해배상 소송이 됐음.\n델리 사켓의 상사법원은 2026년 2월 24일 항공사에 1,088만 루피를 지급하라고 판결했음.\n\n항공사는 항소하면서 판결문 자체를 문제 삼았음.\n1심이 인용한 대법원 판례의 내용이 앞뒤가 맞지 않는다는 것임.\n같은 판례를 한 곳에서는 이런 취지로, 다른 곳에서는 정반대 취지로 인용했다고 함.\n고등법원은 앞서 봄에 판결 집행을 멈추면서도 AI 사용이 의심된다는 인상을 밝힌 바 있음.\n\n고등법원은 두 가지 이유로 판결을 취소했음.\n첫째, AI가 만든 판례 요약을 확인하지 않고 쓴 것으로 보인다고 했음.\n이런 판결은 판사가 제대로 숙고한 결과로 볼 수 없다는 것임.\n탐지 프로그램을 돌린 것은 아니고, 모순된 인용에서 추론한 것임.\n어떤 AI 도구가 쓰였는지는 판결에 나오지 않는다고 보도됐음.\n\n둘째, 손해배상 계산도 틀렸다고 봤음.\n1심이 인정한 금액은 잃어버린 이익이 아니라 항공권 판매로 기대한 매출에 가까웠다는 것임.\n계약 위반이 인정되더라도 실제 손해를 입증해야 한다고 했음.\n\n판결의 핵심은 'Judge-in-the-Loop'라는 말임.\nAI 분야에는 중요한 결정에 사람이 개입해야 한다는 'Human-in-the-Loop' 원칙이 있음.\n법원은 이를 재판에 옮겨 판사가 반드시 개입해야 한다고 했고, 이것이 의무라고 선언했음.\n판사가 조사나 초안 작성에 AI를 쓰는 것까지 금지하지는 않았음.\n다만 서명하기 전에 세부까지 확인해야 하고, 판단은 오로지 판사의 몫이라고 했음.\n당사자의 서면을 공개형 AI 서비스에 올리는 것도 경계했음.\n\n사건은 다른 상사법원으로 돌아가 최종변론부터 다시 진행됨.\n추가 증거는 받지 않는다고 함.\n당사자들은 2027년 1월 12일 새 재판부에 출석해야 함.\n항공사가 맡긴 200만 루피는 최종 결과가 나올 때까지 그대로 묶임.\n\n남은 불확실성도 있음.\n'의무'라는 선언이 델리의 모든 하급심에 어떤 절차로 적용될지는 분명하지 않음.\n확인된 것은 판결문을 사켓 지방법원장에게 보내 따르게 하라는 지시임.\n델리 전체 하급심에 전달됐다는 보도는 한 매체에서만 봤음.\n판결문 원문은 직접 읽지 못했고, 현지 법률 매체 보도로 확인했음.\n\n지금까지 AI 허위 인용은 주로 변호사의 문제였는데, 이제 판결문도 같은 이유로 취소될 수 있음을 보여 준 사건임.",
+  "sources": [
+    {
+      "label": "Verdictum",
+      "url": "https://www.verdictum.in/delhi-high-court/2026-dhc-11912-db-snv-aviation-v-abs-tour-and-travels-1628715"
+    },
+    {
+      "label": "LiveLaw",
+      "url": "https://www.livelaw.in/high-court/delhi-high-court/judge-in-the-loop-is-mandatory-delhi-high-court-says-judges-cannot-abdicate-responsibility-of-verifying-ai-assisted-judgments-564389"
+    },
+    {
+      "label": "Bar and Bench",
+      "url": "https://www.barandbench.com/news/litigation/delhi-high-court-sets-aside-108-crore-decree-against-akasa-air-after-trial-court-used-ai"
+    },
+    {
+      "label": "LawBeat",
+      "url": "https://lawbeat.in/news-updates/delhi-hc-sets-aside-akasa-air-decree-ai-use-judgment-1665670"
+    },
+    {
+      "label": "SCC Online (2026년 5월 집행정지)",
+      "url": "https://www.scconline.com/blog/post/2026/05/07/delhi-hc-stays-108-crore-decree-in-akasa-air-dispute/"
+    },
+    {
+      "label": "CASRAI",
+      "url": "https://casrai.org/news/delhi-high-court-ai-written-judgment-set-aside-judge-in-the-loop-2026"
+    }
+  ],
+  "updatedAt": "2026-12-30T23:42:36+00:00"
+}

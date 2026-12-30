@@ -1,0 +1,34 @@
+{
+  "id": "us-wise-music-suno",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "진행 중",
+  "date": "2026-12-18",
+  "title": "Music Sales Corp. (Wise Music) v. Suno, Inc. (AI 음악 서비스의 가사·악곡 학습, 최대 5억 4,760만 달러 청구)",
+  "forum": "미국 캘리포니아북부연방지방법원 · No. 4:26-cv-16450",
+  "summary": "음악 출판사 Wise Music 계열 6개사가 2026년 12월 18일 AI 음악 생성 서비스 Suno를 제소했다. 등록 저작물 3,071곡을 무단으로 학습에 쓰고 스트리밍 사이트의 접근통제를 우회했다는 주장이다. 같은 날 낸 Anthropic 소송과 별개 사건이며, 청구액은 최대 5억 4,763만 2,500달러다.",
+  "body": "음악 출판사 Wise Music이 AI 음악 생성 서비스 Suno를 제소했음.\n2026년 12월 18일 캘리포니아북부연방지방법원에 소장을 냈음.\n사건번호는 Justia 기준 4:26-cv-16450임.\n같은 날 Anthropic을 상대로 낸 가사 학습 소송과는 별개 사건임.\n\n원고는 Music Sales Corporation 등 Wise Music 계열 6개사임.\n음악 출판사는 녹음된 음원이 아니라 곡과 가사의 저작권을 관리하는 회사임.\n'Tainted Love', 'The Twist' 같은 곡이 목록에 있음.\n피고 Suno는 문장을 넣으면 노래를 만들어 주는 서비스임.\n\n이 구분이 왜 중요하냐면 권리가 따로 있기 때문임.\n미국에서 노래 한 곡에는 녹음물 저작권과 악곡(가사 포함) 저작권이 각각 붙음.\nUMG와 Sony가 매사추세츠에서 Suno와 다투는 사건은 녹음물 쪽임.\n이번 사건은 악곡과 가사 쪽임.\n음반사와 합의하더라도 출판사 문제가 남는다는 뜻임.\n\n주장은 크게 네 갈래임.\n첫째, 등록된 저작물 3,071곡을 허락 없이 모델 학습에 썼다는 것임.\n둘째, 결과물에 가사가 그대로 나온다는 것임.\n소장은 원고 저작물을 재현했다는 Suno 결과물 61개를 들었다고 보도됐음.\n'Walking in the Air'는 한 줄만 빼고 가사가 모두 나왔다고 함.\n\n셋째, 접근통제를 우회했다는 것임.\nBright Data라는 업체의 프록시와 도구로 YouTube 등에서 음원을 긁어 왔다는 주장임.\n프록시는 접속자의 위치와 신원을 바꿔 차단을 피하는 데 쓰이는 중계 서버임.\n미국 저작권법(DMCA)은 복제와 별도로 기술적 보호조치를 뚫는 행위를 금지함.\n학습이 공정이용이라고 인정되더라도 우회 책임은 따로 다툴 수 있어 원고들이 자주 붙이는 청구임.\n넷째, 저작자 표시 같은 저작권관리정보를 지웠다는 것임.\n\n고의를 보이려는 사정도 적었음.\n2026년 9월 BMG가 라이선스 협의를 위해 Suno에 Wise를 소개했다고 함.\nSuno는 BMG의 메일에도, Wise의 후속 메일에도 답하지 않았다는 것이 원고 주장임.\n\n청구액은 최대 5억 4,763만 2,500달러임.\n저작권 침해 부분이 4억 6,065만 달러임.\n고의 침해 때의 법정손해배상 상한인 곡당 15만 달러를 3,071곡에 곱한 숫자임.\n나머지는 두 가지 DMCA 청구로 790만 7,500달러와 7,907만 5,000달러임.\n상한을 모두 인정받는다고 가정한 금액이므로 예상 배상액으로 읽으면 안 됨.\n무단 사본의 폐기도 함께 구했음.\n\n아직 판단은 없음.\nSuno의 답변이나 공식 입장은 찾지 못했음.\n담당 판사는 보도가 엇갈려 확인하지 못했음.\n같은 법원에는 다른 악곡 권리자들의 Suno 소송도 여러 건 걸려 있음.\n소장 원문은 직접 읽지 못했고, 사건 정보와 언론 보도로 확인했음.\n\nAI 음악 서비스는 음반사와 출판사 양쪽에서 따로 허락을 받아야 한다는 점을 다시 보여 주는 소송임.",
+  "sources": [
+    {
+      "label": "Justia 사건 정보",
+      "url": "https://dockets.justia.com/docket/california/candce/4:2026cv16450/487262"
+    },
+    {
+      "label": "Digital Music News",
+      "url": "https://www.digitalmusicnews.com/2026/12/20/wise-music-group-suno-anthropic-lawsuit/"
+    },
+    {
+      "label": "PPC Land",
+      "url": "https://ppc.land/wise-music-sues-anthropic-and-suno-seeking-up-to-875m-for-songs/"
+    },
+    {
+      "label": "The Inference",
+      "url": "https://theinference.org/article/wise-music-sues-suno-for-547-6-million-over-3-071-songs-after-three-ignored-license-emails"
+    },
+    {
+      "label": "Muzer",
+      "url": "https://muzer.ai/news/wise-music-sues-suno-anthropic-statutory-damages"
+    }
+  ],
+  "updatedAt": "2026-12-30T23:42:36+00:00"
+}

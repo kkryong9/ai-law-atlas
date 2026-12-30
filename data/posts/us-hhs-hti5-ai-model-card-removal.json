@@ -1,0 +1,38 @@
+{
+  "id": "us-hhs-hti5-ai-model-card-removal",
+  "region": "us",
+  "type": "입법·규제",
+  "status": "제정·시행",
+  "date": "2026-12-28",
+  "title": "미국 보건복지부 HTI-5 최종규칙 시행: 전자의무기록 속 AI의 '모델 카드' 공개 의무 폐지",
+  "forum": "미국 보건복지부(HHS) 산하 ONC · 91 FR 67916 · 45 CFR 170.315(b)(11)",
+  "summary": "전자의무기록에 들어간 예측형 AI의 정보를 '모델 카드'로 보여 주게 했던 연방 인증 요건이 2026년 12월 28일 없어졌다. 위험관리 요건도 함께 삭제됐다. 병원협회는 환자 안전에 중요한 정보라며 반대했고, 앞으로 병원이 계약으로 정보를 확보해야 한다는 지적이 나온다.",
+  "body": "미국 연방정부가 의료 AI의 '모델 카드' 공개 의무를 없앴음.\n근거는 HTI-5라는 최종규칙임.\n2026년 10월 28일 연방관보에 실렸고(91 FR 67916), AI 관련 부분은 12월 28일 효력이 생겼음.\n\n규칙을 만든 곳은 보건복지부 산하 ONC임.\n의료정보기술 정책을 맡아 전자의무기록 소프트웨어의 인증 기준을 정하는 기관임.\n인증은 원칙적으로 자율이지만, 미국 병원이 연방 의료보험 관련 제도에서 불이익을 피하려면 인증 제품을 쓸 필요가 있음.\n그래서 인증 기준이 사실상 규제처럼 작동함.\n\n모델 카드는 AI의 성분표 같은 것임.\n어떤 데이터로 학습했는지, 무엇에 쓰라고 만든 것인지, 어떤 한계가 있는지를 적음.\n이전 규칙인 HTI-1은 의사의 판단을 돕는 예측형 AI에 이런 정보를 보여 주게 했음.\n패혈증 위험을 미리 알려 주는 기능이 대표적인 예임.\n\n이번에 없어진 것은 세 가지임.\n첫째, AI의 출처와 특성 정보(source attributes)를 제공하는 요건임.\n둘째, 이용자가 그 정보를 열람하고 수정할 수 있게 하는 요건임.\n셋째, 예측형 AI에 대한 위험관리 요건임.\n의사결정 지원 기능에 대한 인증 기준 자체가 사라진 것은 아님.\n규칙 전체로는 인증 기준 60개 중 14개가 삭제되고 7개가 고쳐졌음.\n당초 제안은 34개를 없애는 것이었으니 폭은 줄었음.\n\nONC는 부담을 줄이고 의료 AI 혁신을 촉진하기 위해서라고 설명했음.\n정보가 필요하면 개발사에 직접 물어보라고도 했음.\n\n반대도 컸음.\n미국병원협회(AHA)는 모델 카드가 AI 정보를 제공하는 몇 안 되는 투명성 기준이라고 했음.\nAI에 대한 신뢰와 환자 안전에 매우 중요하다는 의견임.\n로펌 Reed Smith는 의견을 낸 쪽 대다수가 이 삭제에 반대했다고 전했음.\n\n실무적으로는 검증 부담이 병원으로 옮겨감.\n병원은 개발사와의 계약에 정보 제공 조항을 넣어야 함.\n일부 대형 업체는 자체 투명성 도구를 유지하겠다고 했다고 보도됐음.\n\n다른 의무까지 사라진 것은 아님.\n연방 지원금을 받는 의료기관은 45 CFR 92.210에 따라 환자 진료용 의사결정 도구의 차별 위험을 확인하고 줄이도록 합리적으로 노력해야 함.\n정보 공개 의무는 없어졌는데 차별 방지 의무는 남아 병원이 양쪽 사이에 낀 모양임.\n주법상 의료 AI 규제도 따로 살펴야 함.\n\n일부 조항은 2027년 1월 1일부터 효력이 생긴다고 설명됨.\n한 업체 자료는 시행일을 다르게 적었으나 관보 일자를 인용한 다수 자료를 따랐음.\n관보 원문은 직접 읽지 못했고, 로펌 해설과 업계 자료로 확인했음.\n\n투명성은 이제 규제가 아니라 계약으로 확보해야 하는 항목이 됐음.",
+  "sources": [
+    {
+      "label": "Akin Gump",
+      "url": "https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/onc-issues-hti-5-final-rule-removing-model-card-and-risk-management-requirements-for-predictive-decision-support-interventions"
+    },
+    {
+      "label": "Holland & Knight",
+      "url": "https://www.hklaw.com/en/insights/publications/2026/10/hti5-promotes-deregulatory-certification-actions"
+    },
+    {
+      "label": "미국병원협회(AHA)",
+      "url": "https://www.aha.org/news/headline/2026-10-26-onc-finalizes-certain-deregulatory-actions-related-health-data-technology-interoperability"
+    },
+    {
+      "label": "Health Law & Policy",
+      "url": "https://www.healthlawpolicy.org/2026/11/23/hti-5-final-rule-deregulation-of-ai-model-cards/"
+    },
+    {
+      "label": "Lexology",
+      "url": "https://www.lexology.com/library/detail.aspx?g=5f64b28f-3a80-4f88-9497-0109e4fed1ab"
+    },
+    {
+      "label": "Medical Daily",
+      "url": "https://www.medicaldaily.com/federal-ai-transparency-rules-health-records-hti-5-480729"
+    }
+  ],
+  "updatedAt": "2026-12-30T23:42:36+00:00"
+}

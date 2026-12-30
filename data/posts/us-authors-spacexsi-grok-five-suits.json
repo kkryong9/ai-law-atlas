@@ -1,0 +1,26 @@
+{
+  "id": "us-authors-spacexsi-grok-five-suits",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "진행 중",
+  "date": "2026-12-22",
+  "title": "Levine v. SpaceX Super Intelligence Corp. 외 (작가 280여 명, Grok 도서 학습에 저작권 소송 5건 동시 제기)",
+  "forum": "미국 캘리포니아북부연방지방법원 · No. 3:26-cv-16794 (Levine 사건)",
+  "summary": "작가 280여 명이 2026년 12월 22일 xAI의 후신인 SpaceX Super Intelligence를 상대로 저작권 소송 5건을 한꺼번에 냈다고 보도됐다. 해적판 도서와 무단 스캔본으로 Grok을 학습시켰다는 주장이다. 집단소송이 아니라 여러 명이 이름을 올린 개별 소송 묶음으로 보이며, 법원 판단은 아직 없다.",
+  "body": "작가들이 Grok 개발사를 상대로 저작권 소송을 무더기로 냈음.\n2026년 12월 22일 하루에 5건이 제기됐다고 보도됐음.\n원고는 모두 합쳐 280명이 넘는다고 함.\nAI 저작권 소송을 집계하는 전문 블로그 ChatGPT Is Eating the World가 전한 내용임.\n\n피고는 SpaceX Super Intelligence 법인들임.\nGrok을 만든 xAI의 후신임.\n\n사건 정보 사이트에서 확인되는 같은 날짜의 사건으로는 Levine et al v. SpaceX Super Intelligence Corp. et al이 있음.\n사건번호는 3:26-cv-16794이고 캘리포니아북부연방지방법원에 있음.\n제소일과 피고, 원고 측 로펌이 겹쳐 5건 중 하나로 보임.\nPaul Levine, 언어학자 Ray Jackendoff, Renee DiResta 등이 원고로 올라 있음.\n작가뿐 아니라 출판사도 원고에 있음.\n\n또 하나는 Sheard et al. v. SpaceX Super Intelligence Corp. et al.임.\n한 집계는 사건번호를 3:26-cv-16741로 적었으나 법원 기록으로 확인하지는 못했음.\n나머지 3건의 사건명과 번호도 확인하지 못했음.\n\n주장은 Sheard 사건 보도로 윤곽을 알 수 있음.\n첫째, 이른바 그림자 도서관에서 책을 내려받아 Grok을 학습시켰다는 것임.\n그림자 도서관은 LibGen처럼 책을 무단으로 모아 배포하는 사이트를 말함.\n둘째, 종이책을 대량으로 사서 허락 없이 스캔했다는 것임.\n셋째, 출처를 감추려고 저작권관리정보를 지웠다는 것임.\n\n눈여겨볼 점은 소송의 형식임.\n미국에는 소수가 전체를 대표하는 집단소송(class action)이 있음.\n이번에는 작가들이 직접 이름을 올려 여러 사건으로 나눠 낸 것으로 보임.\n집단소송에서 합의하면 작품당 금액이 일률적으로 정해지기 쉬움.\n개별 소송에서는 작품마다 법정손해배상을 따로 주장할 수 있음.\n고의 침해라면 작품당 최대 15만 달러까지 가능함.\nBartz v. Anthropic 합의에서 빠져나온 작가들이 따로 낸 소송과 비슷한 흐름임.\n\n책을 얻은 경로를 앞세우는 이유도 같은 사건에 있음.\nBartz 사건 법원은 산 책으로 학습한 것은 공정이용이라고 봤지만 해적판을 받아 보관한 것은 달리 봤음.\n공정이용은 일정한 요건에서 무단 이용을 허용하는 미국 저작권법상 항변임.\n다만 종이책을 사서 스캔한 행위는 그 사건에서 공정이용 쪽으로 판단됐으므로, 이번 원고들의 두 번째 주장은 더 어려운 싸움이 될 수 있음.\n\n같은 피고는 이미 여러 건을 안고 있음.\nNew York Times가 12월 7일, Skyhorse Publishing이 12월 11일 같은 법원에 소송을 냈음.\n사건이 한 판사에게 모일지는 아직 알 수 없음.\n피고의 답변이나 법원 판단도 없음.\n소장 원문은 직접 읽지 못했고, 사건 정보 사이트와 전문 블로그, 뉴스레터로 확인했음.\n\nGrok 학습 데이터 문제가 대형 권리자에서 개별 작가 수백 명으로 번졌음.",
+  "sources": [
+    {
+      "label": "Justia 사건 정보 (Levine)",
+      "url": "https://dockets.justia.com/docket/california/candce/3:2026cv16794/487707"
+    },
+    {
+      "label": "ChatGPT Is Eating the World",
+      "url": "https://chatgptiseatingtheworld.com/2026/12/23/elon-musks-spacex-super-intelligence-slammed-with-5-copyright-suits-for-280-plus-book-authors-stris-maher-ties-for-lead-in-filing-ai-copyright-suits/"
+    },
+    {
+      "label": "ICYMI by Thelonious (Sheard 소장 소개)",
+      "url": "https://icymithelonious.substack.com/p/the-year-ended-without-a-signature"
+    }
+  ],
+  "updatedAt": "2026-12-30T23:42:36+00:00"
+}

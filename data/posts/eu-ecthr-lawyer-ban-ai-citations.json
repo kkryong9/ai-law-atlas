@@ -1,0 +1,34 @@
+{
+  "id": "eu-ecthr-lawyer-ban-ai-citations",
+  "region": "eu",
+  "type": "집행·조사",
+  "status": "결정·판결",
+  "date": "2026-11-13",
+  "title": "유럽인권재판소, AI가 지어낸 판례를 낸 루마니아 변호사에 2년간 대리 금지",
+  "forum": "유럽인권재판소(ECtHR) · 재판소 규칙 Rule 44D",
+  "summary": "유럽인권재판소장이 2026년 11월 13일 루마니아 변호사 1명에게 2년간 재판소 사건 대리를 금지했다. AI로 쓴 의견서에 존재하지 않는 판례와 허위 문단이 반복해서 들어갔기 때문이다. AI 사용 자체가 아니라 확인하지 않은 점을 문제 삼은 결정이다.",
+  "body": "유럽인권재판소가 AI 허위 판례를 낸 변호사의 대리를 2년간 금지했음.\n재판소장이 2026년 11월 13일 결정했고, 11월 18일 보도자료로 공개됐음.\n이번 주에 나온 소식은 아니지만 이 사이트에서 다룬 적이 없고 의미가 커서 정리함.\n\n유럽인권재판소(ECtHR)는 프랑스 스트라스부르에 있음.\n유럽인권협약을 어긴 국가를 상대로 개인이 제소하는 법원임.\nEU 기관이 아니라 유럽평의회 소속이고, EU 사법재판소와는 다른 법원임.\n\n대상은 루마니아 변호사 1명임.\n재판소는 변호사와 신청인의 이름, 사건명을 공개하지 않았다고 보도됐음.\n사건번호도 확인하지 못했음.\n\n문제는 이 변호사가 낸 의견서였음.\n재판부는 재판소 판례에 관한 오류가 많고 반복됐다고 봤음.\n아예 존재하지 않는 판결이 있었음.\n실제 있는 판결에 없는 문단을 인용한 것도 있었음.\n사건과 무관하거나 주장과 어긋나는 인용도 있었음.\n변호사는 AI 도구로 의견서를 썼다고 인정했음.\n오류는 '부정확한 부분', '인용 실수'라고 표현했다고 함.\n인용한 판례를 모두 확인하지는 않았다는 점도 드러났음.\n\n근거 조문은 재판소 규칙 Rule 44D임.\n대리인의 행위가 예외적으로 심각할 때 재판소 사건을 맡지 못하게 할 수 있는 조항임.\n재판부가 이유를 붙여 제안하면 재판소장이 결정하는 구조임.\n재판부는 이번 행위가 '예외적 사정'에 해당한다고 봤음.\n이 조항이 처음 적용됐다는 보도가 있으나 한 매체에서만 확인했음.\n\n재판소가 AI 사용을 금지한 것은 아님.\n변호사는 AI로 찾은 내용을 믿을 만한 자료로 직접 확인해야 한다는 것임.\n재판소 판례는 공개 데이터베이스인 HUDOC에서 누구나 확인할 수 있음.\n\n효력 범위는 제한적임.\n금지되는 것은 이 재판소에서의 대리와 조력임.\n같은 사건의 다른 대리인에게는 적용되지 않음.\n루마니아 안에서의 변호사 자격을 박탈하는 결정도 아님.\n규칙에 따라 나중에 대리 권한을 회복할 가능성도 열려 있음.\n벌금은 없었다고 보도됐음.\n원래 사건의 결론에 어떤 영향이 있었는지는 확인하지 못했음.\n\n제재의 무게를 비교해 볼 만함.\n미국 법원의 AI 허위 인용 제재는 벌금이나 비용 부담이 흔함.\n이번에는 국제재판소가 일정 기간 출입 자체를 막았음.\n보도자료 원문은 직접 열지 못했고, 재판소 게시물의 검색 발췌와 언론 보도로 확인했음.\n\nAI가 쓴 인용을 확인하지 않은 대가가 돈이 아니라 대리권이 될 수 있음을 보여 준 결정임.",
+  "sources": [
+    {
+      "label": "유럽인권재판소 보도자료",
+      "url": "https://www.echr.coe.int/w/romanian-lawyer-barred-for-two-years-from-representing-applicants-before-the-court-over-unverified-ai-generated-citations"
+    },
+    {
+      "label": "SCC Online",
+      "url": "https://www.scconline.com/blog/post/2026/11/23/echr-bars-romanian-lawyer-ai-generated-errors/"
+    },
+    {
+      "label": "Irish Legal News",
+      "url": "https://www.irishlegal.com/articles/ecthr-bars-romanian-lawyer-for-two-years-over-ai-generated-citations"
+    },
+    {
+      "label": "CEA DigiLaw",
+      "url": "https://ceadigilaw.org/en/blog/ecthr-bars-lawyer-two-years-ai-fabricated-case-law/"
+    },
+    {
+      "label": "IR Global",
+      "url": "https://irglobal.com/article/ecthr-bars-lawyer-for-two-years-over-ai-invented-case-law/"
+    }
+  ],
+  "updatedAt": "2026-12-30T23:42:36+00:00"
+}
