@@ -1,0 +1,34 @@
+{
+  "id": "us-doe-meta-ai-layoffs-injunction",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "진행 중",
+  "date": "2026-12-30",
+  "title": "Doe 1 v. Meta Platforms, Inc. (AI가 해고 대상을 골랐다는 주장, 직원 25명 복직 가처분 기각)",
+  "forum": "미국 캘리포니아북부연방지방법원 · No. 3:26-cv-07122 (William Orrick 판사)",
+  "summary": "2026년 5월 Meta 감원 때 해고된 25명이 AI 때문에 휴직자·장애인이 불리하게 뽑혔다며 낸 복직 가처분이 12월 30일 기각됐다. 법원은 휴직이 아니라 성과 기준으로 뽑혔다는 점을 뒤집을 증거가 부족하다고 봤다. 다만 새 증거가 성과평가 과정의 AI 사용에 의문을 제기한다고 적었고, 본안은 중재에서 다뤄진다.",
+  "body": "AI가 해고 대상을 골랐다고 주장한 Meta 전 직원들이 복직 가처분에서 졌음.\n캘리포니아북부연방지방법원의 William Orrick 판사가 2026년 12월 30일 신청을 기각했음.\n\n신청인은 2026년 5월 Meta 감원 때 해고된 25명임.\n이들은 Meta가 감원에 AI를 부당하게 썼다고 주장함.\n그 결과 장애가 있거나 법으로 보호되는 휴직을 쓴 직원이 표적이 되거나 더 많이 뽑혔다는 것임.\nMeta는 사람이 결정했고 감원에 AI를 쓰지 않았다고 반박함.\n\n신청한 것은 예비적 금지명령(preliminary injunction)임.\n우리 임시지위 가처분과 비슷한 제도임.\n본안에서 이길 가능성과, 지금 막지 않으면 회복할 수 없는 손해가 있다는 점을 보여야 함.\n법원은 두 요건이 모두 부족하다고 봤음.\n\n첫째, 승소 가능성임.\n판사는 원고들이 본안 승소 가능성을 입증하기까지 갈 길이 멀다고 적었음.\n성과 기준이 아니라 휴직 때문에 뽑혔다는 점을 보여 주지 못했다는 것임.\n자동화된 시스템이 누구를 골랐다는 증거도 없다고 봤음.\n\n그렇다고 Meta의 설명을 그대로 받아 준 것도 아님.\n원고들은 사내 AI 도구 Metamate, 'second brain' 에이전트, 토큰 사용량 대시보드 등을 증거로 들었음.\n판사는 새 증거가 성과평가 과정에서 AI가 쓰였을 가능성에 의문을 제기한다고 했음.\nMeta가 처음 설명한 것보다 사정이 복잡하다고도 했음.\n다만 평가에 AI가 영향을 줬을 가능성과, AI가 휴직자를 골라 해고했다는 것은 다른 문제라고 본 셈임.\n\n둘째, 회복할 수 없는 손해임.\n임금, 복리후생, 아직 확정되지 않은 주식은 나중에 이기면 대부분 돈으로 보전할 수 있다고 봤음.\n\n익명 진행도 대부분 막혔음.\n25명 가운데 Meta가 보증한 취업비자를 가진 4명만 가명을 계속 쓸 수 있게 됐음.\n나머지 21명은 실명을 밝혀야 함.\n\n본안 청구는 법원이 아니라 중재에서 다뤄짐.\n미국 기업은 고용계약에 중재조항을 넣는 일이 많아, 차별 분쟁도 비공개 중재로 가곤 함.\n이번 결정은 그동안 일자리를 되돌려 달라는 임시 조치만 판단한 것임.\nAI 사용이 적법했다고 확인한 판단은 아님.\n앞서 7월에는 더 급한 조치인 임시제한명령도 기각됐다고 보도됐음.\n\n결정문 원문은 직접 읽지 못했고, 보도와 판례 사이트의 발췌를 기준으로 정리했음.\n\nMobley v. Workday가 채용 심사 AI를 다투는 사건이라면, 이 사건은 해고 쪽임.\n인사평가에 AI를 쓰는 회사라면 평가 단계의 기록이 나중에 해고 분쟁의 증거가 된다는 점을 봐 둘 만함.\n\n한 줄 정리: AI가 평가에 쓰였을지 모른다는 의문만으로는 해고를 임시로 되돌릴 수 없다는 판단임.",
+  "sources": [
+    {
+      "label": "Midpage: Doe 1 v. Meta Platforms, Inc., 3:26-cv-07122",
+      "url": "https://app.midpage.ai/document/does-1-through-26-v--8a623d8d-77ad-4223-9eb8-c44552b057d8"
+    },
+    {
+      "label": "TNW: Judge won't give 25 ex-Meta workers their jobs back",
+      "url": "https://thenextweb.com/news/meta-ai-layoffs-judge-denies-injunction-25-workers"
+    },
+    {
+      "label": "PPC Land: 25 workers say AI shaped Meta's layoffs",
+      "url": "https://ppc.land/25-workers-say-ai-shaped-metas-layoffs-a-judge-says-they-havent-shown-it/"
+    },
+    {
+      "label": "Investing.com: US judge rejects bid to reinstate Meta workers",
+      "url": "https://www.investing.com/news/stock-market-news/us-judge-rejects-bid-to-reinstate-meta-workers-in-ai-bias-case-5107721"
+    },
+    {
+      "label": "Latin Times",
+      "url": "https://www.latintimes.com/judge-rejects-former-meta-employees-ai-layoff-bid-603757"
+    }
+  ],
+  "updatedAt": "2027-01-01T23:42:50+00:00"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "eu-de-olg-karlsruhe-ai-photo-upload",
+  "region": "eu",
+  "type": "소송·판결",
+  "status": "결정·판결",
+  "date": "2026-11-30",
+  "title": "독일 카를스루에 고등법원, 남의 사진을 외부 AI에 올리는 것만으로도 GDPR 위반 가능 (14 U 110/26)",
+  "forum": "독일 카를스루에 고등법원(OLG Karlsruhe) · 14 U 110/26",
+  "summary": "독일 카를스루에 고등법원이 드래그퀸 공연자의 사진을 무단으로 선거 홍보용 합성 이미지에 쓴 사건에서 사용 금지 가처분을 유지했다. 결과물 게시뿐 아니라 외부 AI 시스템에 사진을 올리는 행위도 GDPR상 개인정보 '전송'이라고 봤다. 다만 AI 편집을 모두 금지한 것은 아니다.",
+  "body": "남의 사진을 AI 도구에 올리는 것만으로도 위법이 될 수 있다는 판결이 나왔음.\n독일 카를스루에 고등법원이 2026년 11월 30일 선고했음.\n이번 조사에서 새로 확인해 늦게 올림.\n\n사건은 선거 홍보물에서 시작됐음.\n프라이부르크에서 활동하는 드래그퀸 공연자의 사진이 선거용 합성 이미지에 들어갔음.\n원래는 낭독 행사를 알리려고 공개한 사진이었음.\n이미지를 쓴 쪽은 독일 정당 AfD의 한 지역조직임.\n공연자가 사용을 막아 달라는 가처분을 냈음.\n1심인 프라이부르크 지방법원이 받아들였고, 고등법원도 이를 유지했음.\n1심 선고일은 자료마다 달라 확정하지 못했음.\n\n보통 이런 사건은 결과물을 퍼뜨린 행위를 다툼.\n이번에 주목받은 것은 그보다 앞 단계임.\n법원은 알아볼 수 있는 사람의 사진을 외부 회사가 운영하는 AI에 올리는 행위를 따로 봤음.\n이것이 GDPR 제4조 제2호가 말하는 '전송에 의한 공개', 즉 개인정보 처리라는 것임.\n\n처리라면 적법한 근거가 있어야 함.\nGDPR은 동의나 정당한 이익 같은 근거를 요구함.\n공연자가 행사 홍보용으로 사진을 공개한 적은 있었음.\n그러나 그 사실만으로 남이 AI에 넣어도 된다고 동의한 것은 아니라고 봤음.\n\nAI를 썼다는 점을 누가 밝혀야 하는지도 쟁점이었음.\n공연자는 AI가 쓰였다는 사실을 소명하지 못했음.\n그런데 상대방도 이미지를 어떻게 만들었는지 설명하지 않았음.\n법원은 독일 민사소송법 제138조 제3항에 따라 공연자의 주장을 다투지 않은 것으로 봤음.\n어느 회사의 AI인지 특정할 필요도 없다고 했음.\n\n구제 수단도 눈에 띔.\n법원은 결과물 게시 금지와 별도로, 외부 AI에 입력하는 행위 자체를 막아 달라는 청구를 인정했다고 함.\n아직 이미지가 나오지 않았더라도 입력 단계에서 다툴 길이 생긴 셈임.\n\n범위를 넓게 읽으면 곤란함.\n법원이 타인 사진의 AI 편집을 모두 금지한 것은 아님.\n목적이 다르면 이익형량의 결과도 달라질 수 있음을 남겨 뒀다는 것이 해설들의 공통된 설명임.\n회사가 자체 서버에서 돌리는 AI에도 같은 판단이 나올지는 이 사건에서 확인되지 않음.\n가처분 사건이라 더 다툴 상소 수단이 없어 확정됐다고 보도됐음.\n\n판결 원문은 직접 읽지 못했고, 로펌과 전문 매체의 해설을 기준으로 정리했음.\n\n회사 업무에서도 흔한 상황임.\n직원이나 고객, 행사 참석자의 사진을 외부 AI 편집 도구에 넣는 경우가 그럼.\n우리 개인정보 보호법에서도 외부 AI 업체에 사진을 보내는 것이 제3자 제공인지 처리위탁인지부터 정리해야 함.\n\n한 줄 정리: 결과물을 공개하지 않아도, 남의 얼굴 사진을 외부 AI에 올리는 순간부터 개인정보 문제가 됨.",
+  "sources": [
+    {
+      "label": "datenschutzticker.de",
+      "url": "https://www.datenschutzticker.de/2026/12/olg-karlsruhe-zu-ki-gestuetzter-wahlwerbung-datenschutzrechtliche-grenzen-der-bildbearbeitung/"
+    },
+    {
+      "label": "IT-Recht Kanzlei",
+      "url": "https://www.it-recht-kanzlei.de/personenfotos-in-ki-tools-hochladen-datenschutz.html"
+    },
+    {
+      "label": "WBS.LEGAL",
+      "url": "https://www.wbs.legal/it-und-internet-recht/datenschutzrecht/wann-schon-der-upload-verboten-ist-und-was-abgebildete-tun-koennen-fotos-anderer-in-chatgpt-und-co-hochladen-90642/"
+    },
+    {
+      "label": "Kanzlei Plutte",
+      "url": "https://www.ra-plutte.de/olg-karlsruhe-upload-von-foto-in-ki-kann-rechtswidrig-sein/"
+    },
+    {
+      "label": "beyer.law",
+      "url": "https://www.beyer.law/2026/12/08/fotos-ki-systeme-hochladen-dsgvo/"
+    },
+    {
+      "label": "pohl-sitzler.de",
+      "url": "https://www.pohl-sitzler.de/post/olg-karlsruhe-bildnis-ki-system-wahlwerbung-14-u-110-26"
+    },
+    {
+      "label": "aufrecht.de: Ungefragt im Wahlkampf, ungefragt in der KI",
+      "url": "https://www.aufrecht.de/beitraege-unserer-anwaelte/medienrecht/ungefragt-im-wahlkampf-ungefragt-in-der-ki-olg-karlsruhe-zur-drag-queen-collage-der-afd.html"
+    },
+    {
+      "label": "itmedialaw.com: OLG Karlsruhe 14 U 110/26",
+      "url": "https://itmedialaw.com/blog/olg-karlsruhe-14-u-110-26-foto-upload-ki-dsgvo"
+    }
+  ],
+  "updatedAt": "2027-01-01T23:42:50+00:00"
+}

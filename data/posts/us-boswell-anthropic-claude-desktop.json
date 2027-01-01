@@ -1,0 +1,34 @@
+{
+  "id": "us-boswell-anthropic-claude-desktop",
+  "region": "us",
+  "type": "소송·판결",
+  "status": "진행 중",
+  "date": "2026-12-30",
+  "title": "Boswell v. Anthropic, PBC (Claude Desktop의 비공개 기기 점검 코드 'Umber Finch' 집단소송)",
+  "forum": "미국 캘리포니아북부연방지방법원 · No. 3:26-cv-17205",
+  "summary": "Claude 구독자 2명이 2026년 12월 30일 Anthropic을 상대로 집단소송을 냈다. Claude Desktop 업데이트로 이용자 기기를 점검하는 코드를 알리지 않고 설치했다는 주장이다. Anthropic은 부정 이용 방지 시험이었고 대화나 문서는 읽지 않았다면서도, 코드 범위가 필요 이상으로 넓었다고 인정했다.",
+  "body": "AI 데스크톱 앱이 이용자 컴퓨터를 몰래 점검했다는 집단소송이 나왔음.\nClaude 구독자 Ryan Boswell과 James Downey가 2026년 12월 30일 Anthropic을 제소했음.\n법원은 캘리포니아북부연방지방법원임.\n\n피고 Anthropic은 AI 챗봇 Claude를 만드는 미국 회사임.\n문제가 된 것은 컴퓨터에 설치해 쓰는 Claude Desktop 앱임.\n소장은 일상적인 앱 업데이트에 'Umber Finch'라는 프로그램이 숨겨져 들어왔다고 주장함.\n이 프로그램이 고객의 컴퓨터를 살펴보고 결과를 Anthropic에 보낼 수 있었다는 것임.\n\n소장은 56쪽이고 청구는 11개임.\n캘리포니아, 텍사스, 미시간 주법을 근거로 들었다고 보도됐음.\n원고들은 점검을 거부할 설정이 없었다고 주장함.\n대화를 AI 학습에 쓰지 않도록 꺼 둔 이용자도 점검은 막을 수 없었다고 함.\n손해배상과 부당이득 반환, 징벌적 배상에 더해, 수집한 정보로 계정을 연결하거나 접근을 제한하지 못하게 해 달라고 했음.\n\nAnthropic은 소송 전날인 12월 29일 고객센터 공지를 냈음.\n대량 계정 악용을 막기 위한 시험이었다는 설명임.\n기간은 12월 15일부터 27일까지였음.\n앱을 쓰는 개인 요금제 계정의 10% 미만이 대상이었다고 함.\nTeam·Enterprise 요금제와 API 계정에서는 실행되지 않았다고 했음.\n대화, 문서, 입력 내용은 읽지 않았고 컴퓨터를 조작할 수도 없었다고 밝혔음.\n다만 코드가 시험에 필요한 범위보다 넓었다고 인정했음.\n시험은 중단했고, 법률상 보관해야 하는 경우를 빼고 수집 정보를 지우고 있다고 함.\n\n양쪽이 갈리는 지점은 코드가 할 수 있었던 일과 실제로 한 일의 차이임.\n키 입력이나 마우스 움직임을 기록할 수 있는 코드였다는 보도가 있음.\n그러나 실제로 그런 기록을 했다는 사실이 확인된 것은 아님.\n소장도 설치됐다는 사실만으로 원고들의 컴퓨터가 점검됐다고 볼 수는 없다고 인정했다고 함.\n\n이 점은 원고적격과 이어짐.\n미국 연방법원에서 소송을 하려면 원고에게 구체적인 손해가 있어야 함.\n자기 기기가 실제로 점검됐는지 모른다면 이 요건이 다툼거리가 될 수 있음.\n\n아직 법원 판단은 없음.\n집단도 인증되지 않았음.\n집단소송 인증은 비슷한 처지의 사람들을 묶어 한 번에 재판해도 되는지 법원이 허가하는 단계임.\n담당 판사와 청구금액은 확인하지 못했음.\n소장 원문은 직접 읽지 못했고, 원고 측 로펌 자료와 보도를 기준으로 정리했음.\n\n우리 법으로 옮기면 개인정보 보호법의 동의와 고지, 정보통신망법의 프로그램 설치 문제가 함께 떠오르는 사안임.\n부정 이용 방지라는 목적이 정당해도, 무엇을 점검하는지 알리는 문제는 따로 남음.\n\n한 줄 정리: AI 앱이 이용자 기기에서 무엇을 확인하는지 미리 알려야 하는지가 법정에 올라온 사건임.",
+  "sources": [
+    {
+      "label": "Hall Attorneys(원고 측): 사건 기록 페이지",
+      "url": "https://www.hallattorneys.com/dockets/anthropic"
+    },
+    {
+      "label": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html"
+    },
+    {
+      "label": "Daily Pioneer: Anthropic faces class action in San Francisco",
+      "url": "https://dailypioneer.com/technology/anthropic-faces-class-action-in-san-francisco-over-hidden-device-checks"
+    },
+    {
+      "label": "OpenClassActions: Anthropic Claude Desktop Lawsuit",
+      "url": "https://openclassactions.com/lawsuits/privacy/anthropic-claude-desktop-device-check-class-action-lawsuit.php"
+    },
+    {
+      "label": "MLQ: Anthropic says Claude device test hit under 10% of accounts",
+      "url": "https://mlq.ai/news/anthropic-disables-hidden-claude-desktop-umber-finch-device-check/"
+    }
+  ],
+  "updatedAt": "2027-01-01T23:42:50+00:00"
+}

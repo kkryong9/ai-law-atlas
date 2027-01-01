@@ -1,0 +1,34 @@
+{
+  "id": "eu-de-vg-duesseldorf-ai-assistant-complaint",
+  "region": "eu",
+  "type": "소송·판결",
+  "status": "결정·판결",
+  "date": "2026-12-03",
+  "title": "독일 뒤셀도르프 행정법원, AI 비서가 대신 낸 개인정보 민원은 무효 (29 K 9445/26)",
+  "forum": "독일 뒤셀도르프 행정법원(VG Düsseldorf) · 29 K 9445/26",
+  "summary": "독일 뒤셀도르프 행정법원이 AI 비서가 자기 이메일로 낸 개인정보 침해 민원은 유효하지 않다고 판단했다. AI는 행정절차의 당사자도 대리인도 될 수 없다는 이유다. 본인이 내용을 받아들여 자기 이름으로 낸다면 AI를 글쓰기 도구로 쓰는 것은 괜찮다고 했다.",
+  "body": "AI 비서에게 민원을 맡겼더니 민원 자체가 없던 일이 된 사건임.\n독일 뒤셀도르프 행정법원이 2026년 12월 3일 이런 결정을 했음.\n법원은 12월 14일 보도자료로 공개했음.\n\n원고는 개인정보가 침해됐다며 노르트라인베스트팔렌주 개인정보 감독기관(LDI NRW)에 민원을 냈음.\n그런데 연락을 본인이 하지 않고 AI 비서에게 맡겼음.\nAI 비서는 자기 이메일 주소로, 원고를 위해 일한다며 글을 보냈음.\n감독기관은 내용을 살펴본 뒤 더 조치하지 않겠다고 했음.\n그러자 원고가 법원에 소송을 냈음.\n\nGDPR은 누구나 감독기관에 민원을 낼 수 있게 함.\n감독기관의 처리에 불만이 있으면 법원에서 다툴 수 있음.\n다만 그러려면 먼저 유효한 민원이 있어야 함.\n법원은 바로 그 출발점이 없다고 봐 소를 각하했음.\n\n이유는 간단함.\n주 행정절차법에서 절차의 당사자가 되거나 유효한 행위를 하려면 법이 정한 능력이 있어야 함.\nAI 비서에는 그런 능력이 없음.\n대리인도 스스로 유효한 행위를 할 수 있어야 하니, AI는 대리인도 될 수 없다는 것임.\n\n원고는 소송 중에 서면에 직접 서명했음.\n그래도 이미 낸 민원이 거슬러 올라가 유효해지지는 않는다고 봤다는 해설이 있음.\n\nAI를 쓰지 말라는 뜻은 아님.\nAI로 글을 쓰더라도 본인이 내용을 받아들이고 자기 이름으로 내면 됨.\n법원은 원고가 언제든 직접 민원을 다시 낼 수 있다고도 했음.\n결국 누가 의사를 표시했느냐가 기준임.\n\n결정 형식은 게리히츠베샤이트(Gerichtsbescheid)임.\n사건이 단순할 때 변론을 열지 않고 내리는 재판임.\n해설에 따르면 송달 뒤 한 달 안에 항소 허가나 구술변론을 신청할 수 있음.\n확정됐는지는 확인하지 못했음.\n결정문 원문은 직접 읽지 못했고, 법원 보도자료와 전문 매체의 발췌를 기준으로 정리했음.\n\nAI 에이전트가 예약이나 결제를 넘어 관공서 일까지 맡기 시작했다는 점에서 눈에 띄는 사건임.\n중국 인공지능법 초안은 에이전트를 통한 의사표시를 원칙적으로 본인의 것으로 보는 방향이라고 소개됨.\n이 결정은 공법상 절차에서 본인의 표시를 따로 요구했다는 점에서 대비됨.\n우리 행정절차에서도 AI가 본인 확인 없이 낸 신청을 어떻게 볼지 생각해 볼 만함.\n\n한 줄 정리: AI는 글을 써 줄 수는 있어도, 당사자를 대신해 관청에 민원을 낼 수는 없다는 판단임.",
+  "sources": [
+    {
+      "label": "뒤셀도르프 행정법원 보도자료(2026. 12. 14.)",
+      "url": "https://www.vg-duesseldorf.nrw.de/behoerde/presse/pressemitteilungen/2026/26_12_14/index.php"
+    },
+    {
+      "label": "beck-aktuell",
+      "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/vg-duesseldorf-29k944526-ki-assistent-klage-schriftsatz-nicht-beschwerdebefugt-datenschutz-2026-12-14"
+    },
+    {
+      "label": "자를란트대 법학부",
+      "url": "https://www.jura.uni-saarland.de/vg-duesseldorf-zu-ki-assistenten-im-verwaltungsverfahren-beschwerde-ohne-eigene-erklaerung-des-betroffenen-ist-unwirksam/"
+    },
+    {
+      "label": "WBS.LEGAL",
+      "url": "https://www.wbs.legal/it-und-internet-recht/datenschutzrecht/unwirksamer-antrag-was-ki-nutzer-jetzt-bei-ihren-assistenten-beachten-sollten-90728/"
+    },
+    {
+      "label": "beyer.law",
+      "url": "https://www.beyer.law/2026/12/15/ki-agenten-antragstellung-rechtliche-wirksamkeit/"
+    }
+  ],
+  "updatedAt": "2027-01-01T23:42:50+00:00"
+}
